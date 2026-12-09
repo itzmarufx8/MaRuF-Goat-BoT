@@ -40,9 +40,9 @@ module.exports = {
 
  const TOKEN = process.env.GITHUB_TOKEN;
 
- const USER = "MaRuFx7";
+ const USER = "itzmarufx8";
 
- const REPO = "MaRuF-BoT";
+ const REPO = "MaRuF-Goat-BoT";
 
  const BRANCH = "main";
 
