@@ -11,9 +11,9 @@ const mimeDB = require("mime-db");
 const _ = require("lodash");
 const { google } = require("googleapis");
 const ora = require("ora");
-const log = require("./logger/log.js");
-const { isHexColor, colors } = require("./func/colors.js");
-const Prism = require("./func/prism.js");
+const log = require("./bot/log.js");
+const { isHexColor, colors } = require("./bot/colors.js");
+const Prism = require("./bot/prism.js");
 
 const { config } = global.GoatBot;
 const { gmailAccount } = config.credentials;
@@ -1064,9 +1064,9 @@ const utils = {
 	isHexColor,
 	isNumber,
 	jsonStringifyColor,
-	loading: require("./logger/loading.js"),
+	loading: require("./bot/loading.js"),
 	log,
-	logColor: require("./logger/logColor.js"),
+	logColor: require("./bot/logColor.js"),
 	message,
 	randomString,
 	randomNumber,

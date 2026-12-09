@@ -15,7 +15,7 @@ const axios = require("axios");
 const fs = require("fs-extra");
 const nodemailer = require("nodemailer");
 const { execSync } = require('child_process');
-const log = require('./logger/log.js');
+const log = require('./bot/log.js');
 
 const express = require("express");
 const app = express();
