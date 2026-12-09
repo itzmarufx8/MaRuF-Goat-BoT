@@ -319,7 +319,7 @@ module.exports = {
 		description: "JSON data ko MongoDB mein transfer karein",
 		text: {
 			invalidDatabase: "❌ Config mein database ko mongodb par switch karein phir bot restart karein",
-			missingFile: "❌ Data file %1 database/data folder mein nahi mili",
+			missingFile: "❌ Data file %1 database folder mein nahi mili",
 			success: "✅ Data successfully mongodb mein transfer hua"
 		}
 	},
@@ -327,7 +327,7 @@ module.exports = {
 		description: "JSON data ko SQLite mein transfer karein",
 		text: {
 			invalidDatabase: "❌ Config mein database ko sqlite par switch karein phir bot restart karein",
-			missingFile: "❌ Data file %1 database/data folder mein nahi mili",
+			missingFile: "❌ Data file %1 database folder mein nahi mili",
 			success: "✅ Data successfully sqlite mein transfer hua"
 		}
 	},
