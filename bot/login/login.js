@@ -802,7 +802,7 @@ async function startBot(_0x3cad9e) {
       logColor("#f5ab00", character);
       global.GoatBot.config.adminBot = _0x5a9173;
       writeFileSync(global.client.dirConfig, JSON.stringify(global.GoatBot.config, null, 0x2));
-      writeFileSync(global.client.dirConfigCommands, JSON.stringify(global.GoatBot.configCommands, null, 0x2));
+      // configCommands.json is optional; do not recreate it when the user removes it.
       const {
         restartListenMqtt: _0x1c9406
       } = global.GoatBot.config;
