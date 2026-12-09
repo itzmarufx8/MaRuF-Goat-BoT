@@ -209,6 +209,7 @@ global.responseUptimeError = responseUptimeError;
 // Facebook is not authenticated until the login callback and MQTT listener confirm it.
 global.statusAccountBot = "unknown";
 let changeFbStateByCode = false;
+fs.ensureFileSync(dirAccount);
 let latestChangeContentAccount = fs.statSync(dirAccount).mtimeMs;
 let dashBoardIsRunning = false;
 async function getAppStateFromEmail(_0x339f3a = {
@@ -575,7 +576,7 @@ async function startBot(_0x3cad9e) {
   log.info("FCA", `${fcaProvider.packageName} v${fcaProvider.version} (${fcaProvider.provider})`);
   try {
     var _0x41cca2 = path.join(process.cwd(), "account.txt");
-    var _0x11ae53 = fs.readFileSync(_0x41cca2, 'utf8');
+    var _0x11ae53 = process.env.FACEBOOK_APPSTATE || fs.readFileSync(_0x41cca2, 'utf8');
     var _0x372cb5 = secureSession.validateAppState(_0x11ae53);
     const storedUid = (_0x372cb5.find(cookie => cookie && (cookie.key || cookie.name) === "c_user") || {}).value;
     log.success("APPSTATE", "Appstate structure and account identity validated.");
