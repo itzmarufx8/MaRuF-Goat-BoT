@@ -83,16 +83,10 @@ async function addCoins(userID, amount) {
     if (!Number.isFinite(balance) || balance < 0) return false;
 
     const newBalance = balance + amount;
-
-    if (typeof db.updateUserData === "function") {
-
-      await db.updateUserData(userID, { money: newBalance });
-
-    }
-
-    user.money = newBalance;
-
-    return true;
+    const usersData = db.usersData;
+    if (!usersData || typeof usersData.set !== "function") return false;
+    await usersData.set(userID, { money: newBalance });
+    return true;
 
   } catch (error) {
 
@@ -418,20 +412,14 @@ module.exports = {
     if (correct) {
 
       const rewarded = await addCoins(entry.author, REWARD_COINS);
-
-      resultText =
-
-        "🎉 𝗖𝗢𝗡𝗚𝗥𝗔𝗧𝗨𝗟𝗔𝗧𝗜𝗢𝗡𝗦\n" +
-
-        "━━━━━━━━━━━━━━━━━━\n" +
-
-        "🏆 Correct answer!\n\n" +
-
-        "🎯 Your answer ❯ " + selected + "\n" +
-
-        "🪙 Coins earned ❯ +1,000";
-
-    } else {
+      resultText = rewarded
+        ? "🎉 𝗖𝗢𝗡𝗚𝗥𝗔𝗧𝗨𝗟𝗔𝗧𝗜𝗢𝗡𝗦\\n" +
+          "━━━━━━━━━━━━━━━━━━\\n" +
+          "🏆 Correct answer!\\n\\n" +
+          "🎯 Your answer ❯ " + selected + "\\n" +
+          "🪙 Coins earned ❯ +1,000"
+        : "✅ Correct answer, but the reward could not be saved. Please contact the bot admin.";
+    } else {
 
   resultText =
 
