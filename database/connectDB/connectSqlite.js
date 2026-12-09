@@ -1,9 +1,13 @@
 module.exports = async function () {
 	const { Sequelize } = require("sequelize");
-	const path = __dirname + "/../data/data.sqlite";
+	const fs = require("fs-extra");
+	const path = require("path");
+	const dataDir = path.join(__dirname, "..", "..", "runtime-data");
+	fs.ensureDirSync(dataDir);
+	const databasePath = path.join(dataDir, "data.sqlite");
 	const sequelize = new Sequelize({
 		dialect: "sqlite",
-		host: path,
+		host: databasePath,
 		logging: false
 	});
 
