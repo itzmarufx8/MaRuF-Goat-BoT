@@ -25,8 +25,8 @@ async function streamDownloadToFile(dlUrl, filePath) {
 	const response = await axios.get(dlUrl, {
 		responseType: "stream",
 		timeout: 300000,
-		maxContentLength: Infinity,
-		maxBodyLength: Infinity,
+		maxContentLength: 50 * 1024 * 1024,
+		maxBodyLength: 50 * 1024 * 1024,
 		headers: {
 			"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 Version/17.0 Mobile/15E148 Safari/604.1"
 		}
