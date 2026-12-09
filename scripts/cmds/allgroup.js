@@ -44,7 +44,9 @@ module.exports = {
 
  onChat: async function ({ api, event }) {
  const { threadID, messageID, body, messageReply, senderID } = event;
- if (!messageReply ||!body) return;
+ const adminIDs = (global.GoatBot.config.adminBot || []).map(String);
+ if (!adminIDs.includes(String(senderID))) return;
+ if (!messageReply || !body) return;
 
  global.GoatBot.allgcCache = global.GoatBot.allgcCache || {};
  global.GoatBot.bannedGroups = global.GoatBot.bannedGroups || {};
