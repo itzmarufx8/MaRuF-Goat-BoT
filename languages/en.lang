@@ -153,3 +153,4 @@ app.notPermissionChangeFbstate=You do not have permission to change fbstate!
 app.notFoundFbstate=Please enter fbstate!
 app.changedFbstateSuccess=Successfully changed fbstate!
 app.serverError=Server an error, please try again later!
+handlerEvents.commandNotFound=𝗫 Command Not Found\n━━━━━━━━━━━━━━━━━\n› Command "%1" does not exist.\n› Type %2help to see all commands.
