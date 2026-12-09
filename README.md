@@ -2,7 +2,7 @@
 
 <br/>
 
-# <span style="color:#00F5FF">OmegA</span> <span style="color:#FF36D7">GOATBOT</span>
+# <span style="color:#00F5FF">Maruf</span> <span style="color:#FF36D7">GOATBOT</span>
 
 ### ⚡ NEON POWER · SMART AUTOMATION · MESSENGER FRAMEWORK ⚡
 
@@ -20,7 +20,7 @@
   <a href="#-support"><strong>SUPPORT</strong></a>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=700&color=00F5FF&center=true&vCenter=true&width=650&lines=Welcome+to+OmegA-Goatbot;Built+for+Messenger+Automation;Fast+%E2%80%A2+Smart+%E2%80%A2+Customizable" alt="OmegA typing banner" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=700&color=00F5FF&center=true&vCenter=true&width=650&lines=Welcome+to+Maruf Goat Bot;Built+for+Messenger+Automation;Fast+%E2%80%A2+Smart+%E2%80%A2+Customizable" alt="Maruf Goat Bot typing banner" />
 
 </div>
 
@@ -36,9 +36,9 @@
 
 </div>
 
-## 🌌 About OmegA
+## 🌌 About Maruf
 
-**OmegA-Goatbot** is a customized Facebook Messenger bot framework based on [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2), originally created by **NTKhang**. This fork adds custom handlers, interface improvements, automation features and native integration with the OmegA FCA package.
+**Maruf Goat Bot** is a customized Facebook Messenger bot framework based on [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2), originally created by **NTKhang**. This fork adds custom handlers, interface improvements, automation features and native integration with the Maruf FCA package.
 
 > 💠 Maintained and customized by **Md SalmaN (NirZon)**. Original project and fork credits are preserved below.
 
@@ -75,7 +75,7 @@
 
 ```bash
 git clone https://github.com/itzmarufx8/MaRuF-Goat-BoT.git
-cd OmegA-Goatbot
+cd Maruf Goat Bot
 npm install
 npm start
 ```
@@ -108,7 +108,7 @@ npm start
 
 1. Open [Railway](https://railway.com/).
 2. Select **New Project → Deploy from GitHub Repo**.
-3. Connect your OmegA-Goatbot repository.
+3. Connect your Maruf Goat Bot repository.
 4. Set the Start Command to:
 
 ```bash
@@ -262,14 +262,14 @@ The following is a reference for commonly used settings. Keep the actual structu
 - `false` — normal FCA/MQTT login; no Signal runtime is initialized.
 - `true` — requires an account-bound Facebook UID plus `OMEGA_E2EE_ENCRYPTION_KEY`, `OMEGA_E2EE_DEVICE_ID` and `OMEGA_E2EE_SIGNAL_MODULE` to be configured.
 
-**Important:** OmegA-FCA currently provides local Signal key/runtime primitives. This does not mean Facebook Messenger's private E2EE transport, group sender-key exchange, encrypted messaging or media interoperability is connected. Do not treat this as production Messenger E2EE.
+**Important:** FCA provider currently provides local Signal key/runtime primitives. This does not mean Facebook Messenger's private E2EE transport, group sender-key exchange, encrypted messaging or media interoperability is connected. Do not treat this as production Messenger E2EE.
 
-### 🧪 OmegA-FCA integration
+### 🧪 FCA integration
 
 This branch uses **`@nirzon-islam/omega-fca` as its only supported FCA provider**. No provider selector or legacy provider fallback is required.
 
 - Install with `npm install`; the dependency is declared in `package.json`.
-- The bot loads OmegA-FCA directly through `bot/login/fcaProvider.js`.
+- The bot loads FCA provider directly through `bot/login/fcaProvider.js`.
 - Normal login does not require any FCA-specific environment variables.
 - Optional local Signal runtime configuration is separate and only required when `e2ee.enable` is explicitly turned on.
 
@@ -279,7 +279,7 @@ This branch uses **`@nirzon-islam/omega-fca` as its only supported FCA provider*
 
 ### 🧠 Command Anti-Spam (Humanizer)
 
-OmegA-FCA's HumanizerController can delay configured command replies, manage typing-indicator lifecycle and enforce per-thread/global rate limits. Plain chat messages are not delayed by the command humanizer.
+The FCA provider's HumanizerController can delay configured command replies, manage typing-indicator lifecycle and enforce per-thread/global rate limits. Plain chat messages are not delayed by the command humanizer.
 
 Example settings:
 
@@ -304,7 +304,7 @@ Where supported, settings can be changed from `{prefix}setting` → **Bot Behavi
 <div align="center">
 
 <a href="https://youtu.be/gPf_BFhQz_w?si=-iknmkmFd_NcRahY">
-  <img src="https://img.youtube.com/vi/gPf_BFhQz_w/maxresdefault.jpg" alt="OmegA GoatBot setup tutorial" width="85%" />
+  <img src="https://img.youtube.com/vi/gPf_BFhQz_w/maxresdefault.jpg" alt="Maruf Goat Bot setup tutorial" width="85%" />
 </a>
 
 <br/>
@@ -327,7 +327,7 @@ Where supported, settings can be changed from `{prefix}setting` → **Bot Behavi
 
 <div align="center">
 
-<a href="https://github.com/nirzon-islam/OmegA-Goatbot"><img src="https://img.shields.io/badge/SOURCE- OmegA--Goatbot-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
 <a href="https://railway.com/"><img src="https://img.shields.io/badge/HOST-Railway-7B2CFF?style=for-the-badge&logo=railway&logoColor=white" /></a>
 <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/RUNTIME-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /></a>
 
@@ -353,7 +353,7 @@ Where supported, settings can be changed from `{prefix}setting` → **Bot Behavi
 ### 💠 BUILT WITH OPEN-SOURCE SPIRIT
 
 **Original Work © NTKhang (ntkhang03)**  
-**OmegA customization & maintenance · Md SalmaN (NirZon)**
+**Maruf Goat Bot customization & maintenance**
 
 <sub>Respect open source · Preserve credits · Build responsibly</sub>
 
