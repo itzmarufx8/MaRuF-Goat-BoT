@@ -75,7 +75,7 @@ if (fs.existsSync(dirConfigCommands)) {
 	}
 	catch (err) {
 		log.error("CONFIG", `Invalid JSON file "${dirConfigCommands.replace(__dirname, "")}":\n${err.message.split("\n").map(line => `  ${line}`).join("\n")}\nPlease fix it and restart bot`);
-		process.exit(0);
+		process.exit(1);
 	}
 }
 const config = require(dirConfig);
