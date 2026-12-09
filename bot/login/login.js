@@ -783,15 +783,6 @@ async function startBot(_0x3cad9e) {
           }
         });
       }
-      if (global.GoatBot.config.dashBoard?.['enable'] == true && dashBoardIsRunning == false) {
-        try {
-          await require('../../dashboard/app.js')(_0x4d5048);
-          log.info("DASHBOARD", getText("login", "openDashboardSuccess"));
-          dashBoardIsRunning = true;
-        } catch (_0x33f940) {
-          log.err("DASHBOARD", getText("login", "openDashboardError"), _0x33f940);
-        }
-      }
       logColor("#f5ab00", character);
       let _0x472e79 = 0x0;
       const _0x5a9173 = global.GoatBot.config.adminBot.map(_0x47eecf => String(_0x47eecf == null ? "" : _0x47eecf).trim()).filter(_0x47eecf => _0x47eecf !== "" && !isNaN(_0x47eecf));
