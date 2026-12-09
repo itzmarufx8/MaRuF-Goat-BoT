@@ -52,7 +52,8 @@ module.exports = {
  const uInfo = await api.getUserInfo(uid);
  const uName = uInfo[uid].name;
  if (!adminIDs.includes(uid)) return api.sendMessage(`⚠️ Not Admin: ${uName}`, threadID, messageID);
- global.GoatBot.config.adminBot = adminIDs.filter(id => id!= uid);
+ global.GoatBot.config.adminBot = adminIDs.filter(id => String(id) !== uid);
+ saveConfig();
  return api.sendMessage(`❌ ADMIN REMOVED\n👤 ${uName}\n🆔 ${uid}`, threadID, messageID);
  } catch { return api.sendMessage(`❌ UID Not Found`, threadID, messageID); }
  }
