@@ -153,3 +153,4 @@ app.notPermissionChangeFbstate=Aapko fbstate badalne ki anumati nahi hai!
 app.notFoundFbstate=Kripya fbstate darj karein!
 app.changedFbstateSuccess=Fbstate successfully badla gaya!
 app.serverError=Server mein error aayi, kripya baad mein dobara try karein!
+handlerEvents.commandNotFound=❌ कमांड नहीं मिला!\n» "%1" नाम का कमांड मौजूद नहीं है।\n» सभी कमांड देखने के लिए %2help लिखें।
