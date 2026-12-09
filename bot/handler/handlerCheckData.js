@@ -4,93 +4,91 @@ const { log, getText } = utils;
 const { creatingThreadData, creatingUserData } = global.client.database;
 
 module.exports = async function (usersData, threadsData, event) {
-	const { threadID } = event;
-	const senderID = event.senderID || event.author || event.userID;
+  const threadID = event.threadID;
+  const senderID = event.senderID || event.author || event.userID;
 
-	// ———————————— CHECK THREAD DATA ———————————— //
-	// E2EE threads are not queryable via the normal getThreadInfo/Graph API
-	// path — that's what was hanging. Skip DB thread-creation for them;
-	// handlerEvents.js supplies a safe default threadData object instead.
-	if (threadID && !event.isE2EE) {
-		try {
-			if (global.temp.createThreadDataError.includes(threadID))
-				return;
+  // E2EE threads are not available through the normal Graph API path.
+  // Skip thread creation for them, but still ensure the sender's user record.
+  if (threadID && !event.isE2EE) {
+    global.temp.createThreadDataError ||= [];
 
-			const findInCreatingThreadData = creatingThreadData.find(t => t.threadID == threadID);
-			if (!findInCreatingThreadData) {
-				if (global.db.allThreadData.some(t => t.threadID == threadID))
-					return;
+    if (!global.temp.createThreadDataError.includes(threadID)) {
+      const pendingThread = creatingThreadData.find(item => String(item.threadID) === String(threadID));
+      const threadExists = db.allThreadData.some(item => String(item.threadID) === String(threadID));
 
-				const threadData = await threadsData.create(threadID);
-				log.info("DATABASE", `New Thread: ${threadID} | ${threadData.threadName} | ${config.database.type}`);
-			}
-			else {
-				await findInCreatingThreadData.promise;
-			}
-		}
-		catch (err) {
-			if (err.name != "DATA_ALREADY_EXISTS") {
-				// Facebook may temporarily reject getThreadInfo with GraphQL error
-				// 1357004 even while MQTT messages are arriving normally. Do not
-				// permanently blacklist that thread: create a minimal local record
-				// so message commands can still be parsed and handled.
-				const errorText = String(err?.message || err);
-				const transientFacebookThreadError =
-					/1357004|Sorry, something went wrong/i.test(errorText) ||
-					String(err?.error || "") === "1357004";
-				if (transientFacebookThreadError) {
-					try {
-						const participantIDs = Array.isArray(event.participantIDs)
-							? event.participantIDs
-							: [];
-						const fallbackThreadInfo = {
-							threadName: event.threadName || (event.isGroup ? `Group ${threadID}` : `Chat ${threadID}`),
-							userInfo: participantIDs.map(id => ({
-								id: String(id),
-								name: "",
-								gender: null
-							})),
-							adminIDs: [],
-						nicknames: {},
-							threadType: event.isGroup ? 2 : 1,
-							threadTheme: null,
-						emoji: null,
-						imageSrc: null,
-						approvalMode: false
-						};
-						const fallbackData = await threadsData.create(threadID, fallbackThreadInfo);
-						log.warn("DATABASE", `Facebook thread info unavailable for ${threadID}; using minimal local thread data so commands remain available`);
-						return;
-					}
-					catch (fallbackError) {
-						log.err("DATABASE", `Fallback thread creation failed for ${threadID}`, fallbackError);
-					}
-				}
-				global.temp.createThreadDataError.push(threadID);
-				log.err("DATABASE", getText("handlerCheckData", "cantCreateThread", threadID), err);
-			}
-		}
-	}
+      if (pendingThread) {
+        try {
+          await pendingThread.promise;
+        } catch (error) {
+          log.warn("DATABASE", `Pending thread creation failed for ${threadID}`, error);
+        }
+      } else if (!threadExists) {
+        try {
+          const threadData = await threadsData.create(threadID);
+          log.info("DATABASE", `New Thread: ${threadID} | ${threadData.threadName} | ${config.database.type}`);
+        } catch (error) {
+          if (error.name !== "DATA_ALREADY_EXISTS") {
+            const errorText = String(error?.message || error);
+            const transientFacebookThreadError =
+              /1357004|Sorry, something went wrong/i.test(errorText) ||
+              String(error?.error || "") === "1357004";
 
+            if (transientFacebookThreadError) {
+              try {
+                const participantIDs = Array.isArray(event.participantIDs) ? event.participantIDs : [];
+                const fallbackThreadInfo = {
+                  threadName: event.threadName || (event.isGroup ? `Group ${threadID}` : `Chat ${threadID}`),
+                  userInfo: participantIDs.map(id => ({
+                    id: String(id),
+                    name: "",
+                    gender: null
+                  })),
+                  adminIDs: [],
+                  nicknames: {},
+                  threadType: event.isGroup ? 2 : 1,
+                  threadTheme: null,
+                  emoji: null,
+                  imageSrc: null,
+                  approvalMode: false
+                };
 
-	// ————————————— CHECK USER DATA ————————————— //
-	if (senderID) {
-		try {
-			const findInCreatingUserData = creatingUserData.find(u => u.userID == senderID);
-			if (!findInCreatingUserData) {
-				if (db.allUserData.some(u => u.userID == senderID))
-					return;
+                await threadsData.create(threadID, fallbackThreadInfo);
+                log.warn("DATABASE", `Facebook thread info unavailable for ${threadID}; using minimal local thread data so commands remain available`);
+              } catch (fallbackError) {
+                global.temp.createThreadDataError.push(threadID);
+                log.err("DATABASE", `Fallback thread creation failed for ${threadID}`, fallbackError);
+              }
+            } else {
+              global.temp.createThreadDataError.push(threadID);
+              log.err("DATABASE", getText("handlerCheckData", "cantCreateThread", threadID), error);
+            }
+          }
+        }
+      }
+    }
+  }
 
-				const userData = await usersData.create(senderID);
-				log.info("DATABASE", `New User: ${senderID} | ${userData.name} | ${config.database.type}`);
-			}
-			else {
-				await findInCreatingUserData.promise;
-			}
-		}
-		catch (err) {
-			if (err.name != "DATA_ALREADY_EXISTS")
-				log.err("DATABASE", getText("handlerCheckData", "cantCreateUser", senderID), err);
-		}
-	}
+  // Do not return early when a thread already exists: new participants still
+  // need their user record created.
+  if (senderID) {
+    const pendingUser = creatingUserData.find(item => String(item.userID) === String(senderID));
+    const userExists = db.allUserData.some(item => String(item.userID) === String(senderID));
+
+    if (pendingUser) {
+      try {
+        await pendingUser.promise;
+      } catch (error) {
+        log.warn("DATABASE", `Pending user creation failed for ${senderID}`, error);
+      }
+    } else if (!userExists) {
+      try {
+        const userData = await usersData.create(senderID);
+        log.info("DATABASE", `New User: ${senderID} | ${userData.name} | ${config.database.type}`);
+      } catch (error) {
+        if (error.name !== "DATA_ALREADY_EXISTS") {
+          log.err("DATABASE", getText("handlerCheckData", "cantCreateUser", senderID), error);
+        }
+      }
+    }
+  }
 };
