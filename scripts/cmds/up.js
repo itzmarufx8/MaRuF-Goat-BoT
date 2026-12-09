@@ -35,17 +35,37 @@ const statsPath = path.join(
 
 function readCommandStats() {
   try {
-    return fs.readJsonSync(statsPath);
-  } catch (e) {
+    const data = fs.readJsonSync(statsPath);
+    return data && typeof data === "object" && !Array.isArray(data) ? data : {};
+  } catch {
     return {};
   }
 }
 
-function writeCommandStats(data) {
+let commandStats = readCommandStats();
+let statsSaveTimer = null;
+let statsSaveInProgress = false;
+
+async function writeCommandStats() {
+  if (statsSaveInProgress) return;
+  statsSaveInProgress = true;
   try {
-    fs.ensureDirSync(path.dirname(statsPath));
-    fs.writeJsonSync(statsPath, data);
-  } catch (e) {}
+    await fs.ensureDir(path.dirname(statsPath));
+    await fs.writeJson(statsPath, commandStats);
+  } catch (error) {
+    console.error("[UP] Could not save command statistics:", error.message);
+  } finally {
+    statsSaveInProgress = false;
+  }
+}
+
+function scheduleStatsSave() {
+  if (statsSaveTimer) return;
+  statsSaveTimer = setTimeout(async () => {
+    statsSaveTimer = null;
+    await writeCommandStats();
+  }, 5000);
+  statsSaveTimer.unref?.();
 }
 
 module.exports = {
@@ -60,22 +80,22 @@ module.exports = {
   },
 
   onChat: async function ({ event }) {
-    const body = (event.body || "").trim();
-
+    const body = String(event.body || "").trim();
     if (!body) return;
 
-    const match = body.match(
-      /^[^a-zA-Z0-9]*([a-zA-Z0-9_]+)/
-    );
+    const prefix = global.utils.getPrefix(event.threadID);
+    if (!prefix || !body.startsWith(prefix)) return;
 
-    if (!match) return;
+    const commandToken = body.slice(prefix.length).trim().split(/\s+/, 1)[0];
+    if (!commandToken) return;
 
-    const cmd = match[1].toLowerCase();
-    const data = readCommandStats();
+    const aliasTarget = global.GoatBot.aliases?.get(commandToken.toLowerCase());
+    const commandName = String(aliasTarget || commandToken).toLowerCase();
 
-    data[cmd] = (data[cmd] || 0) + 1;
+    if (!global.GoatBot.commands?.has(commandName)) return;
 
-    writeCommandStats(data);
+    commandStats[commandName] = (Number(commandStats[commandName]) || 0) + 1;
+    scheduleStatsSave();
   },
 
   onStart: async function ({ api, event }) {
@@ -223,8 +243,7 @@ async function generateHUD({ timestamp }) {
     }
   }
 
-  const stats =
-    readCommandStats();
+  const stats = commandStats;
 
   const topCommands =
     Object.entries(stats)
