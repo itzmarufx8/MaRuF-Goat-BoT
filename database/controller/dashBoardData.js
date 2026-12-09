@@ -361,7 +361,7 @@ module.exports = async function (databaseType, dashBoardModel, fakeGraphql) {
 		return new Promise((resolve, reject) => {
 			taskQueue.push(async function () {
 				try {
-					if (typeof threadID != "string") {
+					if (typeof email !== "string" || !email.trim()) {
 						throw new CustomError({
 							name: "INVALID_EMAIL",
 							message: `The first argument (email) must be a string, not a ${typeof email}`
