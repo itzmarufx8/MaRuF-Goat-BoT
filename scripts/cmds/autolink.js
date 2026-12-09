@@ -4,6 +4,8 @@ const os = require("os");
 const axios = require("axios");
 
 const API_BASE = "https://eryxenx.agi.bd/api/alldl";
+const activeThreads = new Set();
+const lastProcessedAt = new Map();
 
 module.exports = {
  config: {
@@ -20,6 +22,9 @@ module.exports = {
 
  onChat: async function ({ api, event }) {
  const threadID = event.threadID;
+ const now = Date.now();
+ if (activeThreads.has(threadID)) return;
+ if (now - (lastProcessedAt.get(threadID) || 0) < 10000) return;
  const messageID = event.messageID;
  const message = event.body || "";
 
@@ -28,8 +33,16 @@ module.exports = {
  if (!linkMatches || linkMatches.length === 0) return;
 
  const uniqueLinks = [...new Set(linkMatches)];
- const supportedLinks = uniqueLinks.filter(detectPlatform);
+ const supportedLinks = uniqueLinks.filter(detectPlatform).slice(0, 2);
  if (supportedLinks.length === 0) return;
+
+ activeThreads.add(threadID);
+ lastProcessedAt.set(threadID, now);
+ if (lastProcessedAt.size > 2000) {
+ for (const [id, time] of lastProcessedAt) {
+ if (now - time > 60 * 60 * 1000) lastProcessedAt.delete(id);
+ }
+ }
 
  try { api.setMessageReaction("🎗️", messageID, () => {}, true); } catch {}
 
@@ -114,6 +127,8 @@ module.exports = {
  try { api.setMessageReaction(finalReaction, messageID, () => {}, true); } catch {}
  } catch (err) {
  try { api.setMessageReaction("❌", messageID, () => {}, true); } catch {}
+ } finally {
+ activeThreads.delete(threadID);
  }
  }
 };
