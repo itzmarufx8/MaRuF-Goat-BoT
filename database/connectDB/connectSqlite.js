@@ -7,7 +7,7 @@ module.exports = async function () {
 	const databasePath = path.join(dataDir, "data.sqlite");
 	const sequelize = new Sequelize({
 		dialect: "sqlite",
-		host: databasePath,
+		storage: databasePath,
 		logging: false
 	});
 
