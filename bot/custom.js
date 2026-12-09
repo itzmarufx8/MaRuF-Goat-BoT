@@ -1,16 +1,25 @@
 const { log } = global.utils;
 
-module.exports = async function ({ api, threadModel, userModel, dashBoardModel, globalModel, threadsData, usersData, dashBoardData, globalData, getText }) {
-	// This is where you can add your custom code to the bot.
-	// The bot will run this code every time it starts up (after logging in and loading data from the database).
+const REFRESH_INTERVAL_MS = 48 * 60 * 60 * 1000;
 
-	setInterval(async () => {
-		api.refreshFb_dtsg()
-			.then(() => {
-				log.succes("refreshFb_dtsg", getText("custom", "refreshedFb_dtsg"));
-			})
-			.catch((err) => {
-				log.error("refreshFb_dtsg", getText("custom", "refreshedFb_dtsgError"), err);
-			});
-	}, 1000 * 60 * 60 * 48); // 48h
+module.exports = async function ({ api, getText }) {
+  if (!api || typeof api.refreshFb_dtsg !== "function") {
+    log.warn("FB_DTSG", "Refresh API is unavailable; automatic refresh is disabled.");
+    return;
+  }
+
+  if (global.fbDtsgRefreshTimer) {
+    clearInterval(global.fbDtsgRefreshTimer);
+  }
+
+  global.fbDtsgRefreshTimer = setInterval(async () => {
+    try {
+      await api.refreshFb_dtsg();
+      log.success("FB_DTSG", getText("custom", "refreshedFb_dtsg"));
+    } catch (error) {
+      log.error("FB_DTSG", getText("custom", "refreshedFb_dtsgError"), error);
+    }
+  }, REFRESH_INTERVAL_MS);
+
+  global.fbDtsgRefreshTimer.unref?.();
 };
