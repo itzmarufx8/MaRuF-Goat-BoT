@@ -30,7 +30,7 @@ const { creatingThreadData } = global.client.database;
 
 module.exports = async function (databaseType, threadModel, api, fakeGraphql) {
 	let Threads = [];
-	const pathThreadsData = path.join(__dirname, "..", "data/threadsData.json");
+	const pathThreadsData = path.join(__dirname, "..", "..", "runtime-data", "threadsData.json");
 
 	switch (databaseType) {
 		case "mongodb": {
