@@ -7,3 +7,4 @@ yarn-error.log*
 .env.*
 database/*.json
 database/*.sqlite
+database/e2ee/
