@@ -17,8 +17,8 @@ module.exports = {
 ━━━━━━━━━━━━━━━━━━━━
 👑 Name: ${info.threadName || "Unnamed"}
 🆔 TID: ${event.threadID}
-👥 Members: ${info.participantIDs.length}
-🛡️ Admins: ${info.adminIDs.length}
+👥 Members: ${(info.participantIDs || []).length}
+🛡️ Admins: ${(info.adminIDs || []).length}
 🔒 Approval: ${info.approvalMode ? "On" : "Off"}
 💬 Emoji: ${info.emoji || "None"}
 ━━━━━━━━━━━━━━━━━━━━`;
