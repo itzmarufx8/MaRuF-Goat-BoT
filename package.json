@@ -1,7 +1,7 @@
 {
-  "name": "goatbot-pro",
+  "name": "maruf-goat-bot",
   "version": "7.1.5",
-  "description": "OmegA-customized Facebook Messenger bot framework based on Goat Bot V2 (originally by NTKhang).",
+  "description": "Maruf Goat Bot — a customizable Facebook Messenger automation bot.",
   "main": "index.js",
   "engines": {
     "node": "20.x",
@@ -56,7 +56,7 @@
     "test:secure-session": "node --test bot/login/secureSession.test.js",
     "test:fca-provider": "node --test bot/login/fcaProvider.test.js"
   },
-  "author": "NTKhang",
+  "author": "Maruf Goat Bot",
   "license": "MIT",
   "repository": {
     "type": "git",
