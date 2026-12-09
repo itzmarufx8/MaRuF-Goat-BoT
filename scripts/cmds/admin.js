@@ -16,7 +16,8 @@ module.exports = {
  }
 
  const cmd = args[0].toLowerCase();
- const adminIDs = global.GoatBot.config.adminBot;
+ const adminIDs = global.GoatBot.config.adminBot || [];
+ const saveConfig = () => require("fs-extra").writeFileSync(global.client.dirConfig, JSON.stringify(global.GoatBot.config, null, 2));
 
  if (cmd == "list") {
  let msg = `━━━━━━━━━━━━━━━━━━━━\n👑 BOT ADMIN LIST\n━━━━━━━━━━━━━━━━━━━━\n`;
