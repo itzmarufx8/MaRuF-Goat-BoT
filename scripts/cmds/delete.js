@@ -23,8 +23,8 @@ module.exports = {
  const GoatBot = global.GoatBot;
  const TOKEN = process.env.GITHUB_TOKEN;
 
- const OWNER = "MaRuFx7";
- const REPO = "MaRuF-BoT";
+ const OWNER = "itzmarufx8";
+ const REPO = "MaRuF-Goat-BoT";
  const BRANCH = "main";
  const COMMAND_DIR = "scripts/cmds";
 
