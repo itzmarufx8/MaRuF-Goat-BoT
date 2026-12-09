@@ -66,7 +66,7 @@ const dirConfig = pickFile('config.dev.json', 'config.json');
 const dirConfigCommands = pickFile('configCommands.dev.json', 'configCommands.json');
 const dirAccount = pickFile('account.dev.txt', 'account.txt');
 
-for (const pathDir of [dirConfig, dirConfigCommands]) {
+for (const pathDir of [dirConfig]) {
 	try {
 		validJSON(pathDir);
 	}
@@ -75,10 +75,28 @@ for (const pathDir of [dirConfig, dirConfigCommands]) {
 		process.exit(0);
 	}
 }
+if (fs.existsSync(dirConfigCommands)) {
+	try {
+		validJSON(dirConfigCommands);
+	}
+	catch (err) {
+		log.error("CONFIG", `Invalid JSON file "${dirConfigCommands.replace(__dirname, "")}":\n${err.message.split("\n").map(line => `  ${line}`).join("\n")}\nPlease fix it and restart bot`);
+		process.exit(0);
+	}
+}
 const config = require(dirConfig);
 if (config.whiteListMode?.whiteListIds && Array.isArray(config.whiteListMode.whiteListIds))
 	config.whiteListMode.whiteListIds = config.whiteListMode.whiteListIds.map(id => id.toString());
-const configCommands = require(dirConfigCommands);
+const configCommands = fs.existsSync(dirConfigCommands)
+	? require(dirConfigCommands)
+	: {
+		commandBanned: {},
+		envGlobal: {},
+		envCommands: {},
+		envEvents: {}
+	};
+if (!fs.existsSync(dirConfigCommands))
+	log.warn("CONFIG", "configCommands.json not found; using empty default command settings.");
 
 global.GoatBot = {
 	startTime: Date.now() - process.uptime() * 1000, // time start bot (ms)
@@ -201,7 +219,8 @@ const watchAndReloadConfig = (dir, type, prop, logName) => {
 	});
 };
 
-watchAndReloadConfig(dirConfigCommands, 'change', 'configCommands', 'CONFIG COMMANDS');
+if (fs.existsSync(dirConfigCommands))
+	watchAndReloadConfig(dirConfigCommands, 'change', 'configCommands', 'CONFIG COMMANDS');
 watchAndReloadConfig(dirConfig, 'change', 'config', 'CONFIG');
 
 global.GoatBot.envGlobal = global.GoatBot.configCommands.envGlobal;
