@@ -72,7 +72,7 @@ module.exports = async function (api, createLine) {
   console.log(chalk.green(bigText));
   log.info('DATABASE', 'Loading system resources…');
 
-  const controller = await require(path.join(__dirname, '..', '..', 'database/controller/index.js'))(api);
+  const controller = await require(path.join(__dirname, '..', '..', 'db-core/controller/index.js'))(api);
   const {
     threadModel, userModel, dashBoardModel, globalModel,
     threadsData, usersData, dashBoardData, globalData, sequelize
@@ -82,7 +82,7 @@ module.exports = async function (api, createLine) {
   log.info('DATABASE', '👥 Users database loaded successfully');
 
   const AUTO_SYNC_MIN_INTERVAL_MS = 6 * 60 * 60 * 1000;
-  const lastAutoSyncPath = path.join(__dirname, '..', '..', 'database/data/lastAutoSync.json');
+  const lastAutoSyncPath = path.join(__dirname, '..', '..', 'runtime-data/lastAutoSync.json');
   let shouldAutoSync = true;
   let lastAutoSyncAt = 0;
 
