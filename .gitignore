@@ -8,8 +8,7 @@ Fca_Database/
 goatstore_dircache.json
 goatstore_sync_cache.json
 scripts/cmds/cache/*.json
-database/data/*.sqlite-journal
 
 # Runtime database and generated state stay outside Git.
-runtime-data/*
-!runtime-data/.gitkeep
+database/data/*
+!database/data/.gitkeep

@@ -31,7 +31,7 @@ const { creatingUserData } = global.client.database;
 
 module.exports = async function (databaseType, userModel, api, fakeGraphql) {
 	let Users = [];
-	const pathUsersData = path.join(__dirname, "..", "..", "runtime-data", "usersData.json");
+	const pathUsersData = path.join(__dirname, "..", "data", "usersData.json");
 
 	switch (databaseType) {
 		case "mongodb": {
