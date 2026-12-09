@@ -45,10 +45,12 @@ function readCommandStats() {
 let commandStats = readCommandStats();
 let statsSaveTimer = null;
 let statsSaveInProgress = false;
+let statsDirty = false;
 
 async function writeCommandStats() {
   if (statsSaveInProgress) return;
   statsSaveInProgress = true;
+  statsDirty = false;
   try {
     await fs.ensureDir(path.dirname(statsPath));
     await fs.writeJson(statsPath, commandStats);
@@ -56,6 +58,7 @@ async function writeCommandStats() {
     console.error("[UP] Could not save command statistics:", error.message);
   } finally {
     statsSaveInProgress = false;
+    if (statsDirty) scheduleStatsSave();
   }
 }
 
@@ -95,6 +98,7 @@ module.exports = {
     if (!global.GoatBot.commands?.has(commandName)) return;
 
     commandStats[commandName] = (Number(commandStats[commandName]) || 0) + 1;
+    statsDirty = true;
     scheduleStatsSave();
   },
 
