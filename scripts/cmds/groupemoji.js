@@ -4,7 +4,7 @@ module.exports = {
  version: "1.0",
  author: "—͞𝐏ʀɪᴍᴇ́",
  countDown: 5,
- role: 0,
+ role: 1,
  shortDescription: "Change group emoji",
  longDescription: "Change group main emoji",
  category: "group",
