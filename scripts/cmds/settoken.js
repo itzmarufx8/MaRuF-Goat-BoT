@@ -1,49 +1,32 @@
-// code from goatstore
-// api: https://store.agi.bd
 module.exports = {
- config: {
- name: "settoken",
- version: "1.0.0",
- author: "—͞𝐏ʀɪᴍᴇ́",
- countDown: 3,
- role: 2,
- description: {
- en: "Set token on variables."
- },
- category: "system",
- guide: {
- en: "{pn} <KEY> <VALUE>"
- }
- },
+  config: {
+    name: "settoken",
+    version: "1.1.0",
+    author: "MaRuF",
+    countDown: 3,
+    role: 2,
+    description: { en: "Set a non-secret runtime environment variable." },
+    category: "owner",
+    guide: { en: "{pn} <KEY> <VALUE> (private chat only)" }
+  },
 
- onStart: async function ({ args, message }) {
- const key = args[0];
- const value = args.slice(1).join(" ");
+  onStart: async function ({ args, message, event }) {
+    if (event.isGroup) {
+      return message.reply("For security, use this command only in a private chat.");
+    }
 
- if (!key ||!value) {
- return message.reply("❀ Provide key & value");
- }
+    const key = String(args[0] || "").trim();
+    const value = args.slice(1).join(" ");
 
- // set
- process.env[key] = value;
+    if (!/^[A-Z_][A-Z0-9_]*$/.test(key) || !value) {
+      return message.reply("Usage: settoken KEY VALUE");
+    }
 
- // checking system
- if (process.env[key] === value) {
- return message.reply(
- "━━━━━━━━━━━━━━━━━━━━━\n" +
- "𓆩 𝘚𝘌𝘛𝘛𝘖𝘒𝘌𝘕 𓆪\n\n" +
- `📂 𝘒𝘦𝘺: ${key}\n` +
- "✅ 𝘛𝘰𝘬𝘦𝘯 𝘴𝘦𝘵 𝘴𝘶𝘤𝘦𝘴𝘴𝘧𝘶𝘭\n" +
- "━━━━━━━━━━━━━━━━━━━━━"
- );
- } else {
- return message.reply(
- "━━━━━━━━━━━━━━━━━━━━━\n" +
- "𓆩 𝘚𝘌𝘛𝘛𝘖𝘒𝘌𝘕 𓆪\n\n" +
- `📂 𝘒𝘦𝘺: ${key}\n` +
- "❌ 𝘍𝘢𝘪𝘭𝘦𝘥 𝘵𝘰 𝘴𝘦𝘵 𝘵𝘰𝘬𝘦𝘯\n" +
- "━━━━━━━━━━━━━━━━━━━━━"
- );
- }
- }
+    if (/(TOKEN|SECRET|PASSWORD|APPSTATE|COOKIE|API.?KEY)/i.test(key)) {
+      return message.reply("Sensitive credentials must be configured in Railway Variables, not sent through Messenger.");
+    }
+
+    process.env[key] = value;
+    return message.reply("Runtime variable set. This change resets when the bot restarts.");
+  }
 };
