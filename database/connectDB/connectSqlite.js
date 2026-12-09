@@ -2,7 +2,7 @@ module.exports = async function () {
 	const { Sequelize } = require("sequelize");
 	const fs = require("fs-extra");
 	const path = require("path");
-	const dataDir = path.join(__dirname, "..", "data");
+	const dataDir = path.join(__dirname, "..");
 	fs.ensureDirSync(dataDir);
 	const databasePath = path.join(dataDir, "data.sqlite");
 	const sequelize = new Sequelize({
