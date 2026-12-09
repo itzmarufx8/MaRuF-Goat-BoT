@@ -82,7 +82,7 @@ module.exports = async function (api, createLine) {
   log.info('DATABASE', '👥 Users database loaded successfully');
 
   const AUTO_SYNC_MIN_INTERVAL_MS = 6 * 60 * 60 * 1000;
-  const lastAutoSyncPath = path.join(__dirname, '..', '..', 'database/data/lastAutoSync.json');
+  const lastAutoSyncPath = path.join(__dirname, '..', '..', 'database/lastAutoSync.json');
   let shouldAutoSync = true;
   let lastAutoSyncAt = 0;
 
