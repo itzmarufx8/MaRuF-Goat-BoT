@@ -12,3 +12,4 @@ scripts/cmds/cache/*.json
 # Runtime database files are stored directly in database/.
 database/*.json
 database/*.sqlite
+database/e2ee/
