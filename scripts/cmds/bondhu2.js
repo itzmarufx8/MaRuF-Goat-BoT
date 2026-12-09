@@ -24,9 +24,6 @@ const BLOCKED_UIDS = [
  "UID_3"
 ];
 
-const FB_ACCESS_TOKEN =
- "6628568379|c1e620fa708a1d5696fb991c1bde5662";
-
 module.exports = {
  config: {
  name: "bondhu2",
@@ -77,7 +74,8 @@ module.exports = {
  event,
  message,
  getLang,
- args
+ args,
+ usersData
  }) {
  let avtPath = null;
  let outputPath = null;
@@ -130,10 +128,7 @@ module.exports = {
  `bondhu2_out_${timestamp}.png`
  );
 
- const avatarURL =
- `https://graph.facebook.com/${target}/picture` +
- `?height=720&width=720` +
- `&access_token=${FB_ACCESS_TOKEN}`;
+ const avatarURL = await usersData.getAvatarUrl(target);
 
  let avatarResponse;
  let templateResponse;
