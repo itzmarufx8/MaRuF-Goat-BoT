@@ -3,7 +3,6 @@ const fs = require("fs-extra");
 const path = require("path");
 const { createCanvas, loadImage } = require("canvas");
 
-const TOKEN = "6628568379|c1e620fa708a1d5696fb991c1bde5662";
 const TEMPLATE_URL = "https://i.ibb.co.com/ynYgrQhk/1790296731426.jpg";
 const BOX = { x: 389, y: 199, w: 206, h: 233 };
 
@@ -39,7 +38,7 @@ module.exports = {
  }
  },
 
- onStart: async function ({ message, event, getLang }) {
+ onStart: async function ({ message, event, getLang, usersData }) {
  const mentionIds = Object.keys(event.mentions || {});
  const uid = event.messageReply
  ? event.messageReply.senderID
@@ -51,8 +50,8 @@ module.exports = {
  const [template, avatarRes] = await Promise.all([
  getTemplate(),
  axios.get(
- `https://graph.facebook.com/${uid}/picture?width=720&height=720&access_token=${TOKEN}`,
- { responseType: "arraybuffer" }
+ await usersData.getAvatarUrl(uid),
+ { responseType: "arraybuffer", timeout: 20000 }
  )
  ]);
 
