@@ -153,3 +153,4 @@ app.notPermissionChangeFbstate=Wala kang pahintulot na baguhin ang fbstate!
 app.notFoundFbstate=Mangyaring ilagay ang fbstate!
 app.changedFbstateSuccess=Matagumpay na nabago ang fbstate!
 app.serverError=May error ang server, mangyaring subukan muli sa ibang pagkakataon!
+handlerEvents.commandNotFound=❌ Hindi command not found: "%1".\n» Type %2help to see all commands.
