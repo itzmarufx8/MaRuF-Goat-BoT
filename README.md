@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="dashboard/images/OmegA-Goatbot_Neon%20Duo.png" alt="OmegA GoatBot — Neon Duo" width="100%" />
-
 <br/>
 
 # <span style="color:#00F5FF">OmegA</span> <span style="color:#FF36D7">GOATBOT</span>
@@ -76,7 +74,7 @@
 ### Install and run
 
 ```bash
-git clone https://github.com/nirzon-islam/OmegA-Goatbot.git
+git clone https://github.com/itzmarufx8/MaRuF-Goat-BoT.git
 cd OmegA-Goatbot
 npm install
 npm start
