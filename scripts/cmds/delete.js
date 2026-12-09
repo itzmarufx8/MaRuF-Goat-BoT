@@ -37,6 +37,7 @@ module.exports = {
  function loadDeletedCommands() {
  try {
  if (!fs.existsSync(deletedFile)) {
+ fs.ensureDirSync(path.dirname(deletedFile));
  fs.writeFileSync(
  deletedFile,
  JSON.stringify([], null, 2)
