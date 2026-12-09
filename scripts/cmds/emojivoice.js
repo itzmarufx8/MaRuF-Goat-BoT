@@ -36,11 +36,15 @@ module.exports = {
   },
 
 
-  onStart: async function ({ event, args, message }) {
+  onStart: async function ({ event, args, message, role }) {
 
     const threadID = String(event.threadID);
 
     const action = (args[0] || "").toLowerCase();
+
+    if ((action === "on" || action === "off") && role < 1) {
+      return message.reply("Only group admins can change Emoji Voice settings.");
+    }
 
 
     if (action === "on") {
@@ -227,6 +231,12 @@ module.exports = {
 
     cooldowns.set(cooldownKey, now + cooldownTime);
 
+    if (cooldowns.size > 5000) {
+      for (const [key, expiresAt] of cooldowns) {
+        if (expiresAt <= now) cooldowns.delete(key);
+      }
+    }
+
 
     const audioUrl = audioList[
 
@@ -241,49 +251,31 @@ module.exports = {
     fs.ensureDirSync(cacheDir);
 
 
-    const filePath = path.join(
+    const extension = new URL(audioUrl).pathname.toLowerCase().endsWith('.mp4') ? '.mp4' : '.mp3';
+    const filePath = path.join(
+      cacheDir,
+      `${encodeURIComponent(triggerKey)}_${Date.now()}_${Math.floor(Math.random() * 1000)}${extension}`
+    );
 
-      cacheDir,
+    try {
+      const response = await axios.get(audioUrl, {
+        responseType: 'arraybuffer',
+        timeout: 15000,
+        maxContentLength: 10 * 1024 * 1024,
+        maxBodyLength: 10 * 1024 * 1024
+      });
 
-      `${encodeURIComponent(triggerKey)}_${Date.now()}_${Math.floor(Math.random() * 1000)}.mp3`
-
-    );
-
-
-    try {
-
-      const response = await axios.get(audioUrl, {
-
-        responseType: "arraybuffer"
-
-      });
-
-
-      fs.writeFileSync(filePath, Buffer.from(response.data));
-
-
-      await message.reply({
-
-        attachment: fs.createReadStream(filePath)
-
-      });
-
-
-      fs.unlink(filePath, err => {
-
-        if (err) console.error("Failed to delete cache file:", err);
-
-      });
-
-
-    } catch (error) {
-
-      console.error(error);
-
-      message.reply("\n");
-
-    }
-
-  }
+      await fs.writeFile(filePath, Buffer.from(response.data));
+      await message.reply({ attachment: fs.createReadStream(filePath) });
+    } catch (error) {
+      console.error('[EMOJI-VOICE] Audio send failed:', error.message);
+    } finally {
+      try {
+        await fs.remove(filePath);
+      } catch (cleanupError) {
+        console.error('[EMOJI-VOICE] Cache cleanup failed:', cleanupError.message);
+      }
+    }
+}
 
 };
