@@ -2,7 +2,7 @@
 
 <br/>
 
-# <span style="color:#00F5FF">Maruf</span> <span style="color:#FF36D7">GOATBOT</span>
+# <span style="color:#00F5FF">Maruf</span> <span style="color:#FF36D7">Goat Bot</span>
 
 ### ⚡ NEON POWER · SMART AUTOMATION · MESSENGER FRAMEWORK ⚡
 
@@ -32,13 +32,13 @@
 
 | Runtime | Framework Base | Default FCA | Maintainer |
 |:---:|:---:|:---:|:---:|
-| **Node.js 20** | **Goat Bot V2** | **@nirzon-islam/omega-fca** | **NirZon** |
+| **Node.js 20** | **Messenger Bot** | **FCA provider** | **Maruf** |
 
 </div>
 
 ## 🌌 About Maruf
 
-**Maruf Goat Bot** is a customized Facebook Messenger bot framework based on [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2), originally created by **NTKhang**. This fork adds custom handlers, interface improvements, automation features and native integration with the Maruf FCA package.
+**Maruf Goat Bot** is a customized Facebook Messenger bot framework based on [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2), originally created by **NTKhang**. This fork adds custom handlers, interface improvements, automation features and integration with the configured FCA provider.
 
 > 💠 Maintained and customized by **Md SalmaN (NirZon)**. Original project and fork credits are preserved below.
 
@@ -75,7 +75,7 @@
 
 ```bash
 git clone https://github.com/itzmarufx8/MaRuF-Goat-BoT.git
-cd Maruf Goat Bot
+cd MaRuF-Goat-BoT
 npm install
 npm start
 ```
