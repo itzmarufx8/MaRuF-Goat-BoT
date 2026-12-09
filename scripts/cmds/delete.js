@@ -30,6 +30,7 @@ module.exports = {
 
  const deletedFile = path.join(
  process.cwd(),
+ "database",
  "deletedCommands.json"
  );
 
