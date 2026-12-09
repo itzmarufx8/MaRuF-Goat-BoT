@@ -30,7 +30,7 @@ const { creatingDashBoardData } = global.client.database;
 
 module.exports = async function (databaseType, dashBoardModel, fakeGraphql) {
 	let Dashboard = [];
-	const pathDashBoardData = path.join(__dirname, "..", "data", "dashBoardData.json");
+	const pathDashBoardData = path.join(__dirname, "..", "dashBoardData.json");
 
 	switch (databaseType) {
 		case "mongodb":
