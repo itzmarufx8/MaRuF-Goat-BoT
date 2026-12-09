@@ -14,6 +14,8 @@ async function loadRemoteImage(url) {
         const response = await axios.get(url, {
             responseType: "arraybuffer",
             timeout: 15000,
+            maxContentLength: 10 * 1024 * 1024,
+            maxBodyLength: 10 * 1024 * 1024,
             headers: {
                 "User-Agent": "Mozilla/5.0"
             }
