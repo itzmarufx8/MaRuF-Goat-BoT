@@ -16,20 +16,26 @@ exports.config = {
 if (!global.resend) global.resend = new Map();
 
 const cachePath = path.join(__dirname, "cache", "resendStatus.json");
+let statusCache = null;
 
 function loadStatus() {
+ if (statusCache) return statusCache;
  try {
  if (!fs.existsSync(cachePath)) {
  fs.writeFileSync(cachePath, JSON.stringify({}), "utf-8");
- return {};
+ statusCache = {};
+ return statusCache;
  }
- return JSON.parse(fs.readFileSync(cachePath, "utf-8"));
+ statusCache = JSON.parse(fs.readFileSync(cachePath, "utf-8"));
+ return statusCache;
  } catch {
- return {};
+ statusCache = {};
+ return statusCache;
  }
 }
 
 function saveStatus(data) {
+ statusCache = data;
  try {
  const dir = path.dirname(cachePath);
  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
@@ -39,10 +45,13 @@ function saveStatus(data) {
  }
 }
 
-exports.onStart = async function({ args, event, message }) {
+exports.onStart = async function({ args, event, message, role }) {
  const threadID = event.threadID;
  const action = (args[0] || "").toLowerCase();
  const status = loadStatus();
+ if ((action === "on" || action === "off") && role < 1) {
+   return message.reply("Only group admins can change Anti-Unsend settings.");
+ }
  if (status[threadID] === undefined) status[threadID] = false;
 
  if (action === "on") {
