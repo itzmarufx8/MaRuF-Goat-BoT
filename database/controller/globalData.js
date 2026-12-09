@@ -30,7 +30,7 @@ const { creatingGlobalData } = global.client.database;
 
 module.exports = async function (databaseType, globalModel, fakeGraphql) {
 	let GlobalData = [];
-	const pathGlobalData = path.join(__dirname, "..", "data", "globalData.json");
+	const pathGlobalData = path.join(__dirname, "..", "globalData.json");
 
 	switch (databaseType) {
 		case "mongodb":
