@@ -100,7 +100,7 @@ for (const t of subTitleArray) {
   const textColor2 = gradient("#9F98E8", '#AFF6CF')(t);
   centerText(textColor2, t.length);
 }
-centerText(gradient('#9F98E8', "#AFF6CF")("Created by Maruf with ♡"), "Created by NTKhang with ♡".length);
+centerText(gradient('#9F98E8', "#AFF6CF")("Created by Maruf with ♡"), "Created by Maruf with ♡".length);
 centerText(gradient('#9F98E8', '#AFF6CF')("Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT"), "Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT".length);
 centerText(gradient("#f5af19", '#f12711')("ALL VERSIONS NOT RELEASED HERE ARE FAKE"), "ALL VERSIONS NOT RELEASED HERE ARE FAKE".length);
 // process.stdout.columns is undefined when output is piped to a file, which
