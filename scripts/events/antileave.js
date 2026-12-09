@@ -40,7 +40,9 @@ module.exports = {
       try {
         await api.addUserToGroup(leftID, threadID);
         await message.send(form);
-      } catch (err) {}
+      } catch (err) {
+        global.utils.log.warn("LEAVE", `Could not re-add participant ${leftID} to thread ${threadID}`, err);
+      }
     }
   }
 };
