@@ -358,3 +358,7 @@ Where supported, settings can be changed from `{prefix}setting` → **Bot Behavi
 <sub>Respect open source · Preserve credits · Build responsibly</sub>
 
 </div>
+
+### Railway / environment setup
+
+For Railway deployments, add your Facebook appstate as a secret environment variable named `FACEBOOK_APPSTATE`. The bot reads this value before falling back to the local `account.txt` file. Do not commit session cookies or appstate to GitHub.
