@@ -2,7 +2,7 @@ const axios = require("axios");
 const fs = require("fs-extra");
 const path = require("path");
 const cheerio = require("cheerio");
-const { exec } = require("child_process");
+const { execFile } = require("child_process");
 const Module = require("module");
 
 const { GoatBot } = global;
@@ -189,10 +189,11 @@ async function fetchCodeFromUrl(url) {
     }
 }
 
-function runCommand(command, options = {}) {
+function runCommand(file, args, options = {}) {
     return new Promise((resolve, reject) => {
-        exec(
-            command,
+        execFile(
+            file,
+            args,
             {
                 ...options,
                 windowsHide: true,
@@ -205,10 +206,7 @@ function runCommand(command, options = {}) {
                     return reject(error);
                 }
 
-                resolve({
-                    stdout,
-                    stderr
-                });
+                resolve({ stdout, stderr });
             }
         );
     });
@@ -295,10 +293,9 @@ async function installMissingPackages(code) {
 
         try {
             await runCommand(
-                `npm install ${packageName} --save`,
-                {
-                    cwd: process.cwd()
-                }
+                "npm",
+                ["install", packageName, "--save"],
+                { cwd: process.cwd() }
             );
 
             installed.push(packageName);
