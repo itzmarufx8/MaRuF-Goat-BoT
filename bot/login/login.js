@@ -70,7 +70,7 @@ function centerText(_0x4f9e3a, _0x5dd3db) {
   const _0x46b4da = " ".repeat(_0x1bd1ec > 0x0 ? _0x1bd1ec : 0x0) + _0x4f9e3a + " ".repeat(_0x55e74f > 0x0 ? _0x55e74f : 0x0);
   console.log(_0x46b4da);
 }
-const titles = [["██████╗  ██████╗  █████╗ ████████╗    ██╗   ██╗██████╗", "██╔════╝ ██╔═══██╗██╔══██╗╚══██╔══╝    ██║   ██║╚════██╗", "██║  ███╗██║   ██║███████║   ██║       ██║   ██║ █████╔╝", "██║   ██║██║   ██║██╔══██║   ██║       ╚██╗ ██╔╝██╔═══╝", "╚██████╔╝╚██████╔╝██║  ██║   ██║        ╚████╔╝ ███████╗", "╚═════╝  ╚═════╝ ╚═╝  ╚═╝   ╚═╝         ╚═══╝  ╚══════╝"], ["█▀▀ █▀█ ▄▀█ ▀█▀  █▄▄ █▀█ ▀█▀  █░█ ▀█", "█▄█ █▄█ █▀█ ░█░  █▄█ █▄█ ░█░  ▀▄▀ █▄"], ["M A R U F  G O A T  B O T  @" + currentVersion], ["GOATBOT V2"]];
+const titles = [["██████╗  ██████╗  █████╗ ████████╗    ██╗   ██╗██████╗", "██╔════╝ ██╔═══██╗██╔══██╗╚══██╔══╝    ██║   ██║╚════██╗", "██║  ███╗██║   ██║███████║   ██║       ██║   ██║ █████╔╝", "██║   ██║██║   ██║██╔══██║   ██║       ╚██╗ ██╔╝██╔═══╝", "╚██████╔╝╚██████╔╝██║  ██║   ██║        ╚████╔╝ ███████╗", "╚═════╝  ╚═════╝ ╚═╝  ╚═╝   ╚═╝         ╚═══╝  ╚══════╝"], ["█▀▀ █▀█ ▄▀█ ▀█▀  █▄▄ █▀█ ▀█▀  █░█ ▀█", "█▄█ █▄█ █▀█ ░█░  █▄█ █▄█ ░█░  ▀▄▀ █▄"], ["M A R U F  G O A T  B O T  @" + currentVersion], ["MARUF GOAT BOT"]];
 const maxWidth = process.stdout.columns;
 const title = titles[Math.floor(Math.random() * titles.length)];
 console.log(gradient("#f5af19", "#f12711")(createLine(null, true)));
@@ -101,7 +101,7 @@ for (const t of subTitleArray) {
   centerText(textColor2, t.length);
 }
 centerText(gradient('#9F98E8', "#AFF6CF")("Created by Maruf with ♡"), "Created by NTKhang with ♡".length);
-centerText(gradient('#9F98E8', '#AFF6CF')("Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT"), "Source code: https://github.com/ntkhang03/Goat-Bot-V2".length);
+centerText(gradient('#9F98E8', '#AFF6CF')("Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT"), "Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT".length);
 centerText(gradient("#f5af19", '#f12711')("ALL VERSIONS NOT RELEASED HERE ARE FAKE"), "ALL VERSIONS NOT RELEASED HERE ARE FAKE".length);
 // process.stdout.columns is undefined when output is piped to a file, which
 // made every banner separator collapse to a single character. These are plain
