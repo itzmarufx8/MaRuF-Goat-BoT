@@ -96,7 +96,11 @@ module.exports = {
  // 8. Fallback: public API key
  // ⚠️ Note: This is a public key. If it stops working, get your own free key:
  // https://api.imgbb.com/
- const fallbackKey = "6d207e02198a847aa98d0a2a901485a5";
+ const fallbackKey = process.env.IMGBB_API_KEY || "";
+ if (!fallbackKey) {
+   return message.reply("❌ ImgBB upload fallback is unavailable. Configure IMGBB_API_KEY in your host variables.");
+ }
+
  const form2 = new FormData();
  form2.append("image", buffer.toString("base64"));
 
