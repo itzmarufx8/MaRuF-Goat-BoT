@@ -14,7 +14,7 @@ exports.config = {
 
 const axios = require("axios");
 
-const API_KEY = "36a6775c9b57cfae359c449491eaedf9";
+const API_KEY = process.env.IMGBB_API_KEY || "";
 
 exports.onStart = async function () {};
 
