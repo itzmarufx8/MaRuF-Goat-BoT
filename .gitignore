@@ -9,6 +9,6 @@ goatstore_dircache.json
 goatstore_sync_cache.json
 scripts/cmds/cache/*.json
 
-# Runtime database and generated state stay outside Git.
-database/data/*
-!database/data/.gitkeep
+# Runtime database files are stored directly in database/.
+database/*.json
+database/*.sqlite
