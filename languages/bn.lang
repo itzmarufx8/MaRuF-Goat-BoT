@@ -154,3 +154,4 @@ app.notPermissionChangeFbstate=আপনার fbstate পরিবর্তন 
 app.notFoundFbstate=অনুগ্রহ করে fbstate লিখুন!
 app.changedFbstateSuccess=সফলভাবে fbstate পরিবর্তন করা হয়েছে!
 app.serverError=সার্ভারে একটি ত্রুটি হয়েছে, অনুগ্রহ করে পরে আবার চেষ্টা করুন!
+handlerEvents.commandNotFound=❌ কমান্ড পাওয়া যায়নি!\n» "%1" নামে কোনো কমান্ড নেই।\n» সব কমান্ড দেখতে %2help লিখুন।
