@@ -251,10 +251,17 @@ function getExtFromMimeType(mimeType = "") {
 
 function getExtFromUrl(url = "") {
 	if (!url || typeof url !== "string")
-		throw new Error('The first argument (url) must be a string');
-	const reg = /(?<=https:\/\/cdn.fbsbx.com\/v\/.*?\/|https:\/\/video.xx.fbcdn.net\/v\/.*?\/|https:\/\/scontent.xx.fbcdn.net\/v\/.*?\/).*?(\/|\?)/g;
-	const fileName = url.match(reg)[0].slice(0, -1);
-	return fileName.slice(fileName.lastIndexOf(".") + 1);
+		throw new Error("The first argument (url) must be a string");
+
+	try {
+		const pathname = new URL(url).pathname;
+		const fileName = pathname.split("/").filter(Boolean).pop() || "";
+		const match = fileName.match(/\.([a-z0-9]{1,10})$/i);
+		return match ? match[1].toLowerCase() : "unknow";
+	}
+	catch {
+		return "unknow";
+	}
 }
 
 function getPrefix(threadID) {
