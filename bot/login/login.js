@@ -576,7 +576,7 @@ async function startBot(_0x3cad9e) {
   log.info("FCA", `${fcaProvider.packageName} v${fcaProvider.version} (${fcaProvider.provider})`);
   try {
     var _0x41cca2 = path.join(process.cwd(), "account.txt");
-    var _0x11ae53 = process.env.FACEBOOK_APPSTATE || fs.readFileSync(_0x41cca2, 'utf8');
+    var _0x11ae53 = fs.readFileSync(_0x41cca2, 'utf8').trim() || process.env.FACEBOOK_APPSTATE || '';
     var _0x372cb5 = secureSession.validateAppState(_0x11ae53);
     const storedUid = (_0x372cb5.find(cookie => cookie && (cookie.key || cookie.name) === "c_user") || {}).value;
     log.success("APPSTATE", "Appstate structure and account identity validated.");
