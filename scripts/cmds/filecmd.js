@@ -17,8 +17,12 @@ module.exports = {
  return message.reply("𝙋𝙡𝙚𝙖𝙨𝙚 𝙥𝙧𝙤𝙫𝙞𝙙𝙚 𝙛𝙞𝙡𝙚 𝙣𝙖𝙢𝙚!\n𝙀𝙭𝙖𝙢𝙥𝙡𝙚: 𝙛𝙞𝙡𝙚 𝙛𝙤𝙧𝙠");
  }
 
- const fileName = args[0].endsWith(".js")? args[0] : `${args[0]}.js`;
- const filePath = path.join(__dirname, fileName);
+ const requestedName = path.basename(String(args[0]).trim());
+ const fileName = requestedName.endsWith(".js") ? requestedName : `${requestedName}.js`;
+ const filePath = path.resolve(__dirname, fileName);
+ if (path.dirname(filePath) !== path.resolve(__dirname)) {
+   return message.reply("Invalid file name.");
+ }
 
  if (!fs.existsSync(filePath)) {
  return message.reply(`𝙁𝙞𝙡𝙚 𝙣𝙤𝙩 𝙛𝙤𝙪𝙣𝙙: ${args[0]}`);
