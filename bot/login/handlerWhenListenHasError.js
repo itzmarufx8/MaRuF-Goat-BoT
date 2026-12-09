@@ -1,6 +1,6 @@
 const axios = require('axios');
-function filterAddress(address) {
-	return address.split(/[,;\s]/).map(id => id.trim()).filter(id => id);
+function filterAddress(address = "") {
+	return String(address || "").split(/[,;\s]/).map(id => id.trim()).filter(Boolean);
 }
 // this is handler will run when listen has error (api.listenMqtt)
 // such as when account is banned by facebook, password is changed, etc...
@@ -75,7 +75,7 @@ module.exports = async function ({ api, threadModel, userModel, dashBoardModel, 
 	if (configNotiWhenListenMqttError.discordHook?.enable == true) {
 		let highlightCode = error;
 		const content = `**Has error when listen message in Goat Bot id: ${botID}:**\n\`\`\`json\n{highlightCode}\n\`\`\``;
-		const contentLength = content.replace("{highlightCode}").length;
+		const contentLength = content.replace("{highlightCode}", "").length;
 		if (typeof error == "object" && !error.stack)
 			highlightCode = JSON.stringify(error, null, 2);
 		else if (error.stack)
