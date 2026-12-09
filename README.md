@@ -361,4 +361,4 @@ Where supported, settings can be changed from `{prefix}setting` → **Bot Behavi
 
 ### Railway / environment setup
 
-For Railway deployments, add your Facebook appstate JSON array as a secret environment variable named `FACEBOOK_APPSTATE`. The bot reads this value before falling back to the local `account.txt` file. Do not commit session cookies or appstate to GitHub.
+For Railway deployments, add your Facebook appstate JSON array as a secret environment variable named `FACEBOOK_APPSTATE`. The bot reads this value before falling back to the local `account.txt` file. Do not commit session cookies or appstate to GitHub. If you use the ImgBB upload commands, also set `IMGBB_API_KEY` in Railway Variables.
