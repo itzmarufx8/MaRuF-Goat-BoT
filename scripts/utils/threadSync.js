@@ -124,12 +124,10 @@ const createThreadSync = ({ api, threadsData }) => {
 
 			const batchResults = await Promise.allSettled(
 				batch.map(thread => {
-					const threadID = thread.threadID || thread.id;
-
-					if (!threadID)
-						throw new Error("Missing thread ID");
-
-					return syncThread(threadID);
+					const threadID = thread?.threadID || thread?.id;
+					return threadID
+						? syncThread(threadID)
+						: Promise.reject(new Error("Missing thread ID"));
 				})
 			);
 
