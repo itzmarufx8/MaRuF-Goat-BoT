@@ -34,7 +34,7 @@ exports.onChat = async function({event: z, api: y}){
 ━━━━━━━━━━━━━━━━━━━━
 👉___কিন্তু এতই Fork নেওয়ার ইচ্ছা থাকলে আকাশ ভাইয়ের Fork নিতে পারেন -!😘🔥
 ━━━━━━━━━━━━━━━━━━━━
-https://github.com/EryXenX/GoatBot-Pro.git
+https://github.com/itzmarufx8/MaRuF-Goat-BoT.git
 ━━━━━━━━━━━━━━━━━━━━`,
  t,
  z.messageID
