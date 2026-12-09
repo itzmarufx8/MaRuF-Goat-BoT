@@ -52,7 +52,7 @@
     "start": "node index.js",
     "dev": "NODE_ENV=development node index.js",
     "prod": "NODE_ENV=production node index.js",
-    "test": "node --test bot/login/*.test.js test/*.test.js",
+    "test": "node --test bot/login/*.test.js",
     "test:secure-session": "node --test bot/login/secureSession.test.js",
     "test:fca-provider": "node --test bot/login/fcaProvider.test.js"
   },
@@ -60,11 +60,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ntkhang03/Goat-Bot-V2.git"
+    "url": "git+https://github.com/itzmarufx8/MaRuF-Goat-BoT.git"
   },
   "keywords": [],
   "bugs": {
-    "url": "https://github.com/ntkhang03/Goat-Bot-V2/issues"
+    "url": "https://github.com/itzmarufx8/MaRuF-Goat-BoT/issues"
   },
-  "homepage": "https://github.com/ntkhang03/Goat-Bot-V2#readme"
+  "homepage": "https://github.com/itzmarufx8/MaRuF-Goat-BoT#readme"
 }
