@@ -37,8 +37,9 @@ module.exports = {
  try {
  const uInfo = await api.getUserInfo(uid);
  const uName = uInfo[uid].name;
- if (adminIDs.includes(uid)) return api.sendMessage(`⚠️ Already Admin: ${uName}`, threadID, messageID);
+ if (adminIDs.map(String).includes(uid)) return api.sendMessage(`⚠️ Already Admin: ${uName}`, threadID, messageID);
  adminIDs.push(uid);
+ saveConfig();
  return api.sendMessage(`✅ ADMIN ADDED\n👤 ${uName}\n🆔 ${uid}`, threadID, messageID);
  } catch { return api.sendMessage(`❌ UID Not Found`, threadID, messageID); }
  }
