@@ -11,10 +11,7 @@ process.on('uncaughtException', error => {
         else console.error(error);
 });
 
-const axios = require("axios");
 const fs = require("fs-extra");
-const nodemailer = require("nodemailer");
-const { execSync } = require('child_process');
 const log = require('./bot/log.js');
 
 const express = require("express");
@@ -40,18 +37,15 @@ const path = require("path");
 process.env.BLUEBIRD_W_FORGOTTEN_RETURN = 0; // Disable warning: "Warning: a promise was created in a handler but was not returned from it"
 
 function validJSON(pathDir) {
+	if (!fs.existsSync(pathDir))
+		throw new Error(`File "${pathDir}" not found`);
+
 	try {
-		if (!fs.existsSync(pathDir))
-			throw new Error(`File "${pathDir}" not found`);
-		execSync(`npx jsonlint "${pathDir}"`, { stdio: 'pipe' });
+		JSON.parse(fs.readFileSync(pathDir, "utf8"));
 		return true;
 	}
 	catch (err) {
-		let msgError = err.message;
-		msgError = msgError.split("\n").slice(1).join("\n");
-		const indexPos = msgError.indexOf("    at");
-		msgError = msgError.slice(0, indexPos != -1 ? indexPos - 1 : msgError.length);
-		throw new Error(msgError);
+		throw new Error(`Invalid JSON in ${path.basename(pathDir)}: ${err.message}`);
 	}
 }
 
@@ -72,7 +66,7 @@ for (const pathDir of [dirConfig]) {
 	}
 	catch (err) {
 		log.error("CONFIG", `Invalid JSON file "${pathDir.replace(__dirname, "")}":\n${err.message.split("\n").map(line => `  ${line}`).join("\n")}\nPlease fix it and restart bot`);
-		process.exit(0);
+		process.exit(1);
 	}
 }
 if (fs.existsSync(dirConfigCommands)) {
