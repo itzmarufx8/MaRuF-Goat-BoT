@@ -28,9 +28,9 @@ module.exports = {
                 bn: { noMention: "❌ | কাউকে mention করুন বা reply করুন!", error: "❌ | তৈরি করতে সমস্যা হয়েছে।" }
         },
 
-        onStart: async function ({ event, message, getLang, args }) {
+        onStart: async function ({ event, message, getLang, args, usersData }) {
                 try {
-                        const targetID = Object.keys(event.mentions)[0]
+                        const targetID = Object.keys(event.mentions || {})[0]
                                 || (event.messageReply ? event.messageReply.senderID : null)
                                 || (args[0] && /^\d+$/.test(args[0]) ? args[0] : null)
                                 || event.senderID;
@@ -40,8 +40,8 @@ module.exports = {
                         const outputPath = __dirname + "/cache/bondhu_out_" + ts + ".png";
 
                         const [avatarRes, templateRes] = await Promise.all([
-                                axios.get("https://graph.facebook.com/" + targetID + "/picture?height=720&width=720&access_token=6628568379%7Cc1e620fa708a1d5696fb991c1bde5662", { responseType: "arraybuffer" }),
-                                axios.get(TEMPLATE_URL, { responseType: "arraybuffer" })
+                                axios.get(await usersData.getAvatarUrl(targetID), { responseType: "arraybuffer", timeout: 20000 }),
+                                axios.get(TEMPLATE_URL, { responseType: "arraybuffer", timeout: 20000 })
                         ]);
 
                         fs.writeFileSync(avtPath, Buffer.from(avatarRes.data));
