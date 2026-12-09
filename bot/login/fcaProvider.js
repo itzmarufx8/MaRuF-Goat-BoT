@@ -76,7 +76,7 @@ function buildFcaLoginOptions(config = {}, accountId = "", env = process.env, lo
     throw new TypeError("Configured Signal module is not compatible with OmegA-FCA");
   }
   const path = require("path");
-  const storageRoot = env.OMEGA_E2EE_STORAGE_PATH || path.join(process.cwd(), "data", "e2ee");
+  const storageRoot = env.OMEGA_E2EE_STORAGE_PATH || path.join(process.cwd(), "database", "e2ee");
   options.e2ee = {
     enabled: true,
     storagePath: path.join(path.resolve(storageRoot), String(accountId)),
