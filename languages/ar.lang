@@ -153,3 +153,4 @@ app.notPermissionChangeFbstate=ليس لديك صلاحية لتغيير fbstate
 app.notFoundFbstate=يرجى إدخال fbstate!
 app.changedFbstateSuccess=تم تغيير fbstate بنجاح!
 app.serverError=حدث خطأ في الخادم، يرجى المحاولة مرة أخرى لاحقاً!
+handlerEvents.commandNotFound=❌ الأمر "%1" غير موجود.\n» اكتب %2help لعرض جميع الأوامر.
