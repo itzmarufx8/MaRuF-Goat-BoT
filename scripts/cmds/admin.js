@@ -1,100 +1,78 @@
+"use strict";
+
 const fs = require("fs-extra");
+const path = require("path");
 
 module.exports = {
   config: {
     name: "admin",
-    version: "2.0",
+    version: "3.0.0",
     author: "MaRuF",
+    countDown: 3,
     role: 2,
-    category: "group",
-    guide: "{pn} add/remove/list <uid>/reply"
+    shortDescription: "Manage bot administrators",
+    longDescription: "Add, remove and list bot administrators",
+    category: "owner",
+    guide: "{pn} add <uid> | remove <uid> | list (or reply to a user)"
   },
 
   onStart: async function ({ api, event, args, message }) {
     const { threadID, messageID, messageReply } = event;
-    const config = global.GoatBot.config;
-    const adminIDs = Array.isArray(config.adminBot) ? config.adminBot : [];
-    const cmd = args[0]?.toLowerCase();
+    const config = global.GoatBot?.config;
+    const adminIDs = config?.adminBot;
 
     const send = text => api.sendMessage(text, threadID, messageID);
+    const action = String(args[0] || "").toLowerCase();
 
-    if (!cmd)
-      return message.SyntaxError();
-
-    const getUID = () => {
-      const uid = args[1] || messageReply?.senderID;
-      return uid && /^\d+$/.test(String(uid)) ? String(uid) : null;
-    };
-
-    const getName = async uid => {
-      try {
-        const info = await api.getUserInfo(uid);
-        return info?.[uid]?.name || uid;
-      } catch {
-        return uid;
-      }
-    };
-
-    const saveConfig = () => {
-      config.adminBot = adminIDs;
-      fs.writeFileSync(
-        global.client.dirConfig,
-        JSON.stringify(config, null, 2)
-      );
-    };
-
-    if (cmd === "list") {
-      if (!adminIDs.length)
-        return send("👑 Ꭺᴅᴍɪɴ Ꮮɪꜱᴛ\n\nᏁᴏ Ꭺᴅᴍɪɴꜱ ꜰᴏᴜɴᴅ.");
-
-      const users = await Promise.all(
-        adminIDs.map(async (id, index) => {
-          const uid = String(id);
-          return `${index + 1}. ${await getName(uid)} · ${uid}`;
-        })
-      );
-
-      return send(`👑 Ꭺᴅᴍɪɴ Ꮮɪꜱᴛ\n\n${users.join("\n")}`);
+    if (!config || !Array.isArray(adminIDs)) {
+      return send("Ꭾʀᴏ | ❌ ʙᴏᴛ ᴀᴅᴍɪɴ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ᴀᴠᴀɪʟᴀʙʟᴇ.");
     }
+    if (!action) return message.SyntaxError();
 
-    if (cmd === "add" || cmd === "remove") {
-      const uid = getUID();
+    if (action === "list") {
+      if (!adminIDs.length) return send("Ꭾʀᴏ | 👑 ɴᴏ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ꜰᴏᴜɴᴅ.");
 
-      if (!uid)
-        return send("⚠️ Ꮪᴜᴘᴘʟʏ ᴀ ᴠᴀʟɪᴅ Ꮜɪᴅ ᴏʀ ʀᴇᴘʟʏ ᴛᴏ ᴀ ᴜꜱᴇʀ.");
-
-      const index = adminIDs.findIndex(id => String(id) === uid);
-      const name = await getName(uid);
-
-      if (cmd === "add") {
-        if (index !== -1)
-          return send(`⚠️ Ꭺʟʀᴇᴀᴅʏ Ꭺᴅᴍɪɴ\n✦ Ꮑᴀᴍᴇ: ${name}\n✦ Ꮜɪᴅ: ${uid}`);
-
-        adminIDs.push(uid);
+      const rows = await Promise.all(adminIDs.map(async (value, index) => {
+        const uid = String(value);
+        let name = uid;
         try {
-          saveConfig();
-        } catch (error) {
-          adminIDs.pop();
-          return send(`❌ Ꮯᴏɴꜰɪɢ ꜱᴀᴠᴇ ꜰᴀɪʟᴇᴅ: ${error.message}`);
-        }
-
-        return send(`✅ Ꭺᴅᴍɪɴ Ꭺᴅᴅᴇᴅ\n✦ Ꮑᴀᴍᴇ: ${name}\n✦ Ꮜɪᴅ: ${uid}`);
-      }
-
-      if (index === -1)
-        return send(`⚠️ Ꮑᴏᴛ Ꭺɴ Ꭺᴅᴍɪɴ\n✦ Ꮑᴀᴍᴇ: ${name}\n✦ Ꮜɪᴅ: ${uid}`);
-
-      const removed = adminIDs.splice(index, 1)[0];
-      try {
-        saveConfig();
-      } catch (error) {
-        adminIDs.splice(index, 0, removed);
-        return send(`❌ Ꮯᴏɴꜰɪɢ ꜱᴀᴠᴇ ꜰᴀɪʟᴇᴅ: ${error.message}`);
-      }
-
-      return send(`✅ Ꭺᴅᴍɪɴ Ꭱᴇᴍᴏᴠᴇᴅ\n✦ Ꮑᴀᴍᴇ: ${name}\n✦ Ꮜɪᴅ: ${uid}`);
+          const result = await api.getUserInfo(uid);
+          name = result?.[uid]?.name || uid;
+        } catch {}
+        return `${index + 1}. ${name} — ${uid}`;
+      }));
+      return send(`Ꭾʀᴏ | 👑 ʙᴏᴛ ᴀᴅᴍɪɴꜱ (${rows.length})\n━━━━━━━━━━━━━━\n${rows.join("\n")}`);
     }
 
-    return message.SyntaxError();
+    if (action !== "add" && action !== "remove") return message.SyntaxError();
+
+    const uid = String(args[1] || messageReply?.senderID || "").trim();
+    if (!/^\d{5,25}$/.test(uid)) {
+      return send("Ꭾʀᴏ | ⚠️ ᴠᴀʟɪᴅ ᴜɪᴅ ᴅᴀᴏ ᅳ ɴᴀ ʜᴏʟᴇ ᴇᴋᴊᴏɴᴋᴇ ʀᴇᴘʟʏ ᴋᴏʀᴏ.");
+    }
+
+    const index = adminIDs.findIndex(id => String(id) === uid);
+    if (action === "add" && index !== -1) return send(`Ꭾʀᴏ | ⚠️ ᴀʟʀᴇᴀᴅʏ ᴀᴅᴍɪɴ\nᴜɪᴅ: ${uid}`);
+    if (action === "remove" && index === -1) return send(`Ꭾʀᴏ | ⚠️ ᴛʜɪꜱ ᴜɪᴅ ɪꜱ ɴᴏᴛ ᴀ ʙᴏᴛ ᴀᴅᴍɪɴ\nᴜɪᴅ: ${uid}`);
+
+    const previous = adminIDs.slice();
+    if (action === "add") adminIDs.push(uid);
+    else adminIDs.splice(index, 1);
+
+    try {
+      const configPath = global.client?.dirConfig;
+      if (!configPath) throw new Error("Config path is not configured.");
+      await fs.ensureDir(path.dirname(configPath));
+      const tempPath = `${configPath}.tmp`;
+      await fs.writeFile(tempPath, JSON.stringify(config, null, 2) + "\n", "utf8");
+      await fs.move(tempPath, configPath, { overwrite: true });
+    }
+    catch (error) {
+      config.adminBot = previous;
+      adminIDs.splice(0, adminIDs.length, ...previous);
+      return send(`Ꭾʀᴏ | ❌ ᴄᴏɴꜰɪɢ ꜱᴀᴠᴇ ꜰᴀɪʟᴇᴅ\n${String(error.message || error).slice(0, 250)}`);
+    }
+
+    return send(`Ꭾʀᴏ | ✅ ʙᴏᴛ ᴀᴅᴍɪɴ ${action === "add" ? "ᴀᴅᴅᴇᴅ" : "ʀᴇᴍᴏᴠᴇᴅ"}\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}`);
   }
 };
