@@ -1,706 +1,706 @@
 module.exports = {
 	// You can customize the language here or directly in the command files
 	onlyadminbox: {
-		description: "turn on/off only admin box can use bot",
+		description: "ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ᴏɴʟʏ ᴀᴅᴍɪɴ ʙᴏx ᴄᴀɴ ᴜꜱᴇ ʙᴏᴛ",
 		guide: "   {pn} [on | off]",
 		text: {
-			turnedOn: "Turned on the mode only admin of group can use bot",
-			turnedOff: "Turned off the mode only admin of group can use bot",
-			syntaxError: "Syntax error, only use {pn} on or {pn} off"
+			turnedOn: "ᴛᴜʀɴᴇᴅ ᴏɴ ᴛʜᴇ ᴍᴏᴅᴇ ᴏɴʟʏ ᴀᴅᴍɪɴ ᴏꜰ ɢʀᴏᴜᴘ ᴄᴀɴ ᴜꜱᴇ ʙᴏᴛ",
+			turnedOff: "ᴛᴜʀɴᴇᴅ ᴏꜰꜰ ᴛʜᴇ ᴍᴏᴅᴇ ᴏɴʟʏ ᴀᴅᴍɪɴ ᴏꜰ ɢʀᴏᴜᴘ ᴄᴀɴ ᴜꜱᴇ ʙᴏᴛ",
+			syntaxError: "ꜱʏɴᴛᴀx ᴇʀʀᴏʀ, ᴏɴʟʏ ᴜꜱᴇ {pn} on ᴏʀ {pn} off"
 		}
 	},
 	adduser: {
-		description: "Add user to box chat of you",
+		description: "ᴀᴅᴅ ᴜꜱᴇʀ ᴛᴏ ʙᴏx ᴄʜᴀᴛ ᴏꜰ ʏᴏᴜ",
 		guide: "   {pn} [link profile | uid]",
 		text: {
-			alreadyInGroup: "Already in group",
-			successAdd: "- Successfully added %1 members to the group",
-			failedAdd: "- Failed to add %1 members to the group",
-			approve: "- Added %1 members to the approval list",
-			invalidLink: "Please enter a valid facebook link",
-			cannotGetUid: "Cannot get uid of this user",
-			linkNotExist: "This profile url does not exist",
-			cannotAddUser: "Bot is blocked or this user blocked strangers from adding to the group"
+			alreadyInGroup: "ᴀʟʀᴇᴀᴅʏ ɪɴ ɢʀᴏᴜᴘ",
+			successAdd: "- ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴀᴅᴅᴇᴅ %1 members ᴛᴏ ᴛʜᴇ ɢʀᴏᴜᴘ",
+			failedAdd: "- ꜰᴀɪʟᴇᴅ ᴛᴏ ᴀᴅᴅ %1 members ᴛᴏ ᴛʜᴇ ɢʀᴏᴜᴘ",
+			approve: "- ᴀᴅᴅᴇᴅ %1 members ᴛᴏ ᴛʜᴇ ᴀᴘᴘʀᴏᴠᴀʟ ʟɪꜱᴛ",
+			invalidLink: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ꜰᴀᴄᴇʙᴏᴏᴋ ʟɪɴᴋ",
+			cannotGetUid: "ᴄᴀɴɴᴏᴛ ɢᴇᴛ ᴜɪᴅ ᴏꜰ ᴛʜɪꜱ ᴜꜱᴇʀ",
+			linkNotExist: "ᴛʜɪꜱ ᴘʀᴏꜰɪʟᴇ ᴜʀʟ ᴅᴏᴇꜱ ɴᴏᴛ ᴇxɪꜱᴛ",
+			cannotAddUser: "ʙᴏᴛ ɪꜱ ʙʟᴏᴄᴋᴇᴅ ᴏʀ ᴛʜɪꜱ ᴜꜱᴇʀ ʙʟᴏᴄᴋᴇᴅ ꜱᴛʀᴀɴɢᴇʀꜱ ꜰʀᴏᴍ ᴀᴅᴅɪɴɢ ᴛᴏ ᴛʜᴇ ɢʀᴏᴜᴘ"
 		}
 	},
 	admin: {
-		description: "Add, remove, edit admin role",
-		guide: "   {pn} [add | -a] <uid>: Add admin role for user\n\t  {pn} [remove | -r] <uid>: Remove admin role of user\n\t  {pn} [list | -l]: List all admins",
+		description: "ᴀᴅᴅ, ʀᴇᴍᴏᴠᴇ, ᴇᴅɪᴛ ᴀᴅᴍɪɴ ʀᴏʟᴇ",
+		guide: "   {pn} [add | -a] <uid>: ᴀᴅᴅ ᴀᴅᴍɪɴ ʀᴏʟᴇ ꜰᴏʀ ᴜꜱᴇʀ\ɴ\ᴛ  {pn} [remove | -r] <uid>: ʀᴇᴍᴏᴠᴇ ᴀᴅᴍɪɴ ʀᴏʟᴇ ᴏꜰ ᴜꜱᴇʀ\ɴ\ᴛ  {pn} [list | -l]: ʟɪꜱᴛ ᴀʟʟ ᴀᴅᴍɪɴꜱ",
 		text: {
-			added: "✅ | Added admin role for %1 users:\n%2",
-			alreadyAdmin: "\n⚠️ | %1 users already have admin role:\n%2",
-			missingIdAdd: "⚠️ | Please enter ID or tag user to add admin role",
-			removed: "✅ | Removed admin role of %1 users:\n%2",
-			notAdmin: "⚠️ | %1 users don't have admin role:\n%2",
-			missingIdRemove: "⚠️ | Please enter ID or tag user to remove admin role",
-			listAdmin: "👑 | List of admins:\n%1"
+			added: "✅ | ᴀᴅᴅᴇᴅ ᴀᴅᴍɪɴ ʀᴏʟᴇ ꜰᴏʀ %1 users:\ɴ%2",
+			alreadyAdmin: "\ɴ⚠️ | %1 users ᴀʟʀᴇᴀᴅʏ ʜᴀᴠᴇ ᴀᴅᴍɪɴ ʀᴏʟᴇ:\ɴ%2",
+			missingIdAdd: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɪᴅ ᴏʀ ᴛᴀɢ ᴜꜱᴇʀ ᴛᴏ ᴀᴅᴅ ᴀᴅᴍɪɴ ʀᴏʟᴇ",
+			removed: "✅ | ʀᴇᴍᴏᴠᴇᴅ ᴀᴅᴍɪɴ ʀᴏʟᴇ ᴏꜰ %1 users:\ɴ%2",
+			notAdmin: "⚠️ | %1 users ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴀᴅᴍɪɴ ʀᴏʟᴇ:\ɴ%2",
+			missingIdRemove: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɪᴅ ᴏʀ ᴛᴀɢ ᴜꜱᴇʀ ᴛᴏ ʀᴇᴍᴏᴠᴇ ᴀᴅᴍɪɴ ʀᴏʟᴇ",
+			listAdmin: "👑 | ʟɪꜱᴛ ᴏꜰ ᴀᴅᴍɪɴꜱ:\ɴ%1"
 		}
 	},
 	adminonly: {
-		description: "turn on/off only admin can use bot",
+		description: "ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ᴏɴʟʏ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜꜱᴇ ʙᴏᴛ",
 		guide: "{pn} [on | off]",
 		text: {
-			turnedOn: "Turned on the mode only admin can use bot",
-			turnedOff: "Turned off the mode only admin can use bot",
-			syntaxError: "Syntax error, only use {pn} on or {pn} off"
+			turnedOn: "ᴛᴜʀɴᴇᴅ ᴏɴ ᴛʜᴇ ᴍᴏᴅᴇ ᴏɴʟʏ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜꜱᴇ ʙᴏᴛ",
+			turnedOff: "ᴛᴜʀɴᴇᴅ ᴏꜰꜰ ᴛʜᴇ ᴍᴏᴅᴇ ᴏɴʟʏ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜꜱᴇ ʙᴏᴛ",
+			syntaxError: "ꜱʏɴᴛᴀx ᴇʀʀᴏʀ, ᴏɴʟʏ ᴜꜱᴇ {pn} on ᴏʀ {pn} off"
 		}
 	},
 	all: {
-		description: "Tag all members in your group chat",
+		description: "ᴛᴀɢ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
 		guide: "{pn} [content | empty]"
 	},
 	anime: {
-		description: "random anime image",
-		guide: "{pn} <endpoint>\n   List of endpoint: neko, kitsune, hug, pat, waifu, cry, kiss, slap, smug, punch",
+		description: "ʀᴀɴᴅᴏᴍ ᴀɴɪᴍᴇ ɪᴍᴀɢᴇ",
+		guide: "{pn} <endpoint>\ɴ   ʟɪꜱᴛ ᴏꜰ ᴇɴᴅᴘᴏɪɴᴛ: ɴᴇᴋᴏ, ᴋɪᴛꜱᴜɴᴇ, ʜᴜɢ, ᴘᴀᴛ, ᴡᴀɪꜰᴜ, ᴄʀʏ, ᴋɪꜱꜱ, ꜱʟᴀᴘ, ꜱᴍᴜɢ, ᴘᴜɴᴄʜ",
 		text: {
-			loading: "Initializing image, please wait...",
-			error: "An error occurred, please try again later"
+			loading: "ɪɴɪᴛɪᴀʟɪᴢɪɴɢ ɪᴍᴀɢᴇ, ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ...",
+			error: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ, ᴘʟᴇᴀꜱᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ"
 		}
 	},
 	antichangeinfobox: {
-		description: "Turn on/off anti change info box",
-		guide: "   {pn} avt [on | off]: anti change avatar box chat\n   {pn} name [on | off]: anti change name box chat\n   {pn} theme [on | off]: anti change theme (chủ đề) box chat\n   {pn} emoji [on | off]: anti change emoji box chat",
+		description: "ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ɪɴꜰᴏ ʙᴏx",
+		guide: "   {pn} avt [on | off]: ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴀᴠᴀᴛᴀʀ ʙᴏx ᴄʜᴀᴛ\ɴ   {pn} name [on | off]: ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ɴᴀᴍᴇ ʙᴏx ᴄʜᴀᴛ\ɴ   {pn} theme [on | off]: ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴛʜᴇᴍᴇ (ᴄʜủ đề) ʙᴏx ᴄʜᴀᴛ\ɴ   {pn} emoji [on | off]: ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴇᴍᴏᴊɪ ʙᴏx ᴄʜᴀᴛ",
 		text: {
-			antiChangeAvatarOn: "Turn on anti change avatar box chat",
-			antiChangeAvatarOff: "Turn off anti change avatar box chat",
-			missingAvt: "You have not set avatar for box chat",
-			antiChangeNameOn: "Turn on anti change name box chat",
-			antiChangeNameOff: "Turn off anti change name box chat",
-			antiChangeThemeOn: "Turn on anti change theme box chat",
-			antiChangeThemeOff: "Turn off anti change theme box chat",
-			antiChangeEmojiOn: "Turn on anti change emoji box chat",
-			antiChangeEmojiOff: "Turn off anti change emoji box chat",
-			antiChangeAvatarAlreadyOn: "Your box chat is currently on anti change avatar",
-			antiChangeNameAlreadyOn: "Your box chat is currently on anti change name",
-			antiChangeThemeAlreadyOn: "Your box chat is currently on anti change theme",
-			antiChangeEmojiAlreadyOn: "Your box chat is currently on anti change emoji"
+			antiChangeAvatarOn: "ᴛᴜʀɴ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴀᴠᴀᴛᴀʀ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeAvatarOff: "ᴛᴜʀɴ ᴏꜰꜰ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴀᴠᴀᴛᴀʀ ʙᴏx ᴄʜᴀᴛ",
+			missingAvt: "ʏᴏᴜ ʜᴀᴠᴇ ɴᴏᴛ ꜱᴇᴛ ᴀᴠᴀᴛᴀʀ ꜰᴏʀ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeNameOn: "ᴛᴜʀɴ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ɴᴀᴍᴇ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeNameOff: "ᴛᴜʀɴ ᴏꜰꜰ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ɴᴀᴍᴇ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeThemeOn: "ᴛᴜʀɴ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴛʜᴇᴍᴇ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeThemeOff: "ᴛᴜʀɴ ᴏꜰꜰ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴛʜᴇᴍᴇ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeEmojiOn: "ᴛᴜʀɴ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴇᴍᴏᴊɪ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeEmojiOff: "ᴛᴜʀɴ ᴏꜰꜰ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴇᴍᴏᴊɪ ʙᴏx ᴄʜᴀᴛ",
+			antiChangeAvatarAlreadyOn: "ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴀᴠᴀᴛᴀʀ",
+			antiChangeNameAlreadyOn: "ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ɴᴀᴍᴇ",
+			antiChangeThemeAlreadyOn: "ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴛʜᴇᴍᴇ",
+			antiChangeEmojiAlreadyOn: "ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴏɴ ᴀɴᴛɪ ᴄʜᴀɴɢᴇ ᴇᴍᴏᴊɪ"
 		}
 	},
 	appstore: {
-		description: "Search app on appstore",
+		description: "ꜱᴇᴀʀᴄʜ ᴀᴘᴘ ᴏɴ ᴀᴘᴘꜱᴛᴏʀᴇ",
 		text: {
-			missingKeyword: "You haven't entered any keyword",
-			noResult: "No result found for keyword %1"
+			missingKeyword: "ʏᴏᴜ ʜᴀᴠᴇɴ'ᴛ ᴇɴᴛᴇʀᴇᴅ ᴀɴʏ ᴋᴇʏᴡᴏʀᴅ",
+			noResult: "ɴᴏ ʀᴇꜱᴜʟᴛ ꜰᴏᴜɴᴅ ꜰᴏʀ ᴋᴇʏᴡᴏʀᴅ %1"
 		}
 	},
 	autosetname: {
-		description: "Auto change nickname of new member",
-		guide: "   {pn} set <nickname>: use to set config to auto change nickname, with some shortcuts:\n   + {userName}: name of new member\n   + {userID}: member id\n   Example:\n    {pn} set {userName} 🚀\n\n   {pn} [on | off]: use to turn on/off this feature\n\n   {pn} [view | info]: show current config",
+		description: "ᴀᴜᴛᴏ ᴄʜᴀɴɢᴇ ɴɪᴄᴋɴᴀᴍᴇ ᴏꜰ ɴᴇᴡ ᴍᴇᴍʙᴇʀ",
+		guide: "   {pn} set <nickname>: ᴜꜱᴇ ᴛᴏ ꜱᴇᴛ ᴄᴏɴꜰɪɢ ᴛᴏ ᴀᴜᴛᴏ ᴄʜᴀɴɢᴇ ɴɪᴄᴋɴᴀᴍᴇ, ᴡɪᴛʜ ꜱᴏᴍᴇ ꜱʜᴏʀᴛᴄᴜᴛꜱ:\ɴ   + {userName}: ɴᴀᴍᴇ ᴏꜰ ɴᴇᴡ ᴍᴇᴍʙᴇʀ\ɴ   + {userID}: ᴍᴇᴍʙᴇʀ ɪᴅ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} set {userName} 🚀\ɴ\ɴ   {pn} [on | off]: ᴜꜱᴇ ᴛᴏ ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ᴛʜɪꜱ ꜰᴇᴀᴛᴜʀᴇ\ɴ\ɴ   {pn} [view | info]: ꜱʜᴏᴡ ᴄᴜʀʀᴇɴᴛ ᴄᴏɴꜰɪɢ",
 		text: {
-			missingConfig: "Please enter the required configuration",
-			configSuccess: "The configuration has been set successfully",
-			currentConfig: "The current autoSetName configuration in your chat group is:\n%1",
-			notSetConfig: "Your group has not set the autoSetName configuration",
-			syntaxError: "Syntax error, only \"{pn} on\" or \"{pn} off\" can be used",
-			turnOnSuccess: "The autoSetName feature has been turned on",
-			turnOffSuccess: "The autoSetName feature has been turned off",
-			error: "An error occurred while using the autoSetName feature, try turning off the invite link feature in the group and try again later"
+			missingConfig: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ʀᴇǫᴜɪʀᴇᴅ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ",
+			configSuccess: "ᴛʜᴇ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ʜᴀꜱ ʙᴇᴇɴ ꜱᴇᴛ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			currentConfig: "ᴛʜᴇ ᴄᴜʀʀᴇɴᴛ ᴀᴜᴛᴏꜱᴇᴛɴᴀᴍᴇ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ɪɴ ʏᴏᴜʀ ᴄʜᴀᴛ ɢʀᴏᴜᴘ ɪꜱ:\ɴ%1",
+			notSetConfig: "ʏᴏᴜʀ ɢʀᴏᴜᴘ ʜᴀꜱ ɴᴏᴛ ꜱᴇᴛ ᴛʜᴇ ᴀᴜᴛᴏꜱᴇᴛɴᴀᴍᴇ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ",
+			syntaxError: "ꜱʏɴᴛᴀx ᴇʀʀᴏʀ, ᴏɴʟʏ \"{pn} on\" ᴏʀ \"{pn} off\" ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ",
+			turnOnSuccess: "ᴛʜᴇ ᴀᴜᴛᴏꜱᴇᴛɴᴀᴍᴇ ꜰᴇᴀᴛᴜʀᴇ ʜᴀꜱ ʙᴇᴇɴ ᴛᴜʀɴᴇᴅ ᴏɴ",
+			turnOffSuccess: "ᴛʜᴇ ᴀᴜᴛᴏꜱᴇᴛɴᴀᴍᴇ ꜰᴇᴀᴛᴜʀᴇ ʜᴀꜱ ʙᴇᴇɴ ᴛᴜʀɴᴇᴅ ᴏꜰꜰ",
+			error: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ᴜꜱɪɴɢ ᴛʜᴇ ᴀᴜᴛᴏꜱᴇᴛɴᴀᴍᴇ ꜰᴇᴀᴛᴜʀᴇ, ᴛʀʏ ᴛᴜʀɴɪɴɢ ᴏꜰꜰ ᴛʜᴇ ɪɴᴠɪᴛᴇ ʟɪɴᴋ ꜰᴇᴀᴛᴜʀᴇ ɪɴ ᴛʜᴇ ɢʀᴏᴜᴘ ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ"
 		}
 	},
 	avatar: {
-		description: "create anime avatar with signature",
-		guide: "{p}{n} <character id or character name> | <background text> | <signature> | <background color name or hex color>\n{p}{n} help: view how to use this command",
+		description: "ᴄʀᴇᴀᴛᴇ ᴀɴɪᴍᴇ ᴀᴠᴀᴛᴀʀ ᴡɪᴛʜ ꜱɪɢɴᴀᴛᴜʀᴇ",
+		guide: "{p}{n} <character id or character name> | <background text> | <signature> | <background color name or hex color>\ɴ{p}{n} help: ᴠɪᴇᴡ ʜᴏᴡ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ",
 		text: {
-			initImage: "Initializing image, please wait...",
-			invalidCharacter: "Currently there are only %1 characters on the system, please enter a character id less than",
-			notFoundCharacter: "No character named %1 was found in the character list",
-			errorGetCharacter: "An error occurred while getting character data:\n%1: %2",
-			success: "✅ Your avatar\nCharacter: %1\nID: %2\nBackground text: %3\nSignature: %4\nColor: %5",
-			defaultColor: "default",
-			error: "An error occurred\n%1: %2"
+			initImage: "ɪɴɪᴛɪᴀʟɪᴢɪɴɢ ɪᴍᴀɢᴇ, ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ...",
+			invalidCharacter: "ᴄᴜʀʀᴇɴᴛʟʏ ᴛʜᴇʀᴇ ᴀʀᴇ ᴏɴʟʏ %1 characters ᴏɴ ᴛʜᴇ ꜱʏꜱᴛᴇᴍ, ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴄʜᴀʀᴀᴄᴛᴇʀ ɪᴅ ʟᴇꜱꜱ ᴛʜᴀɴ",
+			notFoundCharacter: "ɴᴏ ᴄʜᴀʀᴀᴄᴛᴇʀ ɴᴀᴍᴇᴅ %1 was ꜰᴏᴜɴᴅ ɪɴ ᴛʜᴇ ᴄʜᴀʀᴀᴄᴛᴇʀ ʟɪꜱᴛ",
+			errorGetCharacter: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ɢᴇᴛᴛɪɴɢ ᴄʜᴀʀᴀᴄᴛᴇʀ ᴅᴀᴛᴀ:\ɴ%1: %2",
+			success: "✅ ʏᴏᴜʀ ᴀᴠᴀᴛᴀʀ\ɴᴄʜᴀʀᴀᴄᴛᴇʀ: %1\ɴɪᴅ: %2\ɴʙᴀᴄᴋɢʀᴏᴜɴᴅ ᴛᴇxᴛ: %3\ɴꜱɪɢɴᴀᴛᴜʀᴇ: %4\ɴᴄᴏʟᴏʀ: %5",
+			defaultColor: "ᴅᴇꜰᴀᴜʟᴛ",
+			error: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ\ɴ%1: %2"
 		}
 	},
 	badwords: {
-		description: "Turn on/off/add/remove bad words warning, if a member violates, he will be warned, the second time he will be kicked out of the chat box",
-		guide: "   {pn} add <words>: add banned words (you can add multiple words separated by commas \",\" or vertical bars \"|\")\n   {pn} delete <words>: delete banned words (you can delete multiple words separated by commas \",\" or vertical bars \"|\")\n   {pn} list <hide | leave blank>: turn off warning (add \"hide\" to hide banned words)\n   {pn} unwarn [<userID> | <@tag>]: remove 1 warning of 1 member\n   {pn} on: turn off warning\n   {pn} off: turn on warning",
+		description: "ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ/ᴀᴅᴅ/ʀᴇᴍᴏᴠᴇ ʙᴀᴅ ᴡᴏʀᴅꜱ ᴡᴀʀɴɪɴɢ, ɪꜰ ᴀ ᴍᴇᴍʙᴇʀ ᴠɪᴏʟᴀᴛᴇꜱ, ʜᴇ ᴡɪʟʟ ʙᴇ ᴡᴀʀɴᴇᴅ, ᴛʜᴇ ꜱᴇᴄᴏɴᴅ ᴛɪᴍᴇ ʜᴇ ᴡɪʟʟ ʙᴇ ᴋɪᴄᴋᴇᴅ ᴏᴜᴛ ᴏꜰ ᴛʜᴇ ᴄʜᴀᴛ ʙᴏx",
+		guide: "   {pn} add <words>: ᴀᴅᴅ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ (ʏᴏᴜ ᴄᴀɴ ᴀᴅᴅ ᴍᴜʟᴛɪᴘʟᴇ ᴡᴏʀᴅꜱ ꜱᴇᴘᴀʀᴀᴛᴇᴅ ʙʏ ᴄᴏᴍᴍᴀꜱ \",\" ᴏʀ ᴠᴇʀᴛɪᴄᴀʟ ʙᴀʀꜱ \"|\")\ɴ   {pn} delete <words>: ᴅᴇʟᴇᴛᴇ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ (ʏᴏᴜ ᴄᴀɴ ᴅᴇʟᴇᴛᴇ ᴍᴜʟᴛɪᴘʟᴇ ᴡᴏʀᴅꜱ ꜱᴇᴘᴀʀᴀᴛᴇᴅ ʙʏ ᴄᴏᴍᴍᴀꜱ \",\" ᴏʀ ᴠᴇʀᴛɪᴄᴀʟ ʙᴀʀꜱ \"|\")\ɴ   {pn} list <hide | leave blank>: ᴛᴜʀɴ ᴏꜰꜰ ᴡᴀʀɴɪɴɢ (ᴀᴅᴅ \"ʜɪᴅᴇ\" ᴛᴏ ʜɪᴅᴇ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ)\ɴ   {pn} unwarn [9 | 10]: ʀᴇᴍᴏᴠᴇ 1 ᴡᴀʀɴɪɴɢ ᴏꜰ 1 ᴍᴇᴍʙᴇʀ\ɴ   {pn} on: ᴛᴜʀɴ ᴏꜰꜰ ᴡᴀʀɴɪɴɢ\ɴ   {pn} off: ᴛᴜʀɴ ᴏɴ ᴡᴀʀɴɪɴɢ",
 		text: {
-			onText: "on",
-			offText: "off",
-			onlyAdmin: "⚠️ | Only admins can add banned words to the list",
-			missingWords: "⚠️ | You haven't entered the banned words",
-			addedSuccess: "✅ | Added %1 banned words to the list",
-			alreadyExist: "❌ | %1 banned words already exist in the list before: %2",
-			tooShort: "⚠️ | %1 banned words cannot be added to the list because they are shorter than 2 characters: %2",
-			onlyAdmin2: "⚠️ | Only admins can delete banned words from the list",
-			missingWords2: "⚠️ | You haven't entered the words to delete",
-			deletedSuccess: "✅ | Deleted %1 banned words from the list",
-			notExist: "❌ | %1 banned words do not exist in the list before: %2",
-			emptyList: "⚠️ | The list of banned words in your group is currently empty",
-			badWordsList: "📑 | The list of banned words in your group: %1",
-			onlyAdmin3: "⚠️ | Only admins can %1 this feature",
-			turnedOnOrOff: "✅ | Banned words warning has been %1",
-			onlyAdmin4: "⚠️ | Only admins can delete banned words warning",
-			missingTarget: "⚠️ | You haven't entered user ID or tagged user",
-			notWarned: "⚠️ | User %1 has not been warned for banned words",
-			removedWarn: "✅ | User %1 | %2 has been removed 1 banned words warning",
-			warned: "⚠️ | Banned words \"%1\" have been detected in your message, if you continue to violate you will be kicked from the group.",
-			warned2: "⚠️ | Banned words \"%1\" have been detected in your message, you have violated 2 times and will be kicked from the group.",
-			needAdmin: "Bot needs admin privileges to kick banned members",
-			unwarned: "✅ | Removed banned words warning of user %1 | %2"
+			onText: "ᴏɴ",
+			offText: "ᴏꜰꜰ",
+			onlyAdmin: "⚠️ | ᴏɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ᴀᴅᴅ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ᴛᴏ ᴛʜᴇ ʟɪꜱᴛ",
+			missingWords: "⚠️ | ʏᴏᴜ ʜᴀᴠᴇɴ'ᴛ ᴇɴᴛᴇʀᴇᴅ ᴛʜᴇ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ",
+			addedSuccess: "✅ | ᴀᴅᴅᴇᴅ %1 banned ᴡᴏʀᴅꜱ ᴛᴏ ᴛʜᴇ ʟɪꜱᴛ",
+			alreadyExist: "❌ | %1 banned ᴡᴏʀᴅꜱ ᴀʟʀᴇᴀᴅʏ ᴇxɪꜱᴛ ɪɴ ᴛʜᴇ ʟɪꜱᴛ ʙᴇꜰᴏʀᴇ: %2",
+			tooShort: "⚠️ | %1 banned ᴡᴏʀᴅꜱ ᴄᴀɴɴᴏᴛ ʙᴇ ᴀᴅᴅᴇᴅ ᴛᴏ ᴛʜᴇ ʟɪꜱᴛ ʙᴇᴄᴀᴜꜱᴇ ᴛʜᴇʏ ᴀʀᴇ ꜱʜᴏʀᴛᴇʀ ᴛʜᴀɴ 2 ᴄʜᴀʀᴀᴄᴛᴇʀꜱ: %2",
+			onlyAdmin2: "⚠️ | ᴏɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ᴅᴇʟᴇᴛᴇ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ꜰʀᴏᴍ ᴛʜᴇ ʟɪꜱᴛ",
+			missingWords2: "⚠️ | ʏᴏᴜ ʜᴀᴠᴇɴ'ᴛ ᴇɴᴛᴇʀᴇᴅ ᴛʜᴇ ᴡᴏʀᴅꜱ ᴛᴏ ᴅᴇʟᴇᴛᴇ",
+			deletedSuccess: "✅ | ᴅᴇʟᴇᴛᴇᴅ %1 banned ᴡᴏʀᴅꜱ ꜰʀᴏᴍ ᴛʜᴇ ʟɪꜱᴛ",
+			notExist: "❌ | %1 banned ᴡᴏʀᴅꜱ ᴅᴏ ɴᴏᴛ ᴇxɪꜱᴛ ɪɴ ᴛʜᴇ ʟɪꜱᴛ ʙᴇꜰᴏʀᴇ: %2",
+			emptyList: "⚠️ | ᴛʜᴇ ʟɪꜱᴛ ᴏꜰ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ᴇᴍᴘᴛʏ",
+			badWordsList: "📑 | ᴛʜᴇ ʟɪꜱᴛ ᴏꜰ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ: %1",
+			onlyAdmin3: "⚠️ | ᴏɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ %1 this ꜰᴇᴀᴛᴜʀᴇ",
+			turnedOnOrOff: "✅ | ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ᴡᴀʀɴɪɴɢ ʜᴀꜱ ʙᴇᴇɴ %1",
+			onlyAdmin4: "⚠️ | ᴏɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ᴅᴇʟᴇᴛᴇ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ᴡᴀʀɴɪɴɢ",
+			missingTarget: "⚠️ | ʏᴏᴜ ʜᴀᴠᴇɴ'ᴛ ᴇɴᴛᴇʀᴇᴅ ᴜꜱᴇʀ ɪᴅ ᴏʀ ᴛᴀɢɢᴇᴅ ᴜꜱᴇʀ",
+			notWarned: "⚠️ | ᴜꜱᴇʀ %1 has ɴᴏᴛ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ ꜰᴏʀ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ",
+			removedWarn: "✅ | ᴜꜱᴇʀ %1 | %2 has ʙᴇᴇɴ ʀᴇᴍᴏᴠᴇᴅ 1 ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ᴡᴀʀɴɪɴɢ",
+			warned: "⚠️ | ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ \"%1\" ʜᴀᴠᴇ ʙᴇᴇɴ ᴅᴇᴛᴇᴄᴛᴇᴅ ɪɴ ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ, ɪꜰ ʏᴏᴜ ᴄᴏɴᴛɪɴᴜᴇ ᴛᴏ ᴠɪᴏʟᴀᴛᴇ ʏᴏᴜ ᴡɪʟʟ ʙᴇ ᴋɪᴄᴋᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢʀᴏᴜᴘ.",
+			warned2: "⚠️ | ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ \"%1\" ʜᴀᴠᴇ ʙᴇᴇɴ ᴅᴇᴛᴇᴄᴛᴇᴅ ɪɴ ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ, ʏᴏᴜ ʜᴀᴠᴇ ᴠɪᴏʟᴀᴛᴇᴅ 2 ᴛɪᴍᴇꜱ ᴀɴᴅ ᴡɪʟʟ ʙᴇ ᴋɪᴄᴋᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢʀᴏᴜᴘ.",
+			needAdmin: "ʙᴏᴛ ɴᴇᴇᴅꜱ ᴀᴅᴍɪɴ ᴘʀɪᴠɪʟᴇɢᴇꜱ ᴛᴏ ᴋɪᴄᴋ ʙᴀɴɴᴇᴅ ᴍᴇᴍʙᴇʀꜱ",
+			unwarned: "✅ | ʀᴇᴍᴏᴠᴇᴅ ʙᴀɴɴᴇᴅ ᴡᴏʀᴅꜱ ᴡᴀʀɴɪɴɢ ᴏꜰ ᴜꜱᴇʀ %1 | %2"
 		}
 	},
 	balance: {
-		description: "view your money or the money of the tagged person",
-		guide: "   {pn}: view your money\n   {pn} <@tag>: view the money of the tagged person",
+		description: "ᴠɪᴇᴡ ʏᴏᴜʀ ᴍᴏɴᴇʏ ᴏʀ ᴛʜᴇ ᴍᴏɴᴇʏ ᴏꜰ ᴛʜᴇ ᴛᴀɢɢᴇᴅ ᴘᴇʀꜱᴏɴ",
+		guide: "   {pn}: ᴠɪᴇᴡ ʏᴏᴜʀ ᴍᴏɴᴇʏ\ɴ   {pn} <@tag>: ᴠɪᴇᴡ ᴛʜᴇ ᴍᴏɴᴇʏ ᴏꜰ ᴛʜᴇ ᴛᴀɢɢᴇᴅ ᴘᴇʀꜱᴏɴ",
 		text: {
-			money: "You have %1$",
+			money: "ʏᴏᴜ ʜᴀᴠᴇ %1$",
 			moneyOf: "%1 has %2$"
 		}
 	},
 	batslap: {
-		description: "Batslap image",
+		description: "ʙᴀᴛꜱʟᴀᴘ ɪᴍᴀɢᴇ",
 		text: {
-			noTag: "You must tag the person you want to slap"
+			noTag: "ʏᴏᴜ ᴍᴜꜱᴛ ᴛᴀɢ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ꜱʟᴀᴘ"
 		}
 	},
 	busy: {
-		description: "turn on do not disturb mode, when you are tagged bot will notify",
-		guide: "   {pn} [empty | <reason>]: turn on do not disturb mode\n   {pn} off: turn off do not disturb mode",
+		description: "ᴛᴜʀɴ ᴏɴ ᴅᴏ ɴᴏᴛ ᴅɪꜱᴛᴜʀʙ ᴍᴏᴅᴇ, ᴡʜᴇɴ ʏᴏᴜ ᴀʀᴇ ᴛᴀɢɢᴇᴅ ʙᴏᴛ ᴡɪʟʟ ɴᴏᴛɪꜰʏ",
+		guide: "   {pn} [empty | 2]: ᴛᴜʀɴ ᴏɴ ᴅᴏ ɴᴏᴛ ᴅɪꜱᴛᴜʀʙ ᴍᴏᴅᴇ\ɴ   {pn} off: ᴛᴜʀɴ ᴏꜰꜰ ᴅᴏ ɴᴏᴛ ᴅɪꜱᴛᴜʀʙ ᴍᴏᴅᴇ",
 		text: {
-			turnedOff: "✅ | Do not disturb mode has been turned off",
-			turnedOn: "✅ | Do not disturb mode has been turned on",
-			turnedOnWithReason: "✅ | Do not disturb mode has been turned on with reason: %1",
-			alreadyOn: "User %1 is currently busy",
-			alreadyOnWithReason: "User %1 is currently busy with reason: %2"
+			turnedOff: "✅ | ᴅᴏ ɴᴏᴛ ᴅɪꜱᴛᴜʀʙ ᴍᴏᴅᴇ ʜᴀꜱ ʙᴇᴇɴ ᴛᴜʀɴᴇᴅ ᴏꜰꜰ",
+			turnedOn: "✅ | ᴅᴏ ɴᴏᴛ ᴅɪꜱᴛᴜʀʙ ᴍᴏᴅᴇ ʜᴀꜱ ʙᴇᴇɴ ᴛᴜʀɴᴇᴅ ᴏɴ",
+			turnedOnWithReason: "✅ | ᴅᴏ ɴᴏᴛ ᴅɪꜱᴛᴜʀʙ ᴍᴏᴅᴇ ʜᴀꜱ ʙᴇᴇɴ ᴛᴜʀɴᴇᴅ ᴏɴ ᴡɪᴛʜ ʀᴇᴀꜱᴏɴ: %1",
+			alreadyOn: "ᴜꜱᴇʀ %1 is ᴄᴜʀʀᴇɴᴛʟʏ ʙᴜꜱʏ",
+			alreadyOnWithReason: "ᴜꜱᴇʀ %1 is ᴄᴜʀʀᴇɴᴛʟʏ ʙᴜꜱʏ ᴡɪᴛʜ ʀᴇᴀꜱᴏɴ: %2"
 		}
 	},
 	callad: {
-		description: "send report, feedback, bug,... to admin bot",
+		description: "ꜱᴇɴᴅ ʀᴇᴘᴏʀᴛ, ꜰᴇᴇᴅʙᴀᴄᴋ, ʙᴜɢ,... ᴛᴏ ᴀᴅᴍɪɴ ʙᴏᴛ",
 		guide: "   {pn} <message>",
 		text: {
-			missingMessage: "Please enter the message you want to send to admin",
-			sendByGroup: "\n- Sent from group: %1\n- Thread ID: %2",
-			sendByUser: "\n- Sent from user",
-			content: "\n\nContent:\n─────────────────\n%1\n─────────────────\nReply this message to send message to user",
-			success: "Sent your message to admin successfully!",
-			reply: "📍 Reply from admin %1:\n─────────────────\n%2\n─────────────────\nReply this message to continue send message to admin",
-			replySuccess: "Sent your reply to admin successfully!",
-			feedback: "📝 Feedback from user %1:\n- User ID: %2%3\n\nContent:\n─────────────────\n%4\n─────────────────\nReply this message to send message to user",
-			replyUserSuccess: "Sent your reply to user successfully!"
+			missingMessage: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ꜱᴇɴᴅ ᴛᴏ ᴀᴅᴍɪɴ",
+			sendByGroup: "\ɴ- ꜱᴇɴᴛ ꜰʀᴏᴍ ɢʀᴏᴜᴘ: %1\ɴ- ᴛʜʀᴇᴀᴅ ɪᴅ: %2",
+			sendByUser: "\ɴ- ꜱᴇɴᴛ ꜰʀᴏᴍ ᴜꜱᴇʀ",
+			content: "\ɴ\ɴᴄᴏɴᴛᴇɴᴛ:\ɴ─────────────────\ɴ%1\ɴ─────────────────\ɴʀᴇᴘʟʏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ꜱᴇɴᴅ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴜꜱᴇʀ",
+			success: "ꜱᴇɴᴛ ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴀᴅᴍɪɴ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!",
+			reply: "📍 ʀᴇᴘʟʏ ꜰʀᴏᴍ ᴀᴅᴍɪɴ %1:\ɴ─────────────────\ɴ%2\ɴ─────────────────\ɴʀᴇᴘʟʏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴᴛɪɴᴜᴇ ꜱᴇɴᴅ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴀᴅᴍɪɴ",
+			replySuccess: "ꜱᴇɴᴛ ʏᴏᴜʀ ʀᴇᴘʟʏ ᴛᴏ ᴀᴅᴍɪɴ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!",
+			feedback: "📝 ꜰᴇᴇᴅʙᴀᴄᴋ ꜰʀᴏᴍ ᴜꜱᴇʀ %1:\ɴ- ᴜꜱᴇʀ ɪᴅ: %2%3\ɴ\ɴᴄᴏɴᴛᴇɴᴛ:\ɴ─────────────────\ɴ%4\ɴ─────────────────\ɴʀᴇᴘʟʏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ꜱᴇɴᴅ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴜꜱᴇʀ",
+			replyUserSuccess: "ꜱᴇɴᴛ ʏᴏᴜʀ ʀᴇᴘʟʏ ᴛᴏ ᴜꜱᴇʀ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!"
 		}
 	},
 	cmd: {
-		description: "Manage your command files",
-		guide: "{pn} load <command file name>\n{pn} loadAll\n{pn} install <url> <command file name>: Download and install a command file from a url, url is the path to the file (raw)",
+		description: "ᴍᴀɴᴀɢᴇ ʏᴏᴜʀ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇꜱ",
+		guide: "{pn} load <command file name>\ɴ{pn} loadAll\ɴ{pn} install <url> <command file name>: ᴅᴏᴡɴʟᴏᴀᴅ ᴀɴᴅ ɪɴꜱᴛᴀʟʟ ᴀ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ꜰʀᴏᴍ ᴀ ᴜʀʟ, ᴜʀʟ ɪꜱ ᴛʜᴇ ᴘᴀᴛʜ ᴛᴏ ᴛʜᴇ ꜰɪʟᴇ (ʀᴀᴡ)",
 		text: {
-			missingFileName: "⚠️ | Please enter the command name you want to reload",
-			loaded: "✅ | Loaded command \"%1\" successfully",
-			loadedError: "❌ | Failed to load command \"%1\" with error\n%2: %3",
-			loadedSuccess: "✅ | Loaded successfully \"%1\" command",
-			loadedFail: "❌ | Failed to load \"%1\" command\n%2",
-			missingCommandNameUnload: "⚠️ | Please enter the command name you want to unload",
-			unloaded: "✅ | Unloaded command \"%1\" successfully",
-			unloadedError: "❌ | Failed to unload command \"%1\" with error\n%2: %3",
-			missingUrlCodeOrFileName: "⚠️ | Please enter the url or code and command file name you want to install",
-			missingUrlOrCode: "⚠️ | Please enter the url or code of the command file you want to install",
-			missingFileNameInstall: "⚠️ | Please enter the file name to save the command (with .js extension)",
-			invalidUrlOrCode: "⚠️ | Unable to get command code",
-			alreadExist: "⚠️ | The command file already exists, are you sure you want to overwrite the old command file?\nReact to this message to continue",
-			installed: "✅ | Installed command \"%1\" successfully, the command file is saved at %2",
-			installedError: "❌ | Failed to install command \"%1\" with error\n%2: %3",
-			missingFile: "⚠️ | Command file \"%1\" not found",
-			invalidFileName: "⚠️ | Invalid command file name",
-			unloadedFile: "✅ | Unloaded command \"%1\""
+			missingFileName: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ʀᴇʟᴏᴀᴅ",
+			loaded: "✅ | ʟᴏᴀᴅᴇᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			loadedError: "❌ | ꜰᴀɪʟᴇᴅ ᴛᴏ ʟᴏᴀᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ᴡɪᴛʜ ᴇʀʀᴏʀ\ɴ%2: %3",
+			loadedSuccess: "✅ | ʟᴏᴀᴅᴇᴅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ \"%1\" ᴄᴏᴍᴍᴀɴᴅ",
+			loadedFail: "❌ | ꜰᴀɪʟᴇᴅ ᴛᴏ ʟᴏᴀᴅ \"%1\" ᴄᴏᴍᴍᴀɴᴅ\ɴ%2",
+			missingCommandNameUnload: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴʟᴏᴀᴅ",
+			unloaded: "✅ | ᴜɴʟᴏᴀᴅᴇᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			unloadedError: "❌ | ꜰᴀɪʟᴇᴅ ᴛᴏ ᴜɴʟᴏᴀᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ᴡɪᴛʜ ᴇʀʀᴏʀ\ɴ%2: %3",
+			missingUrlCodeOrFileName: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴜʀʟ ᴏʀ ᴄᴏᴅᴇ ᴀɴᴅ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ɪɴꜱᴛᴀʟʟ",
+			missingUrlOrCode: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴜʀʟ ᴏʀ ᴄᴏᴅᴇ ᴏꜰ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ɪɴꜱᴛᴀʟʟ",
+			missingFileNameInstall: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰɪʟᴇ ɴᴀᴍᴇ ᴛᴏ ꜱᴀᴠᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ (ᴡɪᴛʜ .ᴊꜱ ᴇxᴛᴇɴꜱɪᴏɴ)",
+			invalidUrlOrCode: "⚠️ | ᴜɴᴀʙʟᴇ ᴛᴏ ɢᴇᴛ ᴄᴏᴍᴍᴀɴᴅ ᴄᴏᴅᴇ",
+			alreadExist: "⚠️ | ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ᴀʟʀᴇᴀᴅʏ ᴇxɪꜱᴛꜱ, ᴀʀᴇ ʏᴏᴜ ꜱᴜʀᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴏᴠᴇʀᴡʀɪᴛᴇ ᴛʜᴇ ᴏʟᴅ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ?\ɴʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴᴛɪɴᴜᴇ",
+			installed: "✅ | ɪɴꜱᴛᴀʟʟᴇᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ, ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ɪꜱ ꜱᴀᴠᴇᴅ ᴀᴛ %2",
+			installedError: "❌ | ꜰᴀɪʟᴇᴅ ᴛᴏ ɪɴꜱᴛᴀʟʟ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ᴡɪᴛʜ ᴇʀʀᴏʀ\ɴ%2: %3",
+			missingFile: "⚠️ | ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ \"%1\" ɴᴏᴛ ꜰᴏᴜɴᴅ",
+			invalidFileName: "⚠️ | ɪɴᴠᴀʟɪᴅ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ɴᴀᴍᴇ",
+			unloadedFile: "✅ | ᴜɴʟᴏᴀᴅᴇᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\""
 		}
 	},
 	count: {
-		description: "View the number of messages of all members or yourself (since the bot joined the group)",
-		guide: "   {pn}: used to view the number of messages of you\n   {pn} @tag: used to view the number of messages of those tagged\n   {pn} all: used to view the number of messages of all members",
+		description: "ᴠɪᴇᴡ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇꜱ ᴏꜰ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ ᴏʀ ʏᴏᴜʀꜱᴇʟꜰ (ꜱɪɴᴄᴇ ᴛʜᴇ ʙᴏᴛ ᴊᴏɪɴᴇᴅ ᴛʜᴇ ɢʀᴏᴜᴘ)",
+		guide: "   {pn}: ᴜꜱᴇᴅ ᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇꜱ ᴏꜰ ʏᴏᴜ\ɴ   {pn} @ᴛᴀɢ: ᴜꜱᴇᴅ ᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇꜱ ᴏꜰ ᴛʜᴏꜱᴇ ᴛᴀɢɢᴇᴅ\ɴ   {pn} all: ᴜꜱᴇᴅ ᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇꜱ ᴏꜰ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ",
 		text: {
-			count: "Number of messages of members:",
-			endMessage: "Those who do not have a name in the list have not sent any messages.",
-			page: "Page [%1/%2]",
-			reply: "Reply to this message with the page number to view more",
+			count: "ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇꜱ ᴏꜰ ᴍᴇᴍʙᴇʀꜱ:",
+			endMessage: "ᴛʜᴏꜱᴇ ᴡʜᴏ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴀ ɴᴀᴍᴇ ɪɴ ᴛʜᴇ ʟɪꜱᴛ ʜᴀᴠᴇ ɴᴏᴛ ꜱᴇɴᴛ ᴀɴʏ ᴍᴇꜱꜱᴀɢᴇꜱ.",
+			page: "ᴘᴀɢᴇ [0/1]",
+			reply: "ʀᴇᴘʟʏ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ᴛʜᴇ ᴘᴀɢᴇ ɴᴜᴍʙᴇʀ ᴛᴏ ᴠɪᴇᴡ ᴍᴏʀᴇ",
 			result: "%1 rank %2 with %3 messages",
-			yourResult: "You are ranked %1 and have sent %2 messages in this group",
-			invalidPage: "Invalid page number"
+			yourResult: "ʏᴏᴜ ᴀʀᴇ ʀᴀɴᴋᴇᴅ %1 and ʜᴀᴠᴇ ꜱᴇɴᴛ %2 messages ɪɴ ᴛʜɪꜱ ɢʀᴏᴜᴘ",
+			invalidPage: "ɪɴᴠᴀʟɪᴅ ᴘᴀɢᴇ ɴᴜᴍʙᴇʀ"
 		}
 	},
 	customrankcard: {
-		description: "Design rank card by your own",
+		description: "ᴅᴇꜱɪɢɴ ʀᴀɴᴋ ᴄᴀʀᴅ ʙʏ ʏᴏᴜʀ ᴏᴡɴ",
 		guide: {
 			body: "   {pn} [maincolor | subcolor | linecolor | progresscolor | alphasubcolor | textcolor | namecolor | expcolor | rankcolor | levelcolor | reset] <value>"
-				+ "\n   In which: "
-				+ "\n  + maincolor | background <value>: main background of rank card"
-				+ "\n  + subcolor <value>: sub background"
-				+ "\n  + linecolor <value>: color of line between main and sub background"
-				+ "\n  + expbarcolor <value>: color of exp bar"
-				+ "\n  + progresscolor <value>: color of current exp bar"
-				+ "\n  + alphasubcolor <value>: opacity of sub background (from 0 -> 1)"
-				+ "\n  + textcolor <value>: color of text (hex color or rgba)"
-				+ "\n  + namecolor <value>: color of name"
-				+ "\n  + expcolor <value>: color of exp"
-				+ "\n  + rankcolor <value>: color of rank"
-				+ "\n  + levelcolor <value>: color of level"
-				+ "\n    • <value> can be hex color, rgb, rgba, gradient (each color is separated by space) or image url"
-				+ "\n    • If you want to use gradient, please enter many colors separated by space"
-				+ "\n   {pn} reset: reset all to default"
-				+ "\n   Example:"
-				+ "\n    {pn} maincolor #fff000"
-				+ "\n    {pn} subcolor rgba(255,136,86,0.4)"
-				+ "\n    {pn} reset",
+				+ "\ɴ   ɪɴ ᴡʜɪᴄʜ: "
+				+ "\ɴ  + ᴍᴀɪɴᴄᴏʟᴏʀ | ʙᴀᴄᴋɢʀᴏᴜɴᴅ <value>: ᴍᴀɪɴ ʙᴀᴄᴋɢʀᴏᴜɴᴅ ᴏꜰ ʀᴀɴᴋ ᴄᴀʀᴅ"
+				+ "\ɴ  + ꜱᴜʙᴄᴏʟᴏʀ <value>: ꜱᴜʙ ʙᴀᴄᴋɢʀᴏᴜɴᴅ"
+				+ "\ɴ  + ʟɪɴᴇᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ʟɪɴᴇ ʙᴇᴛᴡᴇᴇɴ ᴍᴀɪɴ ᴀɴᴅ ꜱᴜʙ ʙᴀᴄᴋɢʀᴏᴜɴᴅ"
+				+ "\ɴ  + ᴇxᴘʙᴀʀᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ᴇxᴘ ʙᴀʀ"
+				+ "\ɴ  + ᴘʀᴏɢʀᴇꜱꜱᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ᴄᴜʀʀᴇɴᴛ ᴇxᴘ ʙᴀʀ"
+				+ "\ɴ  + ᴀʟᴘʜᴀꜱᴜʙᴄᴏʟᴏʀ <value>: ᴏᴘᴀᴄɪᴛʏ ᴏꜰ ꜱᴜʙ ʙᴀᴄᴋɢʀᴏᴜɴᴅ (ꜰʀᴏᴍ 0 -> 1)"
+				+ "\ɴ  + ᴛᴇxᴛᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ᴛᴇxᴛ (ʜᴇx ᴄᴏʟᴏʀ ᴏʀ ʀɢʙᴀ)"
+				+ "\ɴ  + ɴᴀᴍᴇᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ɴᴀᴍᴇ"
+				+ "\ɴ  + ᴇxᴘᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ᴇxᴘ"
+				+ "\ɴ  + ʀᴀɴᴋᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ʀᴀɴᴋ"
+				+ "\ɴ  + ʟᴇᴠᴇʟᴄᴏʟᴏʀ <value>: ᴄᴏʟᴏʀ ᴏꜰ ʟᴇᴠᴇʟ"
+				+ "\ɴ    • <value> can ʙᴇ ʜᴇx ᴄᴏʟᴏʀ, ʀɢʙ, ʀɢʙᴀ, ɢʀᴀᴅɪᴇɴᴛ (ᴇᴀᴄʜ ᴄᴏʟᴏʀ ɪꜱ ꜱᴇᴘᴀʀᴀᴛᴇᴅ ʙʏ ꜱᴘᴀᴄᴇ) ᴏʀ ɪᴍᴀɢᴇ ᴜʀʟ"
+				+ "\ɴ    • ɪꜰ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜꜱᴇ ɢʀᴀᴅɪᴇɴᴛ, ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴍᴀɴʏ ᴄᴏʟᴏʀꜱ ꜱᴇᴘᴀʀᴀᴛᴇᴅ ʙʏ ꜱᴘᴀᴄᴇ"
+				+ "\ɴ   {pn} reset: ʀᴇꜱᴇᴛ ᴀʟʟ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ"
+				+ "\ɴ   ᴇxᴀᴍᴘʟᴇ:"
+				+ "\ɴ    {pn} maincolor #ꜰꜰꜰ000"
+				+ "\ɴ    {pn} subcolor ʀɢʙᴀ(255,136,86,0.4)"
+				+ "\ɴ    {pn} reset",
 			attachment: {
-				[`${process.cwd()}/scripts/cmds/assets/guide/customrankcard_1.jpg`]: "https://i.ibb.co/BZ2Qgs1/image.png",
-				[`${process.cwd()}/scripts/cmds/assets/guide/customrankcard_2.png`]: "https://i.ibb.co/wy1ZHHL/image.png"
+				[`${process.cwd()}/ꜱᴄʀɪᴘᴛꜱ/ᴄᴍᴅꜱ/ᴀꜱꜱᴇᴛꜱ/ɢᴜɪᴅᴇ/ᴄᴜꜱᴛᴏᴍʀᴀɴᴋᴄᴀʀᴅ_1.ᴊᴘɢ`]: "https://i.ibb.co/BZ2Qgs1/image.png",
+				[`${process.cwd()}/ꜱᴄʀɪᴘᴛꜱ/ᴄᴍᴅꜱ/ᴀꜱꜱᴇᴛꜱ/ɢᴜɪᴅᴇ/ᴄᴜꜱᴛᴏᴍʀᴀɴᴋᴄᴀʀᴅ_2.ᴘɴɢ`]: "https://i.ibb.co/wy1ZHHL/image.png"
 			}
 		},
 		text: {
-			invalidImage: "Invalid image url, please choose an url with image destination (jpg, jpeg, png, gif), you can upload image to https://imgbb.com/ and choose \"get direct link\" to get image url",
-			invalidAttachment: "Invalid attachment, please choose an image file",
-			invalidColor: "Invalid color code, please choose a hex color code (6 digits) or rgba color code",
-			notSupportImage: "Url image is not supported with option \"%1\"",
-			success: "Your changes have been saved, here is a preview",
-			reseted: "All settings have been reset to default",
-			invalidAlpha: "Please choose a number from 0 -> 1"
+			invalidImage: "ɪɴᴠᴀʟɪᴅ ɪᴍᴀɢᴇ ᴜʀʟ, ᴘʟᴇᴀꜱᴇ ᴄʜᴏᴏꜱᴇ ᴀɴ ᴜʀʟ ᴡɪᴛʜ ɪᴍᴀɢᴇ ᴅᴇꜱᴛɪɴᴀᴛɪᴏɴ (ᴊᴘɢ, ᴊᴘᴇɢ, ᴘɴɢ, ɢɪꜰ), ʏᴏᴜ ᴄᴀɴ ᴜᴘʟᴏᴀᴅ ɪᴍᴀɢᴇ ᴛᴏ https://imgbb.com/ and ᴄʜᴏᴏꜱᴇ \"ɢᴇᴛ ᴅɪʀᴇᴄᴛ ʟɪɴᴋ\" ᴛᴏ ɢᴇᴛ ɪᴍᴀɢᴇ ᴜʀʟ",
+			invalidAttachment: "ɪɴᴠᴀʟɪᴅ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛ, ᴘʟᴇᴀꜱᴇ ᴄʜᴏᴏꜱᴇ ᴀɴ ɪᴍᴀɢᴇ ꜰɪʟᴇ",
+			invalidColor: "ɪɴᴠᴀʟɪᴅ ᴄᴏʟᴏʀ ᴄᴏᴅᴇ, ᴘʟᴇᴀꜱᴇ ᴄʜᴏᴏꜱᴇ ᴀ ʜᴇx ᴄᴏʟᴏʀ ᴄᴏᴅᴇ (6 ᴅɪɢɪᴛꜱ) ᴏʀ ʀɢʙᴀ ᴄᴏʟᴏʀ ᴄᴏᴅᴇ",
+			notSupportImage: "ᴜʀʟ ɪᴍᴀɢᴇ ɪꜱ ɴᴏᴛ ꜱᴜᴘᴘᴏʀᴛᴇᴅ ᴡɪᴛʜ ᴏᴘᴛɪᴏɴ \"%1\"",
+			success: "ʏᴏᴜʀ ᴄʜᴀɴɢᴇꜱ ʜᴀᴠᴇ ʙᴇᴇɴ ꜱᴀᴠᴇᴅ, ʜᴇʀᴇ ɪꜱ ᴀ ᴘʀᴇᴠɪᴇᴡ",
+			reseted: "ᴀʟʟ ꜱᴇᴛᴛɪɴɢꜱ ʜᴀᴠᴇ ʙᴇᴇɴ ʀᴇꜱᴇᴛ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ",
+			invalidAlpha: "ᴘʟᴇᴀꜱᴇ ᴄʜᴏᴏꜱᴇ ᴀ ɴᴜᴍʙᴇʀ ꜰʀᴏᴍ 0 -> 1"
 		}
 	},
 	dhbc: {
-		description: "play game catch the word",
+		description: "ᴘʟᴀʏ ɢᴀᴍᴇ ᴄᴀᴛᴄʜ ᴛʜᴇ ᴡᴏʀᴅ",
 		guide: "{pn}",
 		text: {
-			reply: "Please reply this message with the answer\n%1",
-			isSong: "This is the name of the song of the singer %1",
-			notPlayer: "⚠️ You are not the player of this question",
-			correct: "🎉 Congratulations you have answered correctly and received %1$",
-			wrong: "⚠️ You have answered incorrectly"
+			reply: "ᴘʟᴇᴀꜱᴇ ʀᴇᴘʟʏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ᴛʜᴇ ᴀɴꜱᴡᴇʀ\ɴ%1",
+			isSong: "ᴛʜɪꜱ ɪꜱ ᴛʜᴇ ɴᴀᴍᴇ ᴏꜰ ᴛʜᴇ ꜱᴏɴɢ ᴏꜰ ᴛʜᴇ ꜱɪɴɢᴇʀ %1",
+			notPlayer: "⚠️ ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴛʜᴇ ᴘʟᴀʏᴇʀ ᴏꜰ ᴛʜɪꜱ ǫᴜᴇꜱᴛɪᴏɴ",
+			correct: "🎉 ᴄᴏɴɢʀᴀᴛᴜʟᴀᴛɪᴏɴꜱ ʏᴏᴜ ʜᴀᴠᴇ ᴀɴꜱᴡᴇʀᴇᴅ ᴄᴏʀʀᴇᴄᴛʟʏ ᴀɴᴅ ʀᴇᴄᴇɪᴠᴇᴅ %1$",
+			wrong: "⚠️ ʏᴏᴜ ʜᴀᴠᴇ ᴀɴꜱᴡᴇʀᴇᴅ ɪɴᴄᴏʀʀᴇᴄᴛʟʏ"
 		}
 	},
 	emojimix: {
-		description: "Mix 2 emoji together",
-		guide: "   {pn} <emoji1> <emoji2>\n   Example:  {pn} 🤣 🥰"
+		description: "ᴍɪx 2 ᴇᴍᴏᴊɪ ᴛᴏɢᴇᴛʜᴇʀ",
+		guide: "   {pn} <emoji1> <emoji2>\ɴ   ᴇxᴀᴍᴘʟᴇ:  {pn} 🤣 🥰"
 	},
 	eval: {
-		description: "Test code quickly",
+		description: "ᴛᴇꜱᴛ ᴄᴏᴅᴇ ǫᴜɪᴄᴋʟʏ",
 		guide: "{pn} <code to test>",
 		text: {
-			error: "❌ An error occurred:"
+			error: "❌ ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ:"
 		}
 	},
 	event: {
-		description: "Manage your event command files",
-		guide: "{pn} load <command file name>\n{pn} loadAll\n{pn} install <url> <command file name>: Download and load event command, url is the path to the command file (raw)",
+		description: "ᴍᴀɴᴀɢᴇ ʏᴏᴜʀ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇꜱ",
+		guide: "{pn} load <command file name>\ɴ{pn} loadAll\ɴ{pn} install <url> <command file name>: ᴅᴏᴡɴʟᴏᴀᴅ ᴀɴᴅ ʟᴏᴀᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ, ᴜʀʟ ɪꜱ ᴛʜᴇ ᴘᴀᴛʜ ᴛᴏ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ (ʀᴀᴡ)",
 		text: {
-			missingFileName: "⚠️ | Please enter the command name you want to reload",
-			loaded: "✅ | Loaded event command \"%1\" successfully",
-			loadedError: "❌ | Loaded event command \"%1\" failed with error\n%2: %3",
-			loadedSuccess: "✅ | Loaded \"%1\" event command successfully",
-			loadedFail: "❌ | Loaded event command \"%1\" failed\n%2",
-			missingCommandNameUnload: "⚠️ | Please enter the command name you want to unload",
-			unloaded: "✅ | Unloaded event command \"%1\" successfully",
-			unloadedError: "❌ | Unloaded event command \"%1\" failed with error\n%2: %3",
-			missingUrlCodeOrFileName: "⚠️ | Please enter the url or code and command file name you want to install",
-			missingUrlOrCode: "⚠️ | Please enter the url or code of the command file you want to install",
-			missingFileNameInstall: "⚠️ | Please enter the file name to save the command (with .js extension)",
-			invalidUrlOrCode: "⚠️ | Unable to get command code",
-			alreadExist: "⚠️ | The command file already exists, are you sure you want to overwrite the old command file?\nReact to this message to continue",
-			installed: "✅ | Installed event command \"%1\" successfully, the command file is saved at %2",
-			installedError: "❌ | Installed event command \"%1\" failed with error\n%2: %3",
-			missingFile: "⚠️ | File \"%1\" not found",
-			invalidFileName: "⚠️ | Invalid file name",
-			unloadedFile: "✅ | Unloaded command \"%1\""
+			missingFileName: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ʀᴇʟᴏᴀᴅ",
+			loaded: "✅ | ʟᴏᴀᴅᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			loadedError: "❌ | ʟᴏᴀᴅᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜰᴀɪʟᴇᴅ ᴡɪᴛʜ ᴇʀʀᴏʀ\ɴ%2: %3",
+			loadedSuccess: "✅ | ʟᴏᴀᴅᴇᴅ \"%1\" ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			loadedFail: "❌ | ʟᴏᴀᴅᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜰᴀɪʟᴇᴅ\ɴ%2",
+			missingCommandNameUnload: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴʟᴏᴀᴅ",
+			unloaded: "✅ | ᴜɴʟᴏᴀᴅᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			unloadedError: "❌ | ᴜɴʟᴏᴀᴅᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜰᴀɪʟᴇᴅ ᴡɪᴛʜ ᴇʀʀᴏʀ\ɴ%2: %3",
+			missingUrlCodeOrFileName: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴜʀʟ ᴏʀ ᴄᴏᴅᴇ ᴀɴᴅ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ɪɴꜱᴛᴀʟʟ",
+			missingUrlOrCode: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴜʀʟ ᴏʀ ᴄᴏᴅᴇ ᴏꜰ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ɪɴꜱᴛᴀʟʟ",
+			missingFileNameInstall: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰɪʟᴇ ɴᴀᴍᴇ ᴛᴏ ꜱᴀᴠᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ (ᴡɪᴛʜ .ᴊꜱ ᴇxᴛᴇɴꜱɪᴏɴ)",
+			invalidUrlOrCode: "⚠️ | ᴜɴᴀʙʟᴇ ᴛᴏ ɢᴇᴛ ᴄᴏᴍᴍᴀɴᴅ ᴄᴏᴅᴇ",
+			alreadExist: "⚠️ | ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ᴀʟʀᴇᴀᴅʏ ᴇxɪꜱᴛꜱ, ᴀʀᴇ ʏᴏᴜ ꜱᴜʀᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴏᴠᴇʀᴡʀɪᴛᴇ ᴛʜᴇ ᴏʟᴅ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ?\ɴʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴᴛɪɴᴜᴇ",
+			installed: "✅ | ɪɴꜱᴛᴀʟʟᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ, ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇ ɪꜱ ꜱᴀᴠᴇᴅ ᴀᴛ %2",
+			installedError: "❌ | ɪɴꜱᴛᴀʟʟᴇᴅ ᴇᴠᴇɴᴛ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ꜰᴀɪʟᴇᴅ ᴡɪᴛʜ ᴇʀʀᴏʀ\ɴ%2: %3",
+			missingFile: "⚠️ | ꜰɪʟᴇ \"%1\" ɴᴏᴛ ꜰᴏᴜɴᴅ",
+			invalidFileName: "⚠️ | ɪɴᴠᴀʟɪᴅ ꜰɪʟᴇ ɴᴀᴍᴇ",
+			unloadedFile: "✅ | ᴜɴʟᴏᴀᴅᴇᴅ ᴄᴏᴍᴍᴀɴᴅ \"%1\""
 		}
 	},
 	filteruser: {
-		description: "filter group members by number of messages or locked account",
-		guide: "   {pn} [<number of messages> | die]",
+		description: "ꜰɪʟᴛᴇʀ ɢʀᴏᴜᴘ ᴍᴇᴍʙᴇʀꜱ ʙʏ ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇꜱ ᴏʀ ʟᴏᴄᴋᴇᴅ ᴀᴄᴄᴏᴜɴᴛ",
+		guide: "   {pn} [1 | die]",
 		text: {
-			needAdmin: "⚠️ | Please add the bot as a group admin to use this command",
-			confirm: "⚠️ | Are you sure you want to delete group members with less than %1 messages?\nReact to this message to confirm",
-			kickByBlock: "✅ | Successfully deleted %1 members who are locked acc",
-			kickByMsg: "✅ | Successfully deleted %1 members with less than %2 messages",
-			kickError: "❌ | An error occurred and could not kick %1 members:\n%2",
-			noBlock: "✅ | There are no members who are locked acc",
-			noMsg: "✅ | There are no members with less than %1 messages"
+			needAdmin: "⚠️ | ᴘʟᴇᴀꜱᴇ ᴀᴅᴅ ᴛʜᴇ ʙᴏᴛ ᴀꜱ ᴀ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ",
+			confirm: "⚠️ | ᴀʀᴇ ʏᴏᴜ ꜱᴜʀᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴅᴇʟᴇᴛᴇ ɢʀᴏᴜᴘ ᴍᴇᴍʙᴇʀꜱ ᴡɪᴛʜ ʟᴇꜱꜱ ᴛʜᴀɴ %1 messages?\ɴʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴꜰɪʀᴍ",
+			kickByBlock: "✅ | ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴅᴇʟᴇᴛᴇᴅ %1 members ᴡʜᴏ ᴀʀᴇ ʟᴏᴄᴋᴇᴅ ᴀᴄᴄ",
+			kickByMsg: "✅ | ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴅᴇʟᴇᴛᴇᴅ %1 members ᴡɪᴛʜ ʟᴇꜱꜱ ᴛʜᴀɴ %2 messages",
+			kickError: "❌ | ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴀɴᴅ ᴄᴏᴜʟᴅ ɴᴏᴛ ᴋɪᴄᴋ %1 members:\ɴ%2",
+			noBlock: "✅ | ᴛʜᴇʀᴇ ᴀʀᴇ ɴᴏ ᴍᴇᴍʙᴇʀꜱ ᴡʜᴏ ᴀʀᴇ ʟᴏᴄᴋᴇᴅ ᴀᴄᴄ",
+			noMsg: "✅ | ᴛʜᴇʀᴇ ᴀʀᴇ ɴᴏ ᴍᴇᴍʙᴇʀꜱ ᴡɪᴛʜ ʟᴇꜱꜱ ᴛʜᴀɴ %1 messages"
 		}
 	},
 	getfbstate: {
-		description: "Get current fbstate",
+		description: "ɢᴇᴛ ᴄᴜʀʀᴇɴᴛ ꜰʙꜱᴛᴀᴛᴇ",
 		guide: "{pn}",
 		text: {
-			success: "Sent fbstate to you, please check bot's private message"
+			success: "ꜱᴇɴᴛ ꜰʙꜱᴛᴀᴛᴇ ᴛᴏ ʏᴏᴜ, ᴘʟᴇᴀꜱᴇ ᴄʜᴇᴄᴋ ʙᴏᴛ'ꜱ ᴘʀɪᴠᴀᴛᴇ ᴍᴇꜱꜱᴀɢᴇ"
 		}
 	},
 	grouptag: {
-		description: "Tag members by group",
-		guide: "   {pn} add <groupTagName> <@tags>: use to add new group tag or add members to group tag\n   Example:\n    {pn} TEAM1 @tag1 @tag2\n\n   {pn} del <groupTagName> <@tags>: use to remove members from group tag\n   Example:\n    {pn} del TEAM1 @tag1 @tag2\n\n   {pn} remove <groupTagName>: use to remove group tag\n   Example:\n    {pn} remove TEAM1\n\n   {pn} rename <groupTagName> | <newGroupTagName>: use to rename group tag\n\n   {pn} [list | all]: use to view list of group tag in your group chat\n\n   {pn} info <groupTagName>: use to view info of group tag",
+		description: "ᴛᴀɢ ᴍᴇᴍʙᴇʀꜱ ʙʏ ɢʀᴏᴜᴘ",
+		guide: "   {pn} add <groupTagName> <@tags>: ᴜꜱᴇ ᴛᴏ ᴀᴅᴅ ɴᴇᴡ ɢʀᴏᴜᴘ ᴛᴀɢ ᴏʀ ᴀᴅᴅ ᴍᴇᴍʙᴇʀꜱ ᴛᴏ ɢʀᴏᴜᴘ ᴛᴀɢ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} TEAM1 @ᴛᴀɢ1 @ᴛᴀɢ2\ɴ\ɴ   {pn} del <groupTagName> <@tags>: ᴜꜱᴇ ᴛᴏ ʀᴇᴍᴏᴠᴇ ᴍᴇᴍʙᴇʀꜱ ꜰʀᴏᴍ ɢʀᴏᴜᴘ ᴛᴀɢ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} del ᴛᴇᴀᴍ1 @ᴛᴀɢ1 @ᴛᴀɢ2\ɴ\ɴ   {pn} remove <groupTagName>: ᴜꜱᴇ ᴛᴏ ʀᴇᴍᴏᴠᴇ ɢʀᴏᴜᴘ ᴛᴀɢ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} remove ᴛᴇᴀᴍ1\ɴ\ɴ   {pn} rename <groupTagName> | <newGroupTagName>: ᴜꜱᴇ ᴛᴏ ʀᴇɴᴀᴍᴇ ɢʀᴏᴜᴘ ᴛᴀɢ\ɴ\ɴ   {pn} [list | all]: ᴜꜱᴇ ᴛᴏ ᴠɪᴇᴡ ʟɪꜱᴛ ᴏꜰ ɢʀᴏᴜᴘ ᴛᴀɢ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ\ɴ\ɴ   {pn} info <groupTagName>: ᴜꜱᴇ ᴛᴏ ᴠɪᴇᴡ ɪɴꜰᴏ ᴏꜰ ɢʀᴏᴜᴘ ᴛᴀɢ",
 		text: {
-			noGroupTagName: "Please enter group tag name",
-			noMention: "You haven't tagged any member to add to group tag",
-			addedSuccess: "Added members:\n%1\nto group tag \"%2\"",
-			addedSuccess2: "Added group tag \"%1\" with members:\n%2",
-			existedInGroupTag: "Members:\n%1\nalready existed in group tag \"%2\"",
-			notExistedInGroupTag: "Members:\n%1\ndoesn't exist in group tag \"%2\"",
-			noExistedGroupTag: "Group tag \"%1\" doesn't exist in your group chat",
-			noExistedGroupTag2: "Your group chat hasn't added any group tag",
-			noMentionDel: "Please tag members to remove from group tag \"%1\"",
-			deletedSuccess: "Deleted members:\n%1\nfrom group tag \"%2\"",
-			deletedSuccess2: "Deleted group tag \"%1\"",
-			tagged: "Tag group \"%1\":\n%2",
-			noGroupTagName2: "Please enter old group tag name and new group tag name, separated by \"|\"",
-			renamedSuccess: "Renamed group tag \"%1\" to \"%2\"",
-			infoGroupTag: "📑 | Group name: \"%1\"\n👥 | Number of members: %2\n👨‍👩‍👧‍👦 | List of members:\n %3"
+			noGroupTagName: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘ ᴛᴀɢ ɴᴀᴍᴇ",
+			noMention: "ʏᴏᴜ ʜᴀᴠᴇɴ'ᴛ ᴛᴀɢɢᴇᴅ ᴀɴʏ ᴍᴇᴍʙᴇʀ ᴛᴏ ᴀᴅᴅ ᴛᴏ ɢʀᴏᴜᴘ ᴛᴀɢ",
+			addedSuccess: "ᴀᴅᴅᴇᴅ ᴍᴇᴍʙᴇʀꜱ:\ɴ%1\ɴᴛᴏ ɢʀᴏᴜᴘ ᴛᴀɢ \"%2\"",
+			addedSuccess2: "ᴀᴅᴅᴇᴅ ɢʀᴏᴜᴘ ᴛᴀɢ \"%1\" ᴡɪᴛʜ ᴍᴇᴍʙᴇʀꜱ:\ɴ%2",
+			existedInGroupTag: "ᴍᴇᴍʙᴇʀꜱ:\ɴ%1\ɴᴀʟʀᴇᴀᴅʏ ᴇxɪꜱᴛᴇᴅ ɪɴ ɢʀᴏᴜᴘ ᴛᴀɢ \"%2\"",
+			notExistedInGroupTag: "ᴍᴇᴍʙᴇʀꜱ:\ɴ%1\ɴᴅᴏᴇꜱɴ'ᴛ ᴇxɪꜱᴛ ɪɴ ɢʀᴏᴜᴘ ᴛᴀɢ \"%2\"",
+			noExistedGroupTag: "ɢʀᴏᴜᴘ ᴛᴀɢ \"%1\" ᴅᴏᴇꜱɴ'ᴛ ᴇxɪꜱᴛ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
+			noExistedGroupTag2: "ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ʜᴀꜱɴ'ᴛ ᴀᴅᴅᴇᴅ ᴀɴʏ ɢʀᴏᴜᴘ ᴛᴀɢ",
+			noMentionDel: "ᴘʟᴇᴀꜱᴇ ᴛᴀɢ ᴍᴇᴍʙᴇʀꜱ ᴛᴏ ʀᴇᴍᴏᴠᴇ ꜰʀᴏᴍ ɢʀᴏᴜᴘ ᴛᴀɢ \"%1\"",
+			deletedSuccess: "ᴅᴇʟᴇᴛᴇᴅ ᴍᴇᴍʙᴇʀꜱ:\ɴ%1\ɴꜰʀᴏᴍ ɢʀᴏᴜᴘ ᴛᴀɢ \"%2\"",
+			deletedSuccess2: "ᴅᴇʟᴇᴛᴇᴅ ɢʀᴏᴜᴘ ᴛᴀɢ \"%1\"",
+			tagged: "ᴛᴀɢ ɢʀᴏᴜᴘ \"%1\":\ɴ%2",
+			noGroupTagName2: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴏʟᴅ ɢʀᴏᴜᴘ ᴛᴀɢ ɴᴀᴍᴇ ᴀɴᴅ ɴᴇᴡ ɢʀᴏᴜᴘ ᴛᴀɢ ɴᴀᴍᴇ, ꜱᴇᴘᴀʀᴀᴛᴇᴅ ʙʏ \"|\"",
+			renamedSuccess: "ʀᴇɴᴀᴍᴇᴅ ɢʀᴏᴜᴘ ᴛᴀɢ \"%1\" ᴛᴏ \"%2\"",
+			infoGroupTag: "📑 | ɢʀᴏᴜᴘ ɴᴀᴍᴇ: \"%1\"\ɴ👥 | ɴᴜᴍʙᴇʀ ᴏꜰ ᴍᴇᴍʙᴇʀꜱ: %2\ɴ👨‍👩‍👧‍👦 | ʟɪꜱᴛ ᴏꜰ ᴍᴇᴍʙᴇʀꜱ:\ɴ %3"
 		}
 	},
 	help: {
-		description: "View command usage",
-		guide: "{pn} [empty | <page number> | <command name>]",
+		description: "ᴠɪᴇᴡ ᴄᴏᴍᴍᴀɴᴅ ᴜꜱᴀɢᴇ",
+		guide: "{pn} [empty | 1 | 2]",
 		text: {
-			help: "╭─────────────⭓\n%1\n├─────⭔\n│ Page [ %2/%3 ]\n│ Currently, the bot has %4 commands that can be used\n│ » Type %5help <page> to view the command list\n│ » Type %5help to view the details of how to use that command\n├────────⭔\n│ %6\n╰─────────────⭓",
-			help2: "%1├───────⭔\n│ » Currently, the bot has %2 commands that can be used\n│ » Type %3help <command name> to view the details of how to use that command\n│ %4\n╰─────────────⭓",
-			commandNotFound: "Command \"%1\" does not exist",
-			getInfoCommand: "╭── NAME ────⭓\n│ %1\n├── INFO\n│ Description: %2\n│ Other names: %3\n│ Other names in your group: %4\n│ Version: %5\n│ Role: %6\n│ Time per command: %7s\n│ Author: %8\n├── Usage\n%9\n├── Notes\n│ The content inside <XXXXX> can be changed\n│ The content inside [a|b|c] is a or b or c\n╰──────⭔",
-			doNotHave: "Do not have",
-			roleText0: "0 (All users)",
-			roleText1: "1 (Group administrators)",
-			roleText2: "2 (Admin bot)",
-			roleText0setRole: "0 (set role, all users)",
-			roleText1setRole: "1 (set role, group administrators)",
-			pageNotFound: "Page %1 does not exist"
+			help: "╭─────────────⭓\ɴ%1\ɴ├─────⭔\ɴ│ ᴘᴀɢᴇ [ 1/2 ]\ɴ│ ᴄᴜʀʀᴇɴᴛʟʏ, ᴛʜᴇ ʙᴏᴛ ʜᴀꜱ %4 commands ᴛʜᴀᴛ ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ\ɴ│ » ᴛʏᴘᴇ %5help <page> to ᴠɪᴇᴡ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ʟɪꜱᴛ\ɴ│ » ᴛʏᴘᴇ %5help ᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ᴅᴇᴛᴀɪʟꜱ ᴏꜰ ʜᴏᴡ ᴛᴏ ᴜꜱᴇ ᴛʜᴀᴛ ᴄᴏᴍᴍᴀɴᴅ\ɴ├────────⭔\ɴ│ %6\ɴ╰─────────────⭓",
+			help2: "%1├───────⭔\ɴ│ » ᴄᴜʀʀᴇɴᴛʟʏ, ᴛʜᴇ ʙᴏᴛ ʜᴀꜱ %2 commands ᴛʜᴀᴛ ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ\ɴ│ » ᴛʏᴘᴇ %3help <command name> to ᴠɪᴇᴡ ᴛʜᴇ ᴅᴇᴛᴀɪʟꜱ ᴏꜰ ʜᴏᴡ ᴛᴏ ᴜꜱᴇ ᴛʜᴀᴛ ᴄᴏᴍᴍᴀɴᴅ\ɴ│ %4\ɴ╰─────────────⭓",
+			commandNotFound: "ᴄᴏᴍᴍᴀɴᴅ \"%1\" ᴅᴏᴇꜱ ɴᴏᴛ ᴇxɪꜱᴛ",
+			getInfoCommand: "╭── ɴᴀᴍᴇ ────⭓\ɴ│ %1\ɴ├── ɪɴꜰᴏ\ɴ│ ᴅᴇꜱᴄʀɪᴘᴛɪᴏɴ: %2\ɴ│ ᴏᴛʜᴇʀ ɴᴀᴍᴇꜱ: %3\ɴ│ ᴏᴛʜᴇʀ ɴᴀᴍᴇꜱ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ: %4\ɴ│ ᴠᴇʀꜱɪᴏɴ: %5\ɴ│ ʀᴏʟᴇ: %6\ɴ│ ᴛɪᴍᴇ ᴘᴇʀ ᴄᴏᴍᴍᴀɴᴅ: %7s\ɴ│ ᴀᴜᴛʜᴏʀ: %8\ɴ├── ᴜꜱᴀɢᴇ\ɴ%9\ɴ├── ɴᴏᴛᴇꜱ\ɴ│ ᴛʜᴇ ᴄᴏɴᴛᴇɴᴛ ɪɴꜱɪᴅᴇ <XXXXX> can ʙᴇ ᴄʜᴀɴɢᴇᴅ\ɴ│ ᴛʜᴇ ᴄᴏɴᴛᴇɴᴛ ɪɴꜱɪᴅᴇ [a|b|c] is ᴀ ᴏʀ ʙ ᴏʀ ᴄ\ɴ╰──────⭔",
+			doNotHave: "ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ",
+			roleText0: "0 (ᴀʟʟ ᴜꜱᴇʀꜱ)",
+			roleText1: "1 (ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ)",
+			roleText2: "2 (ᴀᴅᴍɪɴ ʙᴏᴛ)",
+			roleText0setRole: "0 (ꜱᴇᴛ ʀᴏʟᴇ, ᴀʟʟ ᴜꜱᴇʀꜱ)",
+			roleText1setRole: "1 (ꜱᴇᴛ ʀᴏʟᴇ, ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ)",
+			pageNotFound: "ᴘᴀɢᴇ %1 does ɴᴏᴛ ᴇxɪꜱᴛ"
 		}
 	},
 	kick: {
-		description: "Kick member out of chat box",
-		guide: "{pn} @tags: use to kick members who are tagged"
+		description: "ᴋɪᴄᴋ ᴍᴇᴍʙᴇʀ ᴏᴜᴛ ᴏꜰ ᴄʜᴀᴛ ʙᴏx",
+		guide: "{pn} @ᴛᴀɢꜱ: ᴜꜱᴇ ᴛᴏ ᴋɪᴄᴋ ᴍᴇᴍʙᴇʀꜱ ᴡʜᴏ ᴀʀᴇ ᴛᴀɢɢᴇᴅ"
 	},
 	loadconfig: {
-		description: "Reload config of bot"
+		description: "ʀᴇʟᴏᴀᴅ ᴄᴏɴꜰɪɢ ᴏꜰ ʙᴏᴛ"
 	},
 	moon: {
-		description: "view moon image on the night you choose (dd/mm/yyyy)",
-		guide: "  {pn} <day/month/year>\n   {pn} <day/month/year> <caption>",
+		description: "ᴠɪᴇᴡ ᴍᴏᴏɴ ɪᴍᴀɢᴇ ᴏɴ ᴛʜᴇ ɴɪɢʜᴛ ʏᴏᴜ ᴄʜᴏᴏꜱᴇ (ᴅᴅ/ᴍᴍ/ʏʏʏʏ)",
+		guide: "  {pn} <day/month/year>\ɴ   {pn} <day/month/year> <caption>",
 		text: {
-			invalidDateFormat: "Please enter a valid date in DD/MM/YYYY format",
-			error: "An error occurred while getting the moon image of %1",
-			invalidDate: "%1 is not a valid date",
-			caption: "- Moon image on %1"
+			invalidDateFormat: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ᴅᴀᴛᴇ ɪɴ ᴅᴅ/ᴍᴍ/ʏʏʏʏ ꜰᴏʀᴍᴀᴛ",
+			error: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ɢᴇᴛᴛɪɴɢ ᴛʜᴇ ᴍᴏᴏɴ ɪᴍᴀɢᴇ ᴏꜰ %1",
+			invalidDate: "%1 is ɴᴏᴛ ᴀ ᴠᴀʟɪᴅ ᴅᴀᴛᴇ",
+			caption: "- ᴍᴏᴏɴ ɪᴍᴀɢᴇ ᴏɴ %1"
 		}
 	},
 	notification: {
-		description: "Send notification from admin to all box",
+		description: "ꜱᴇɴᴅ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ꜰʀᴏᴍ ᴀᴅᴍɪɴ ᴛᴏ ᴀʟʟ ʙᴏx",
 		guide: "{pn} <tin nhắn>",
 		text: {
-			missingMessage: "Please enter the message you want to send to all groups",
-			notification: "Notification from admin bot to all chat groups (do not reply to this message)",
-			sendingNotification: "Start sending notification from admin bot to %1 chat groups",
-			sentNotification: "✅ Sent notification to %1 groups successfully",
-			errorSendingNotification: "An error occurred while sending to %1 groups:\n %2"
+			missingMessage: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ꜱᴇɴᴅ ᴛᴏ ᴀʟʟ ɢʀᴏᴜᴘꜱ",
+			notification: "ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ꜰʀᴏᴍ ᴀᴅᴍɪɴ ʙᴏᴛ ᴛᴏ ᴀʟʟ ᴄʜᴀᴛ ɢʀᴏᴜᴘꜱ (ᴅᴏ ɴᴏᴛ ʀᴇᴘʟʏ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ)",
+			sendingNotification: "ꜱᴛᴀʀᴛ ꜱᴇɴᴅɪɴɢ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ꜰʀᴏᴍ ᴀᴅᴍɪɴ ʙᴏᴛ ᴛᴏ %1 chat ɢʀᴏᴜᴘꜱ",
+			sentNotification: "✅ ꜱᴇɴᴛ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ᴛᴏ %1 groups ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			errorSendingNotification: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ꜱᴇɴᴅɪɴɢ ᴛᴏ %1 groups:\ɴ %2"
 		}
 	},
 	prefix: {
-		description: "Thay đổi dấu lệnh của bot trong box chat của bạn hoặc cả hệ thống bot (chỉ admin bot)",
-		guide: "   {pn} <new prefix>: change new prefix in your box chat\n   Example:\n    {pn} #\n\n   {pn} <new prefix> -g: change new prefix in system bot (only admin bot)\n   Example:\n    {pn} # -g\n\n   {pn} reset: change prefix in your box chat to default",
+		description: "ᴛʜᴀʏ đổɪ ᴅấᴜ ʟệɴʜ ᴄủᴀ ʙᴏᴛ ᴛʀᴏɴɢ ʙᴏx ᴄʜᴀᴛ ᴄủᴀ ʙạɴ ʜᴏặᴄ ᴄả ʜệ ᴛʜốɴɢ ʙᴏᴛ (ᴄʜỉ ᴀᴅᴍɪɴ ʙᴏᴛ)",
+		guide: "   {pn} <new prefix>: ᴄʜᴀɴɢᴇ ɴᴇᴡ ᴘʀᴇꜰɪx ɪɴ ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} #\ɴ\ɴ   {pn} <new prefix> -ɢ: ᴄʜᴀɴɢᴇ ɴᴇᴡ ᴘʀᴇꜰɪx ɪɴ ꜱʏꜱᴛᴇᴍ ʙᴏᴛ (ᴏɴʟʏ ᴀᴅᴍɪɴ ʙᴏᴛ)\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} # -ɢ\ɴ\ɴ   {pn} reset: ᴄʜᴀɴɢᴇ ᴘʀᴇꜰɪx ɪɴ ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ",
 		text: {
-			reset: "Your prefix has been reset to default: %1",
-			onlyAdmin: "Only admin can change prefix of system bot",
-			confirmGlobal: "Please react to this message to confirm change prefix of system bot",
-			confirmThisThread: "Please react to this message to confirm change prefix in your box chat",
-			successGlobal: "Changed prefix of system bot to: %1",
-			successThisThread: "Changed prefix in your box chat to: %1",
-			myPrefix: "🌐 System prefix: %1\n🛸 Your box chat prefix: %2"
+			reset: "ʏᴏᴜʀ ᴘʀᴇꜰɪx ʜᴀꜱ ʙᴇᴇɴ ʀᴇꜱᴇᴛ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ: %1",
+			onlyAdmin: "ᴏɴʟʏ ᴀᴅᴍɪɴ ᴄᴀɴ ᴄʜᴀɴɢᴇ ᴘʀᴇꜰɪx ᴏꜰ ꜱʏꜱᴛᴇᴍ ʙᴏᴛ",
+			confirmGlobal: "ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴄʜᴀɴɢᴇ ᴘʀᴇꜰɪx ᴏꜰ ꜱʏꜱᴛᴇᴍ ʙᴏᴛ",
+			confirmThisThread: "ᴘʟᴇᴀꜱᴇ ʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴꜰɪʀᴍ ᴄʜᴀɴɢᴇ ᴘʀᴇꜰɪx ɪɴ ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ",
+			successGlobal: "ᴄʜᴀɴɢᴇᴅ ᴘʀᴇꜰɪx ᴏꜰ ꜱʏꜱᴛᴇᴍ ʙᴏᴛ ᴛᴏ: %1",
+			successThisThread: "ᴄʜᴀɴɢᴇᴅ ᴘʀᴇꜰɪx ɪɴ ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ᴛᴏ: %1",
+			myPrefix: "🌐 ꜱʏꜱᴛᴇᴍ ᴘʀᴇꜰɪx: %1\ɴ🛸 ʏᴏᴜʀ ʙᴏx ᴄʜᴀᴛ ᴘʀᴇꜰɪx: %2"
 		}
 	},
 	rank: {
-		description: "View your level or the level of the tagged person. You can tag many people"
+		description: "ᴠɪᴇᴡ ʏᴏᴜʀ ʟᴇᴠᴇʟ ᴏʀ ᴛʜᴇ ʟᴇᴠᴇʟ ᴏꜰ ᴛʜᴇ ᴛᴀɢɢᴇᴅ ᴘᴇʀꜱᴏɴ. ʏᴏᴜ ᴄᴀɴ ᴛᴀɢ ᴍᴀɴʏ ᴘᴇᴏᴘʟᴇ"
 	},
 	rankup: {
-		description: "Turn on/off level up notification",
+		description: "ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ʟᴇᴠᴇʟ ᴜᴘ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ",
 		guide: "{pn} [on | off]",
 		text: {
-			syntaxError: "Syntax error, only use {pn} on or {pn} off",
-			turnedOn: "Turned on level up notification",
-			turnedOff: "Turned off level up notification",
-			notiMessage: "🎉🎉 Congratulations on reaching level %1"
+			syntaxError: "ꜱʏɴᴛᴀx ᴇʀʀᴏʀ, ᴏɴʟʏ ᴜꜱᴇ {pn} on ᴏʀ {pn} off",
+			turnedOn: "ᴛᴜʀɴᴇᴅ ᴏɴ ʟᴇᴠᴇʟ ᴜᴘ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ",
+			turnedOff: "ᴛᴜʀɴᴇᴅ ᴏꜰꜰ ʟᴇᴠᴇʟ ᴜᴘ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ",
+			notiMessage: "🎉🎉 ᴄᴏɴɢʀᴀᴛᴜʟᴀᴛɪᴏɴꜱ ᴏɴ ʀᴇᴀᴄʜɪɴɢ ʟᴇᴠᴇʟ %1"
 		}
 	},
 	refresh: {
-		description: "refresh information of group chat or user",
-		guide: "   {pn} [thread | group]: refresh information of your group chat\n   {pn} group <threadID>: refresh information of group chat by ID\n\n   {pn} user: refresh information of your user\n   {pn} user [<userID> | @tag]: refresh information of user by ID",
+		description: "ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ᴏʀ ᴜꜱᴇʀ",
+		guide: "   {pn} [thread | group]: ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ\ɴ   {pn} group <threadID>: ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ʙʏ ɪᴅ\ɴ\ɴ   {pn} user: ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ʏᴏᴜʀ ᴜꜱᴇʀ\ɴ   {pn} user [5 | @tag]: ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ᴜꜱᴇʀ ʙʏ ɪᴅ",
 		text: {
-			refreshMyThreadSuccess: "✅ | Refresh information of your group chat successfully!",
-			refreshThreadTargetSuccess: "✅ | Refresh information of group chat %1 successfully!"
+			refreshMyThreadSuccess: "✅ | ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!",
+			refreshThreadTargetSuccess: "✅ | ʀᴇꜰʀᴇꜱʜ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ɢʀᴏᴜᴘ ᴄʜᴀᴛ %1 successfully!"
 		}
 	},
 	rules: {
-		description: "Create/view/add/edit/change position/delete group rules of you",
-		guide: "   {pn} [add | -a] <rule to add>: add rule for group.\n   {pn}: view group rules.\n   {pn} [edit | -e] <n> <content after edit>: edit rule number n.\n   {pn} [move | -m] <stt1> <stt2> swap position of rule number <stt1> and <stt2>.\n   {pn} [delete | -d] <n>: delete rule number n.\n   {pn} [remove | -r]: delete all rules of group.\n\n   Example:\n    {pn} add don't spam\n    {pn} move 1 3\n    {pn} -e 1 don't spam message in group\n    {pn} -r"
+		description: "ᴄʀᴇᴀᴛᴇ/ᴠɪᴇᴡ/ᴀᴅᴅ/ᴇᴅɪᴛ/ᴄʜᴀɴɢᴇ ᴘᴏꜱɪᴛɪᴏɴ/ᴅᴇʟᴇᴛᴇ ɢʀᴏᴜᴘ ʀᴜʟᴇꜱ ᴏꜰ ʏᴏᴜ",
+		guide: "   {pn} [add | -a] <rule to add>: ᴀᴅᴅ ʀᴜʟᴇ ꜰᴏʀ ɢʀᴏᴜᴘ.\ɴ   {pn}: ᴠɪᴇᴡ ɢʀᴏᴜᴘ ʀᴜʟᴇꜱ.\ɴ   {pn} [edit | -e] <n> <content after edit>: ᴇᴅɪᴛ ʀᴜʟᴇ ɴᴜᴍʙᴇʀ ɴ.\ɴ   {pn} [move | -m] <stt1> <stt2> swap ᴘᴏꜱɪᴛɪᴏɴ ᴏꜰ ʀᴜʟᴇ ɴᴜᴍʙᴇʀ <stt1> and <stt2>.\ɴ   {pn} [delete | -d] <n>: ᴅᴇʟᴇᴛᴇ ʀᴜʟᴇ ɴᴜᴍʙᴇʀ ɴ.\ɴ   {pn} [remove | -r]: ᴅᴇʟᴇᴛᴇ ᴀʟʟ ʀᴜʟᴇꜱ ᴏꜰ ɢʀᴏᴜᴘ.\ɴ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} add ᴅᴏɴ'ᴛ ꜱᴘᴀᴍ\ɴ    {pn} move 1 3\ɴ    {pn} -ᴇ 1 ᴅᴏɴ'ᴛ ꜱᴘᴀᴍ ᴍᴇꜱꜱᴀɢᴇ ɪɴ ɢʀᴏᴜᴘ\ɴ    {pn} -ʀ"
 	},
 	sendnoti: {
-		description: "Create and send notification to groups that you manage",
-		guide: "   {pn} create <groupName>: Create a new notification group with name <groupName>\n   Example:\n    {pn} create TEAM1\n\n   {pn} add <groupName>: add current box chat to notification group <groupName> (you must be admin of this box chat)\n   Example:\n    {pn} add TEAM1\n\n   {pn} delete: remove current box chat from notification group <groupName> (you must be creator of this group)\n   Example:\n    {pn} delete TEAM1\n\n   {pn} send <groupName> | <message>: send notification to all groups in notification group <groupName> (you must be admin of those groups)\n   Example:\n    {pn} remove TEAM1\n\n   {pn} remove <groupName>: remove notification group <groupName> (you must be creator of notification group <groupName>)\n   Example:\n    {pn} remove TEAM1",
+		description: "ᴄʀᴇᴀᴛᴇ ᴀɴᴅ ꜱᴇɴᴅ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ᴛᴏ ɢʀᴏᴜᴘꜱ ᴛʜᴀᴛ ʏᴏᴜ ᴍᴀɴᴀɢᴇ",
+		guide: "   {pn} create <groupName>: ᴄʀᴇᴀᴛᴇ ᴀ ɴᴇᴡ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ ᴡɪᴛʜ ɴᴀᴍᴇ <groupName>\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} create ᴛᴇᴀᴍ1\ɴ\ɴ   {pn} add <groupName>: ᴀᴅᴅ ᴄᴜʀʀᴇɴᴛ ʙᴏx ᴄʜᴀᴛ ᴛᴏ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ <groupName> (ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ᴀᴅᴍɪɴ ᴏꜰ ᴛʜɪꜱ ʙᴏx ᴄʜᴀᴛ)\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} add ᴛᴇᴀᴍ1\ɴ\ɴ   {pn} delete: ʀᴇᴍᴏᴠᴇ ᴄᴜʀʀᴇɴᴛ ʙᴏx ᴄʜᴀᴛ ꜰʀᴏᴍ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ <groupName> (ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ᴄʀᴇᴀᴛᴏʀ ᴏꜰ ᴛʜɪꜱ ɢʀᴏᴜᴘ)\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} delete ᴛᴇᴀᴍ1\ɴ\ɴ   {pn} send <groupName> | <message>: ꜱᴇɴᴅ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ᴛᴏ ᴀʟʟ ɢʀᴏᴜᴘꜱ ɪɴ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ <groupName> (ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ᴀᴅᴍɪɴ ᴏꜰ ᴛʜᴏꜱᴇ ɢʀᴏᴜᴘꜱ)\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} remove ᴛᴇᴀᴍ1\ɴ\ɴ   {pn} remove <groupName>: ʀᴇᴍᴏᴠᴇ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ <groupName> (ʏᴏᴜ ᴍᴜꜱᴛ ʙᴇ ᴄʀᴇᴀᴛᴏʀ ᴏꜰ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ <groupName>)\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} remove ᴛᴇᴀᴍ1",
 		text: {
-			missingGroupName: "Please enter groupNoti name",
-			groupNameExists: "Notification group with name %1 has been created by you before, please choose another name",
-			createdGroup: "Created notification group successfully:\n- Name: %1\n- ID: %2",
-			missingGroupNameToAdd: "Please enter groupNoti name you want to add this group chat to",
-			groupNameNotExists: "You have not created/manage any notification group with name: %1",
-			notAdmin: "You are not admin of this group chat",
-			added: "Added current group chat to notification group: %1",
-			missingGroupNameToDelete: "Please enter groupNoti name you want to delete this group chat from list",
-			notInGroup: "Current group chat is not in notification group %1",
-			deleted: "Deleted current group chat from notification group: %1",
-			failed: "Failed to send notification to %1 group chats: \n%2",
-			missingGroupNameToRemove: "Please enter groupNoti name you want to remove",
-			removed: "Removed notification group: %1",
-			missingGroupNameToSend: "Please enter groupNoti name you want to send message",
-			groupIsEmpty: "Notification group \"%1\" is empty",
-			sending: "Sending notification to %1 group chats",
-			success: "Sent notification to %1 group chats in notification group \"%2\" successfully",
-			notAdminOfGroup: "You are not admin of this group",
-			missingGroupNameToView: "Please enter groupNoti name you want to view info",
-			groupInfo: "- Group Name: %1\n - ID: %2\n - Created at: %3\n%4 ",
-			groupInfoHasGroup: "- Has group chats: \n%1",
-			noGroup: "You have not created/manage any notification group"
+			missingGroupName: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘɴᴏᴛɪ ɴᴀᴍᴇ",
+			groupNameExists: "ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ ᴡɪᴛʜ ɴᴀᴍᴇ %1 has ʙᴇᴇɴ ᴄʀᴇᴀᴛᴇᴅ ʙʏ ʏᴏᴜ ʙᴇꜰᴏʀᴇ, ᴘʟᴇᴀꜱᴇ ᴄʜᴏᴏꜱᴇ ᴀɴᴏᴛʜᴇʀ ɴᴀᴍᴇ",
+			createdGroup: "ᴄʀᴇᴀᴛᴇᴅ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ:\ɴ- ɴᴀᴍᴇ: %1\ɴ- ɪᴅ: %2",
+			missingGroupNameToAdd: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘɴᴏᴛɪ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴀᴅᴅ ᴛʜɪꜱ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ᴛᴏ",
+			groupNameNotExists: "ʏᴏᴜ ʜᴀᴠᴇ ɴᴏᴛ ᴄʀᴇᴀᴛᴇᴅ/ᴍᴀɴᴀɢᴇ ᴀɴʏ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ ᴡɪᴛʜ ɴᴀᴍᴇ: %1",
+			notAdmin: "ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴀᴅᴍɪɴ ᴏꜰ ᴛʜɪꜱ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
+			added: "ᴀᴅᴅᴇᴅ ᴄᴜʀʀᴇɴᴛ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ᴛᴏ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ: %1",
+			missingGroupNameToDelete: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘɴᴏᴛɪ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴅᴇʟᴇᴛᴇ ᴛʜɪꜱ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ꜰʀᴏᴍ ʟɪꜱᴛ",
+			notInGroup: "ᴄᴜʀʀᴇɴᴛ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ɪꜱ ɴᴏᴛ ɪɴ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ %1",
+			deleted: "ᴅᴇʟᴇᴛᴇᴅ ᴄᴜʀʀᴇɴᴛ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ꜰʀᴏᴍ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ: %1",
+			failed: "ꜰᴀɪʟᴇᴅ ᴛᴏ ꜱᴇɴᴅ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ᴛᴏ %1 group ᴄʜᴀᴛꜱ: \ɴ%2",
+			missingGroupNameToRemove: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘɴᴏᴛɪ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ʀᴇᴍᴏᴠᴇ",
+			removed: "ʀᴇᴍᴏᴠᴇᴅ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ: %1",
+			missingGroupNameToSend: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘɴᴏᴛɪ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ꜱᴇɴᴅ ᴍᴇꜱꜱᴀɢᴇ",
+			groupIsEmpty: "ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ \"%1\" ɪꜱ ᴇᴍᴘᴛʏ",
+			sending: "ꜱᴇɴᴅɪɴɢ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ᴛᴏ %1 group ᴄʜᴀᴛꜱ",
+			success: "ꜱᴇɴᴛ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ᴛᴏ %1 group ᴄʜᴀᴛꜱ ɪɴ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ \"%2\" ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			notAdminOfGroup: "ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴀᴅᴍɪɴ ᴏꜰ ᴛʜɪꜱ ɢʀᴏᴜᴘ",
+			missingGroupNameToView: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ɢʀᴏᴜᴘɴᴏᴛɪ ɴᴀᴍᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴠɪᴇᴡ ɪɴꜰᴏ",
+			groupInfo: "- ɢʀᴏᴜᴘ ɴᴀᴍᴇ: %1\ɴ - ɪᴅ: %2\ɴ - ᴄʀᴇᴀᴛᴇᴅ ᴀᴛ: %3\ɴ%4 ",
+			groupInfoHasGroup: "- ʜᴀꜱ ɢʀᴏᴜᴘ ᴄʜᴀᴛꜱ: \ɴ%1",
+			noGroup: "ʏᴏᴜ ʜᴀᴠᴇ ɴᴏᴛ ᴄʀᴇᴀᴛᴇᴅ/ᴍᴀɴᴀɢᴇ ᴀɴʏ ɴᴏᴛɪꜰɪᴄᴀᴛɪᴏɴ ɢʀᴏᴜᴘ"
 		}
 	},
 	setalias: {
-		description: "Add an alias for any command in your group",
-		guide: "  This command is used to add/remove alias for any command in your group\n   {pn} add <alias> <command>: add an alias for the command in your group\n   {pn} add <alias> <command> -g: add an alias for the command in the whole system (only bot admin)\nExample:\n    {pn} add ctrk customrankcard\n\n   {pn} [remove | rm] <alias> <command>: remove an alias for the command in your group\n   {pn} [remove | rm] <alias> <command> -g: remove an alias for the command in the whole system (only bot admin)\nExample:\n    {pn} rm ctrk customrankcard\n\n   {pn} list: list all alias for commands in your group\n   {pn} list -g: list all alias for commands in the whole system"
+		description: "ᴀᴅᴅ ᴀɴ ᴀʟɪᴀꜱ ꜰᴏʀ ᴀɴʏ ᴄᴏᴍᴍᴀɴᴅ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ",
+		guide: "  ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ ɪꜱ ᴜꜱᴇᴅ ᴛᴏ ᴀᴅᴅ/ʀᴇᴍᴏᴠᴇ ᴀʟɪᴀꜱ ꜰᴏʀ ᴀɴʏ ᴄᴏᴍᴍᴀɴᴅ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ\ɴ   {pn} add <alias> <command>: ᴀᴅᴅ ᴀɴ ᴀʟɪᴀꜱ ꜰᴏʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ\ɴ   {pn} add <alias> <command> -ɢ: ᴀᴅᴅ ᴀɴ ᴀʟɪᴀꜱ ꜰᴏʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɪɴ ᴛʜᴇ ᴡʜᴏʟᴇ ꜱʏꜱᴛᴇᴍ (ᴏɴʟʏ ʙᴏᴛ ᴀᴅᴍɪɴ)\ɴᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} add ᴄᴛʀᴋ ᴄᴜꜱᴛᴏᴍʀᴀɴᴋᴄᴀʀᴅ\ɴ\ɴ   {pn} [remove | rm] <alias> <command>: ʀᴇᴍᴏᴠᴇ ᴀɴ ᴀʟɪᴀꜱ ꜰᴏʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ\ɴ   {pn} [remove | rm] <alias> <command> -ɢ: ʀᴇᴍᴏᴠᴇ ᴀɴ ᴀʟɪᴀꜱ ꜰᴏʀ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ɪɴ ᴛʜᴇ ᴡʜᴏʟᴇ ꜱʏꜱᴛᴇᴍ (ᴏɴʟʏ ʙᴏᴛ ᴀᴅᴍɪɴ)\ɴᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} rm ᴄᴛʀᴋ ᴄᴜꜱᴛᴏᴍʀᴀɴᴋᴄᴀʀᴅ\ɴ\ɴ   {pn} list: ʟɪꜱᴛ ᴀʟʟ ᴀʟɪᴀꜱ ꜰᴏʀ ᴄᴏᴍᴍᴀɴᴅꜱ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ\ɴ   {pn} list -ɢ: ʟɪꜱᴛ ᴀʟʟ ᴀʟɪᴀꜱ ꜰᴏʀ ᴄᴏᴍᴍᴀɴᴅꜱ ɪɴ ᴛʜᴇ ᴡʜᴏʟᴇ ꜱʏꜱᴛᴇᴍ"
 	},
 	setavt: {
-		description: "Change bot avatar",
+		description: "ᴄʜᴀɴɢᴇ ʙᴏᴛ ᴀᴠᴀᴛᴀʀ",
 		text: {
-			cannotGetImage: "❌ | An error occurred while querying the image url",
-			invalidImageFormat: "❌ | Invalid image format",
-			changedAvatar: "✅ | Changed bot avatar successfully"
+			cannotGetImage: "❌ | ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ǫᴜᴇʀʏɪɴɢ ᴛʜᴇ ɪᴍᴀɢᴇ ᴜʀʟ",
+			invalidImageFormat: "❌ | ɪɴᴠᴀʟɪᴅ ɪᴍᴀɢᴇ ꜰᴏʀᴍᴀᴛ",
+			changedAvatar: "✅ | ᴄʜᴀɴɢᴇᴅ ʙᴏᴛ ᴀᴠᴀᴛᴀʀ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ"
 		}
 	},
 	setlang: {
-		description: "Set default language of bot for current chat or all chats",
-		guide: "   {pn} <language code ISO 639-1\n   Example:    {pn} en    {pn} vi    {pn} ja",
+		description: "ꜱᴇᴛ ᴅᴇꜰᴀᴜʟᴛ ʟᴀɴɢᴜᴀɢᴇ ᴏꜰ ʙᴏᴛ ꜰᴏʀ ᴄᴜʀʀᴇɴᴛ ᴄʜᴀᴛ ᴏʀ ᴀʟʟ ᴄʜᴀᴛꜱ",
+		guide: "   {pn} <ʟᴀɴɢᴜᴀɢᴇ ᴄᴏᴅᴇ ɪꜱᴏ 639-1\ɴ   ᴇxᴀᴍᴘʟᴇ:    {pn} en    {pn} vi    {pn} ja",
 		text: {
-			setLangForAll: "Set default language for all chats: %1",
-			setLangForCurrent: "Set default language for current chat: %1",
-			noPermission: "Only bot admin can use this command"
+			setLangForAll: "ꜱᴇᴛ ᴅᴇꜰᴀᴜʟᴛ ʟᴀɴɢᴜᴀɢᴇ ꜰᴏʀ ᴀʟʟ ᴄʜᴀᴛꜱ: %1",
+			setLangForCurrent: "ꜱᴇᴛ ᴅᴇꜰᴀᴜʟᴛ ʟᴀɴɢᴜᴀɢᴇ ꜰᴏʀ ᴄᴜʀʀᴇɴᴛ ᴄʜᴀᴛ: %1",
+			noPermission: "ᴏɴʟʏ ʙᴏᴛ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ"
 		}
 	},
 	setleave: {
-		description: "Edit content/turn on/off leave message when member leave your group chat",
+		description: "ᴇᴅɪᴛ ᴄᴏɴᴛᴇɴᴛ/ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ ᴡʜᴇɴ ᴍᴇᴍʙᴇʀ ʟᴇᴀᴠᴇ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
 		guide: {
-			body: "   {pn} on: Turn on leave message\n   {pn} off: Turn off leave message\n   {pn} text [<content> | reset]: edit text content or reset to default, available shortcuts:\n  + {userName}: name of member who leave group\n  + {userNameTag}: name of member who leave group (tag)\n  + {boxName}: name of group chat\n  + {type}: leave/kicked by admin\n  + {session}: session in day\n\n   Example:\n    {pn} text {userName} has {type} group, see you again 🤧\n\n   Reply or send a message with file with content {pn} file: to add attachment file to leave message (image, video, audio)\n\nExample:\n   {pn} file reset: reset file",
+			body: "   {pn} on: ᴛᴜʀɴ ᴏɴ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ\ɴ   {pn} off: ᴛᴜʀɴ ᴏꜰꜰ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ\ɴ   {pn} text [13 | reset]: ᴇᴅɪᴛ ᴛᴇxᴛ ᴄᴏɴᴛᴇɴᴛ ᴏʀ ʀᴇꜱᴇᴛ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ, ᴀᴠᴀɪʟᴀʙʟᴇ ꜱʜᴏʀᴛᴄᴜᴛꜱ:\ɴ  + {userName}: ɴᴀᴍᴇ ᴏꜰ ᴍᴇᴍʙᴇʀ ᴡʜᴏ ʟᴇᴀᴠᴇ ɢʀᴏᴜᴘ\ɴ  + {userNameTag}: ɴᴀᴍᴇ ᴏꜰ ᴍᴇᴍʙᴇʀ ᴡʜᴏ ʟᴇᴀᴠᴇ ɢʀᴏᴜᴘ (ᴛᴀɢ)\ɴ  + {boxName}: ɴᴀᴍᴇ ᴏꜰ ɢʀᴏᴜᴘ ᴄʜᴀᴛ\ɴ  + {type}: ʟᴇᴀᴠᴇ/ᴋɪᴄᴋᴇᴅ ʙʏ ᴀᴅᴍɪɴ\ɴ  + {session}: ꜱᴇꜱꜱɪᴏɴ ɪɴ ᴅᴀʏ\ɴ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} text {userName} has {type} group, ꜱᴇᴇ ʏᴏᴜ ᴀɢᴀɪɴ 🤧\ɴ\ɴ   ʀᴇᴘʟʏ ᴏʀ ꜱᴇɴᴅ ᴀ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ꜰɪʟᴇ ᴡɪᴛʜ ᴄᴏɴᴛᴇɴᴛ {pn} file: ᴛᴏ ᴀᴅᴅ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛ ꜰɪʟᴇ ᴛᴏ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ (ɪᴍᴀɢᴇ, ᴠɪᴅᴇᴏ, ᴀᴜᴅɪᴏ)\ɴ\ɴᴇxᴀᴍᴘʟᴇ:\ɴ   {pn} file ʀᴇꜱᴇᴛ: ʀᴇꜱᴇᴛ ꜰɪʟᴇ",
 			attachment: {
-				[`${process.cwd()}/scripts/cmds/assets/guide/setleave/setleave_en_1.png`]: "https://i.ibb.co/2FKJHJr/guide1.png"
+				[`${process.cwd()}/ꜱᴄʀɪᴘᴛꜱ/ᴄᴍᴅꜱ/ᴀꜱꜱᴇᴛꜱ/ɢᴜɪᴅᴇ/ꜱᴇᴛʟᴇᴀᴠᴇ/ꜱᴇᴛʟᴇᴀᴠᴇ_ᴇɴ_1.ᴘɴɢ`]: "https://i.ibb.co/2FKJHJr/guide1.png"
 			}
 		},
 		text: {
-			missingContent: "Please enter content",
-			edited: "Edited leave message content of your group to:\n%1",
-			reseted: "Reseted leave message content",
-			noFile: "No leave message attachment file to reset",
-			resetedFile: "Reseted leave message attachment file successfully",
-			missingFile: "Please reply this message with image/video/audio file",
-			addedFile: "Added %1 attachment file to your leave message"
+			missingContent: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴄᴏɴᴛᴇɴᴛ",
+			edited: "ᴇᴅɪᴛᴇᴅ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ ᴏꜰ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴛᴏ:\ɴ%1",
+			reseted: "ʀᴇꜱᴇᴛᴇᴅ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ",
+			noFile: "ɴᴏ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛ ꜰɪʟᴇ ᴛᴏ ʀᴇꜱᴇᴛ",
+			resetedFile: "ʀᴇꜱᴇᴛᴇᴅ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛ ꜰɪʟᴇ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			missingFile: "ᴘʟᴇᴀꜱᴇ ʀᴇᴘʟʏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ɪᴍᴀɢᴇ/ᴠɪᴅᴇᴏ/ᴀᴜᴅɪᴏ ꜰɪʟᴇ",
+			addedFile: "ᴀᴅᴅᴇᴅ %1 attachment ꜰɪʟᴇ ᴛᴏ ʏᴏᴜʀ ʟᴇᴀᴠᴇ ᴍᴇꜱꜱᴀɢᴇ"
 		}
 	},
 	setname: {
-		description: "Change nickname of all members in chat or members tagged by a format",
+		description: "ᴄʜᴀɴɢᴇ ɴɪᴄᴋɴᴀᴍᴇ ᴏꜰ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ ɪɴ ᴄʜᴀᴛ ᴏʀ ᴍᴇᴍʙᴇʀꜱ ᴛᴀɢɢᴇᴅ ʙʏ ᴀ ꜰᴏʀᴍᴀᴛ",
 		guide: {
-			body: "   {pn} <nick name>: change nickname of yourself\n   {pn} @tags <nick name>: change nickname of members tagged\n   {pn} all <nick name>: change nickname of all members in chat\n\nWith available shortcuts:\n   + {userName}: name of member\n   + {userID}: ID of member\n\n   Example: (see image)",
+			body: "   {pn} <nick name>: ᴄʜᴀɴɢᴇ ɴɪᴄᴋɴᴀᴍᴇ ᴏꜰ ʏᴏᴜʀꜱᴇʟꜰ\ɴ   {pn} @ᴛᴀɢꜱ <nick name>: ᴄʜᴀɴɢᴇ ɴɪᴄᴋɴᴀᴍᴇ ᴏꜰ ᴍᴇᴍʙᴇʀꜱ ᴛᴀɢɢᴇᴅ\ɴ   {pn} all <nick name>: ᴄʜᴀɴɢᴇ ɴɪᴄᴋɴᴀᴍᴇ ᴏꜰ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ ɪɴ ᴄʜᴀᴛ\ɴ\ɴᴡɪᴛʜ ᴀᴠᴀɪʟᴀʙʟᴇ ꜱʜᴏʀᴛᴄᴜᴛꜱ:\ɴ   + {userName}: ɴᴀᴍᴇ ᴏꜰ ᴍᴇᴍʙᴇʀ\ɴ   + {userID}: ɪᴅ ᴏꜰ ᴍᴇᴍʙᴇʀ\ɴ\ɴ   ᴇxᴀᴍᴘʟᴇ: (ꜱᴇᴇ ɪᴍᴀɢᴇ)",
 			attachment: {
-				[`${process.cwd()}/scripts/cmds/assets/guide/setname_1.png`]: "https://i.ibb.co/gFh23zb/guide1.png",
-				[`${process.cwd()}/scripts/cmds/assets/guide/setname_2.png`]: "https://i.ibb.co/BNWHKgj/guide2.png"
+				[`${process.cwd()}/ꜱᴄʀɪᴘᴛꜱ/ᴄᴍᴅꜱ/ᴀꜱꜱᴇᴛꜱ/ɢᴜɪᴅᴇ/ꜱᴇᴛɴᴀᴍᴇ_1.ᴘɴɢ`]: "https://i.ibb.co/gFh23zb/guide1.png",
+				[`${process.cwd()}/ꜱᴄʀɪᴘᴛꜱ/ᴄᴍᴅꜱ/ᴀꜱꜱᴇᴛꜱ/ɢᴜɪᴅᴇ/ꜱᴇᴛɴᴀᴍᴇ_2.ᴘɴɢ`]: "https://i.ibb.co/BNWHKgj/guide2.png"
 			}
 		},
 		text: {
-			error: "An error has occurred, try turning off the invite link feature in the group and try again later"
+			error: "ᴀɴ ᴇʀʀᴏʀ ʜᴀꜱ ᴏᴄᴄᴜʀʀᴇᴅ, ᴛʀʏ ᴛᴜʀɴɪɴɢ ᴏꜰꜰ ᴛʜᴇ ɪɴᴠɪᴛᴇ ʟɪɴᴋ ꜰᴇᴀᴛᴜʀᴇ ɪɴ ᴛʜᴇ ɢʀᴏᴜᴘ ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ"
 		}
 	},
 	setrole: {
-		description: "Edit role of command (commands with role < 2)",
-		guide: "   {pn} <commandName> <new role>: set new role for command\n   With:\n   + <commandName>: command name\n   + <new role>: new role of command with:\n   + <new role> = 0: command can be used by all members in group\n   + <new role> = 1: command can be used by admin only\n   + <new role> = default: reset role of command to default\n   Example:\n    {pn} rank 1: (command rank can be used by admin only)\n    {pn} rank 0: (command rank can be used by all members in group)\n    {pn} rank default: reset to default\n—————\n   {pn} [viewrole|view|show]: view role of edited commands",
+		description: "ᴇᴅɪᴛ ʀᴏʟᴇ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅ (ᴄᴏᴍᴍᴀɴᴅꜱ ᴡɪᴛʜ ʀᴏʟᴇ < 2)",
+		guide: "   {pn} <commandName> <new role>: ꜱᴇᴛ ɴᴇᴡ ʀᴏʟᴇ ꜰᴏʀ ᴄᴏᴍᴍᴀɴᴅ\ɴ   ᴡɪᴛʜ:\ɴ   + <commandName>: ᴄᴏᴍᴍᴀɴᴅ ɴᴀᴍᴇ\ɴ   + <new role>: ɴᴇᴡ ʀᴏʟᴇ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅ ᴡɪᴛʜ:\ɴ   + <new role> = 0: ᴄᴏᴍᴍᴀɴᴅ ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ ʙʏ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ ɪɴ ɢʀᴏᴜᴘ\ɴ   + <new role> = 1: ᴄᴏᴍᴍᴀɴᴅ ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ ʙʏ ᴀᴅᴍɪɴ ᴏɴʟʏ\ɴ   + <new role> = ᴅᴇꜰᴀᴜʟᴛ: ʀᴇꜱᴇᴛ ʀᴏʟᴇ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} rank 1: (ᴄᴏᴍᴍᴀɴᴅ ʀᴀɴᴋ ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ ʙʏ ᴀᴅᴍɪɴ ᴏɴʟʏ)\ɴ    {pn} rank 0: (ᴄᴏᴍᴍᴀɴᴅ ʀᴀɴᴋ ᴄᴀɴ ʙᴇ ᴜꜱᴇᴅ ʙʏ ᴀʟʟ ᴍᴇᴍʙᴇʀꜱ ɪɴ ɢʀᴏᴜᴘ)\ɴ    {pn} rank ᴅᴇꜰᴀᴜʟᴛ: ʀᴇꜱᴇᴛ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ\ɴ—————\ɴ   {pn} [viewrole|view|show]: ᴠɪᴇᴡ ʀᴏʟᴇ ᴏꜰ ᴇᴅɪᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅꜱ",
 		text: {
-			noEditedCommand: "✅ Your group has no edited command",
-			editedCommand: "⚠️ Your group has edited commands:\n",
-			noPermission: "❗ Only admin can use this command",
-			commandNotFound: "Command \"%1\" not found",
-			noChangeRole: "❗ Can't change role of command \"%1\"",
-			resetRole: "Reset role of command \"%1\" to default",
-			changedRole: "Changed role of command \"%1\" to %2"
+			noEditedCommand: "✅ ʏᴏᴜʀ ɢʀᴏᴜᴘ ʜᴀꜱ ɴᴏ ᴇᴅɪᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅ",
+			editedCommand: "⚠️ ʏᴏᴜʀ ɢʀᴏᴜᴘ ʜᴀꜱ ᴇᴅɪᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅꜱ:\ɴ",
+			noPermission: "❗ ᴏɴʟʏ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ",
+			commandNotFound: "ᴄᴏᴍᴍᴀɴᴅ \"%1\" ɴᴏᴛ ꜰᴏᴜɴᴅ",
+			noChangeRole: "❗ ᴄᴀɴ'ᴛ ᴄʜᴀɴɢᴇ ʀᴏʟᴇ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅ \"%1\"",
+			resetRole: "ʀᴇꜱᴇᴛ ʀᴏʟᴇ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ",
+			changedRole: "ᴄʜᴀɴɢᴇᴅ ʀᴏʟᴇ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅ \"%1\" ᴛᴏ %2"
 		}
 	},
 	setwelcome: {
-		description: "Edit welcome message content when new member join your group chat",
+		description: "ᴇᴅɪᴛ ᴡᴇʟᴄᴏᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ ᴡʜᴇɴ ɴᴇᴡ ᴍᴇᴍʙᴇʀ ᴊᴏɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
 		guide: {
-			body: "   {pn} text [<content> | reset]: edit text content or reset to default, with some shortcuts:\n  + {userName}: new member name\n  + {userNameTag}: new member name (tag)\n  + {boxName}:  group chat name\n  + {multiple}: you || you guys\n  + {session}:  session in day\n\n   Example:\n    {pn} text Hello {userName}, welcome to {boxName}, have a nice day {multiple}\n\n   Reply (phản hồi) or send a message with file with content {pn} file: to add file attachments to welcome message (image, video, audio)\n\n   Example:\n    {pn} file reset: delete file attachments",
+			body: "   {pn} text [12 | reset]: ᴇᴅɪᴛ ᴛᴇxᴛ ᴄᴏɴᴛᴇɴᴛ ᴏʀ ʀᴇꜱᴇᴛ ᴛᴏ ᴅᴇꜰᴀᴜʟᴛ, ᴡɪᴛʜ ꜱᴏᴍᴇ ꜱʜᴏʀᴛᴄᴜᴛꜱ:\ɴ  + {userName}: ɴᴇᴡ ᴍᴇᴍʙᴇʀ ɴᴀᴍᴇ\ɴ  + {userNameTag}: ɴᴇᴡ ᴍᴇᴍʙᴇʀ ɴᴀᴍᴇ (ᴛᴀɢ)\ɴ  + {boxName}:  ɢʀᴏᴜᴘ ᴄʜᴀᴛ ɴᴀᴍᴇ\ɴ  + {multiple}: ʏᴏᴜ || ʏᴏᴜ ɢᴜʏꜱ\ɴ  + {session}:  ꜱᴇꜱꜱɪᴏɴ ɪɴ ᴅᴀʏ\ɴ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} text ʜᴇʟʟᴏ {userName}, ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ {boxName}, ʜᴀᴠᴇ ᴀ ɴɪᴄᴇ ᴅᴀʏ {multiple}\ɴ\ɴ   ʀᴇᴘʟʏ (ᴘʜảɴ ʜồɪ) ᴏʀ ꜱᴇɴᴅ ᴀ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ꜰɪʟᴇ ᴡɪᴛʜ ᴄᴏɴᴛᴇɴᴛ {pn} file: ᴛᴏ ᴀᴅᴅ ꜰɪʟᴇ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛꜱ ᴛᴏ ᴡᴇʟᴄᴏᴍᴇ ᴍᴇꜱꜱᴀɢᴇ (ɪᴍᴀɢᴇ, ᴠɪᴅᴇᴏ, ᴀᴜᴅɪᴏ)\ɴ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} file ʀᴇꜱᴇᴛ: ᴅᴇʟᴇᴛᴇ ꜰɪʟᴇ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛꜱ",
 			attachment: {
-				[`${process.cwd()}/scripts/cmds/assets/guide/setwelcome/setwelcome_en_1.png`]: "https://i.ibb.co/vsCz0ks/setwelcome-en-1.png"
+				[`${process.cwd()}/ꜱᴄʀɪᴘᴛꜱ/ᴄᴍᴅꜱ/ᴀꜱꜱᴇᴛꜱ/ɢᴜɪᴅᴇ/ꜱᴇᴛᴡᴇʟᴄᴏᴍᴇ/ꜱᴇᴛᴡᴇʟᴄᴏᴍᴇ_ᴇɴ_1.ᴘɴɢ`]: "https://i.ibb.co/vsCz0ks/setwelcome-en-1.png"
 			}
 		},
 		text: {
-			missingContent: "Please enter welcome message content",
-			edited: "Edited welcome message content of your group to: %1",
-			reseted: "Reseted welcome message content",
-			noFile: "No file attachments to delete",
-			resetedFile: "Reseted file attachments successfully",
-			missingFile: "Please reply this message with image/video/audio file",
-			addedFile: "Added %1 file attachments to your group welcome message"
+			missingContent: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴡᴇʟᴄᴏᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ",
+			edited: "ᴇᴅɪᴛᴇᴅ ᴡᴇʟᴄᴏᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ ᴏꜰ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴛᴏ: %1",
+			reseted: "ʀᴇꜱᴇᴛᴇᴅ ᴡᴇʟᴄᴏᴍᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ",
+			noFile: "ɴᴏ ꜰɪʟᴇ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛꜱ ᴛᴏ ᴅᴇʟᴇᴛᴇ",
+			resetedFile: "ʀᴇꜱᴇᴛᴇᴅ ꜰɪʟᴇ ᴀᴛᴛᴀᴄʜᴍᴇɴᴛꜱ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ",
+			missingFile: "ᴘʟᴇᴀꜱᴇ ʀᴇᴘʟʏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ɪᴍᴀɢᴇ/ᴠɪᴅᴇᴏ/ᴀᴜᴅɪᴏ ꜰɪʟᴇ",
+			addedFile: "ᴀᴅᴅᴇᴅ %1 file ᴀᴛᴛᴀᴄʜᴍᴇɴᴛꜱ ᴛᴏ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴡᴇʟᴄᴏᴍᴇ ᴍᴇꜱꜱᴀɢᴇ"
 		}
 	},
 	shortcut: {
-		description: "Add a shortcut for your message in group chat",
+		description: "ᴀᴅᴅ ᴀ ꜱʜᴏʀᴛᴄᴜᴛ ꜰᴏʀ ʏᴏᴜʀ ᴍᴇꜱꜱᴀɢᴇ ɪɴ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
 		text: {
-			missingContent: 'Please enter the message content',
-			shortcutExists: 'Shortcut "%1" already exists, react to this message to replace the content of the shortcut',
-			shortcutExistsByOther: 'Shortcut %1 has been added by other member, please try another keyword',
-			added: 'Added shortcut %1 => %2',
-			addedAttachment: ' with %1 attachment(s)',
-			missingKey: 'Please enter the keyword of the shortcut you want to delete',
-			notFound: 'No shortcut found for keyword %1 in your group chat',
-			onlyAdmin: 'Only administrators can delete other people\'s shortcuts',
-			deleted: 'Deleted shortcut %1',
-			empty: 'Your group chat has not added any shortcuts',
-			message: 'Message',
-			attachment: 'Attachment',
-			list: 'Your shortcuts list',
-			onlyAdminRemoveAll: 'Only administrators can remove all shortcuts in the group chat',
-			confirmRemoveAll: 'Are you sure you want to remove all shortcuts in this group chat? (react to this message to confirm)',
-			removedAll: 'Removed all shortcuts in your group chat'
+			missingContent: 'ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ᴄᴏɴᴛᴇɴᴛ',
+			shortcutExists: 'ꜱʜᴏʀᴛᴄᴜᴛ "%1" ᴀʟʀᴇᴀᴅʏ ᴇxɪꜱᴛꜱ, ʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ʀᴇᴘʟᴀᴄᴇ ᴛʜᴇ ᴄᴏɴᴛᴇɴᴛ ᴏꜰ ᴛʜᴇ ꜱʜᴏʀᴛᴄᴜᴛ',
+			shortcutExistsByOther: 'ꜱʜᴏʀᴛᴄᴜᴛ %1 has ʙᴇᴇɴ ᴀᴅᴅᴇᴅ ʙʏ ᴏᴛʜᴇʀ ᴍᴇᴍʙᴇʀ, ᴘʟᴇᴀꜱᴇ ᴛʀʏ ᴀɴᴏᴛʜᴇʀ ᴋᴇʏᴡᴏʀᴅ',
+			added: 'ᴀᴅᴅᴇᴅ ꜱʜᴏʀᴛᴄᴜᴛ %1 => %2',
+			addedAttachment: ' ᴡɪᴛʜ %1 attachment(ꜱ)',
+			missingKey: 'ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ᴋᴇʏᴡᴏʀᴅ ᴏꜰ ᴛʜᴇ ꜱʜᴏʀᴛᴄᴜᴛ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴅᴇʟᴇᴛᴇ',
+			notFound: 'ɴᴏ ꜱʜᴏʀᴛᴄᴜᴛ ꜰᴏᴜɴᴅ ꜰᴏʀ ᴋᴇʏᴡᴏʀᴅ %1 in ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ',
+			onlyAdmin: 'ᴏɴʟʏ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ ᴄᴀɴ ᴅᴇʟᴇᴛᴇ ᴏᴛʜᴇʀ ᴘᴇᴏᴘʟᴇ\'ꜱ ꜱʜᴏʀᴛᴄᴜᴛꜱ',
+			deleted: 'ᴅᴇʟᴇᴛᴇᴅ ꜱʜᴏʀᴛᴄᴜᴛ %1',
+			empty: 'ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ʜᴀꜱ ɴᴏᴛ ᴀᴅᴅᴇᴅ ᴀɴʏ ꜱʜᴏʀᴛᴄᴜᴛꜱ',
+			message: 'ᴍᴇꜱꜱᴀɢᴇ',
+			attachment: 'ᴀᴛᴛᴀᴄʜᴍᴇɴᴛ',
+			list: 'ʏᴏᴜʀ ꜱʜᴏʀᴛᴄᴜᴛꜱ ʟɪꜱᴛ',
+			onlyAdminRemoveAll: 'ᴏɴʟʏ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ ᴄᴀɴ ʀᴇᴍᴏᴠᴇ ᴀʟʟ ꜱʜᴏʀᴛᴄᴜᴛꜱ ɪɴ ᴛʜᴇ ɢʀᴏᴜᴘ ᴄʜᴀᴛ',
+			confirmRemoveAll: 'ᴀʀᴇ ʏᴏᴜ ꜱᴜʀᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ʀᴇᴍᴏᴠᴇ ᴀʟʟ ꜱʜᴏʀᴛᴄᴜᴛꜱ ɪɴ ᴛʜɪꜱ ɢʀᴏᴜᴘ ᴄʜᴀᴛ? (ʀᴇᴀᴄᴛ ᴛᴏ ᴛʜɪꜱ ᴍᴇꜱꜱᴀɢᴇ ᴛᴏ ᴄᴏɴꜰɪʀᴍ)',
+			removedAll: 'ʀᴇᴍᴏᴠᴇᴅ ᴀʟʟ ꜱʜᴏʀᴛᴄᴜᴛꜱ ɪɴ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ'
 		}
 	},
 	simsimi: {
-		description: "Chat with simsimi",
-		guide: "   {pn} [on | off]: turn on/off simsimi\n\n   {pn} <word>: chat with simsimi\n   Example:\n    {pn} hi",
+		description: "ᴄʜᴀᴛ ᴡɪᴛʜ ꜱɪᴍꜱɪᴍɪ",
+		guide: "   {pn} [on | off]: ᴛᴜʀɴ ᴏɴ/ᴏꜰꜰ ꜱɪᴍꜱɪᴍɪ\ɴ\ɴ   {pn} <word>: ᴄʜᴀᴛ ᴡɪᴛʜ ꜱɪᴍꜱɪᴍɪ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} hi",
 		text: {
-			turnedOn: "Turned on simsimi successfully!",
-			turnedOff: "Turned off simsimi successfully!",
-			chatting: "Chatting with simsimi...",
-			error: "Simsimi is busy, please try again later"
+			turnedOn: "ᴛᴜʀɴᴇᴅ ᴏɴ ꜱɪᴍꜱɪᴍɪ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!",
+			turnedOff: "ᴛᴜʀɴᴇᴅ ᴏꜰꜰ ꜱɪᴍꜱɪᴍɪ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!",
+			chatting: "ᴄʜᴀᴛᴛɪɴɢ ᴡɪᴛʜ ꜱɪᴍꜱɪᴍɪ...",
+			error: "ꜱɪᴍꜱɪᴍɪ ɪꜱ ʙᴜꜱʏ, ᴘʟᴇᴀꜱᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ"
 		}
 	},
 	sorthelp: {
-		description: "Sort help list",
+		description: "ꜱᴏʀᴛ ʜᴇʟᴘ ʟɪꜱᴛ",
 		guide: "{pn} [name | category]",
 		text: {
-			savedName: "Saved sort help list by name",
-			savedCategory: "Saved sort help list by category"
+			savedName: "ꜱᴀᴠᴇᴅ ꜱᴏʀᴛ ʜᴇʟᴘ ʟɪꜱᴛ ʙʏ ɴᴀᴍᴇ",
+			savedCategory: "ꜱᴀᴠᴇᴅ ꜱᴏʀᴛ ʜᴇʟᴘ ʟɪꜱᴛ ʙʏ ᴄᴀᴛᴇɢᴏʀʏ"
 		}
 	},
 	thread: {
-		description: "Manage group chat in bot system",
-		guide: "   {pn} [find | -f | search | -s] <name to find>: search group chat in bot data by name\n   {pn} [find | -f | search | -s] [-j | joined] <name to find>: search group chat in bot data that bot still joined by name\n   {pn} [ban | -b] [<tid> | leave blank] <reason>: use to ban group with id <tid> or current group using bot\n   Example:\n    {pn} ban 3950898668362484 spam bot\n    {pn} ban spam too much\n    {pn} unban [<tid> | leave blank] to unban group with id <tid> or current group",
+		description: "ᴍᴀɴᴀɢᴇ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ɪɴ ʙᴏᴛ ꜱʏꜱᴛᴇᴍ",
+		guide: "   {pn} [find | -f | search | -s] <name to find>: ꜱᴇᴀʀᴄʜ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ ʙʏ ɴᴀᴍᴇ\ɴ   {pn} [find | -f | search | -s] [-j | joined] <name to find>: ꜱᴇᴀʀᴄʜ ɢʀᴏᴜᴘ ᴄʜᴀᴛ ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ ᴛʜᴀᴛ ʙᴏᴛ ꜱᴛɪʟʟ ᴊᴏɪɴᴇᴅ ʙʏ ɴᴀᴍᴇ\ɴ   {pn} [ban | -b] [8 | leave blank] <reason>: ᴜꜱᴇ ᴛᴏ ʙᴀɴ ɢʀᴏᴜᴘ ᴡɪᴛʜ ɪᴅ <tid> or ᴄᴜʀʀᴇɴᴛ ɢʀᴏᴜᴘ ᴜꜱɪɴɢ ʙᴏᴛ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} ban 3950898668362484 ꜱᴘᴀᴍ ʙᴏᴛ\ɴ    {pn} ban ꜱᴘᴀᴍ ᴛᴏᴏ ᴍᴜᴄʜ\ɴ    {pn} unban [11 | leave blank] to ᴜɴʙᴀɴ ɢʀᴏᴜᴘ ᴡɪᴛʜ ɪᴅ <tid> or ᴄᴜʀʀᴇɴᴛ ɢʀᴏᴜᴘ",
 		text: {
-			noPermission: "You don't have permission to use this feature",
-			found: "🔎 Found %1 group matching the keyword \"%3\" in bot data:\n%3",
-			notFound: "❌ No group found matching the keyword: \"%1\" in bot data",
-			hasBanned: "Group with id [%1 | %2] has been banned before:\n» Reason: %3\n» Time: %4",
-			banned: "Banned group with id [%1 | %2] using bot.\n» Reason: %3\n» Time: %4",
-			notBanned: "Group with id [%1 | %2] is not banned using bot",
-			unbanned: "Unbanned group with tid [%1 | %2] using bot",
-			missingReason: "Ban reason cannot be empty",
-			info: "» Box ID: %1\n» Name: %2\n» Date created data: %3\n» Total members: %4\n» Boy: %5 members\n» Girl: %6 members\n» Total messages: %7%8"
+			noPermission: "ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴜꜱᴇ ᴛʜɪꜱ ꜰᴇᴀᴛᴜʀᴇ",
+			found: "🔎 ꜰᴏᴜɴᴅ %1 group ᴍᴀᴛᴄʜɪɴɢ ᴛʜᴇ ᴋᴇʏᴡᴏʀᴅ \"%3\" ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ:\ɴ%3",
+			notFound: "❌ ɴᴏ ɢʀᴏᴜᴘ ꜰᴏᴜɴᴅ ᴍᴀᴛᴄʜɪɴɢ ᴛʜᴇ ᴋᴇʏᴡᴏʀᴅ: \"%1\" ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ",
+			hasBanned: "ɢʀᴏᴜᴘ ᴡɪᴛʜ ɪᴅ [0 | 1] has ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ʙᴇꜰᴏʀᴇ:\ɴ» ʀᴇᴀꜱᴏɴ: %3\ɴ» ᴛɪᴍᴇ: %4",
+			banned: "ʙᴀɴɴᴇᴅ ɢʀᴏᴜᴘ ᴡɪᴛʜ ɪᴅ [0 | 1] using ʙᴏᴛ.\ɴ» ʀᴇᴀꜱᴏɴ: %3\ɴ» ᴛɪᴍᴇ: %4",
+			notBanned: "ɢʀᴏᴜᴘ ᴡɪᴛʜ ɪᴅ [0 | 1] is ɴᴏᴛ ʙᴀɴɴᴇᴅ ᴜꜱɪɴɢ ʙᴏᴛ",
+			unbanned: "ᴜɴʙᴀɴɴᴇᴅ ɢʀᴏᴜᴘ ᴡɪᴛʜ ᴛɪᴅ [0 | 1] using ʙᴏᴛ",
+			missingReason: "ʙᴀɴ ʀᴇᴀꜱᴏɴ ᴄᴀɴɴᴏᴛ ʙᴇ ᴇᴍᴘᴛʏ",
+			info: "» ʙᴏx ɪᴅ: %1\ɴ» ɴᴀᴍᴇ: %2\ɴ» ᴅᴀᴛᴇ ᴄʀᴇᴀᴛᴇᴅ ᴅᴀᴛᴀ: %3\ɴ» ᴛᴏᴛᴀʟ ᴍᴇᴍʙᴇʀꜱ: %4\ɴ» ʙᴏʏ: %5 members\ɴ» ɢɪʀʟ: %6 members\ɴ» ᴛᴏᴛᴀʟ ᴍᴇꜱꜱᴀɢᴇꜱ: %7%8"
 		}
 	},
 	tid: {
-		description: "View threadID of your group chat",
+		description: "ᴠɪᴇᴡ ᴛʜʀᴇᴀᴅɪᴅ ᴏꜰ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴄʜᴀᴛ",
 		guide: "{pn}"
 	},
 	tik: {
-		description: "Download video/slide (image), audio from tiktok link",
-		guide: "   {pn} [video|-v|v] <url>: use to download video/slide (image) from tiktok link.\n   {pn} [audio|-a|a] <url>: use to download audio from tiktok link",
+		description: "ᴅᴏᴡɴʟᴏᴀᴅ ᴠɪᴅᴇᴏ/ꜱʟɪᴅᴇ (ɪᴍᴀɢᴇ), ᴀᴜᴅɪᴏ ꜰʀᴏᴍ ᴛɪᴋᴛᴏᴋ ʟɪɴᴋ",
+		guide: "   {pn} [video|-v|v] <url>: ᴜꜱᴇ ᴛᴏ ᴅᴏᴡɴʟᴏᴀᴅ ᴠɪᴅᴇᴏ/ꜱʟɪᴅᴇ (ɪᴍᴀɢᴇ) ꜰʀᴏᴍ ᴛɪᴋᴛᴏᴋ ʟɪɴᴋ.\ɴ   {pn} [audio|-a|a] <url>: ᴜꜱᴇ ᴛᴏ ᴅᴏᴡɴʟᴏᴀᴅ ᴀᴜᴅɪᴏ ꜰʀᴏᴍ ᴛɪᴋᴛᴏᴋ ʟɪɴᴋ",
 		text: {
-			invalidUrl: "Please enter a valid tiktok url",
-			downloadingVideo: "Downloading video: %1...",
-			downloadedSlide: "Downloaded slide: %1\n%2",
-			downloadedVideo: "Downloaded video: %1\nDownload Url: %2",
-			downloadingAudio: "Downloading audio: %1...",
-			downloadedAudio: "Downloaded audio: %1"
+			invalidUrl: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ᴛɪᴋᴛᴏᴋ ᴜʀʟ",
+			downloadingVideo: "ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴠɪᴅᴇᴏ: %1...",
+			downloadedSlide: "ᴅᴏᴡɴʟᴏᴀᴅᴇᴅ ꜱʟɪᴅᴇ: %1\ɴ%2",
+			downloadedVideo: "ᴅᴏᴡɴʟᴏᴀᴅᴇᴅ ᴠɪᴅᴇᴏ: %1\ɴᴅᴏᴡɴʟᴏᴀᴅ ᴜʀʟ: %2",
+			downloadingAudio: "ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴀᴜᴅɪᴏ: %1...",
+			downloadedAudio: "ᴅᴏᴡɴʟᴏᴀᴅᴇᴅ ᴀᴜᴅɪᴏ: %1"
 		}
 	},
 	trigger: {
-		description: "Trigger image",
+		description: "ᴛʀɪɢɢᴇʀ ɪᴍᴀɢᴇ",
 		guide: "{pn} [@tag | empty]"
 	},
 	uid: {
-		description: "View facebook user id of user",
-		guide: "   {pn}: use to view your facebook user id\n   {pn} @tag: view facebook user id of tagged people\n   {pn} <profile link>: view facebook user id of profile link",
+		description: "ᴠɪᴇᴡ ꜰᴀᴄᴇʙᴏᴏᴋ ᴜꜱᴇʀ ɪᴅ ᴏꜰ ᴜꜱᴇʀ",
+		guide: "   {pn}: ᴜꜱᴇ ᴛᴏ ᴠɪᴇᴡ ʏᴏᴜʀ ꜰᴀᴄᴇʙᴏᴏᴋ ᴜꜱᴇʀ ɪᴅ\ɴ   {pn} @ᴛᴀɢ: ᴠɪᴇᴡ ꜰᴀᴄᴇʙᴏᴏᴋ ᴜꜱᴇʀ ɪᴅ ᴏꜰ ᴛᴀɢɢᴇᴅ ᴘᴇᴏᴘʟᴇ\ɴ   {pn} <profile link>: ᴠɪᴇᴡ ꜰᴀᴄᴇʙᴏᴏᴋ ᴜꜱᴇʀ ɪᴅ ᴏꜰ ᴘʀᴏꜰɪʟᴇ ʟɪɴᴋ",
 		text: {
-			syntaxError: "Please tag the person you want to view uid or leave it blank to view your own uid"
+			syntaxError: "ᴘʟᴇᴀꜱᴇ ᴛᴀɢ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴠɪᴇᴡ ᴜɪᴅ ᴏʀ ʟᴇᴀᴠᴇ ɪᴛ ʙʟᴀɴᴋ ᴛᴏ ᴠɪᴇᴡ ʏᴏᴜʀ ᴏᴡɴ ᴜɪᴅ"
 		}
 	},
 	unsend: {
-		description: "Unsend bot's message",
-		guide: "reply the message you want to unsend and call the command {pn}",
+		description: "ᴜɴꜱᴇɴᴅ ʙᴏᴛ'ꜱ ᴍᴇꜱꜱᴀɢᴇ",
+		guide: "ʀᴇᴘʟʏ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴꜱᴇɴᴅ ᴀɴᴅ ᴄᴀʟʟ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ {pn}",
 		text: {
-			syntaxError: "Please reply the message you want to unsend"
+			syntaxError: "ᴘʟᴇᴀꜱᴇ ʀᴇᴘʟʏ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴꜱᴇɴᴅ"
 		}
 	},
 	user: {
-		description: "Manage users in bot system",
-		guide: "   {pn} [find | -f | search | -s] <name to find>: search for users in bot data by name\n\n   {pn} [ban | -b] [<uid> | @tag | reply message] <reason>: to ban user with id <uid> or tagged user or sender of message replied using bot\n\n   {pn} unban [<uid> | @tag | reply message]: to unban user using bot",
+		description: "ᴍᴀɴᴀɢᴇ ᴜꜱᴇʀꜱ ɪɴ ʙᴏᴛ ꜱʏꜱᴛᴇᴍ",
+		guide: "   {pn} [find | -f | search | -s] <name to find>: ꜱᴇᴀʀᴄʜ ꜰᴏʀ ᴜꜱᴇʀꜱ ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ ʙʏ ɴᴀᴍᴇ\ɴ\ɴ   {pn} [ban | -b] [4 | @tag | reply message] <reason>: ᴛᴏ ʙᴀɴ ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ <uid> or ᴛᴀɢɢᴇᴅ ᴜꜱᴇʀ ᴏʀ ꜱᴇɴᴅᴇʀ ᴏꜰ ᴍᴇꜱꜱᴀɢᴇ ʀᴇᴘʟɪᴇᴅ ᴜꜱɪɴɢ ʙᴏᴛ\ɴ\ɴ   {pn} unban [7 | @tag | reply message]: ᴛᴏ ᴜɴʙᴀɴ ᴜꜱᴇʀ ᴜꜱɪɴɢ ʙᴏᴛ",
 		text: {
-			noUserFound: "❌ No user found with name matching keyword: \"%1\" in bot data",
-			userFound: "🔎 Found %1 user with name matching keyword \"%2\" in bot data:\n%3",
-			uidRequired: "Uid of user to ban cannot be empty, please enter uid or tag or reply message of 1 user by user ban <uid> <reason>",
-			reasonRequired: "Reason to ban user cannot be empty, please enter uid or tag or reply message of 1 user by user ban <uid> <reason>",
-			userHasBanned: "User with id [%1 | %2] has been banned before:\n» Reason: %3\n» Date: %4",
-			userBanned: "User with id [%1 | %2] has been banned:\n» Reason: %3\n» Date: %4",
-			uidRequiredUnban: "Uid of user to unban cannot be empty",
-			userNotBanned: "User with id [%1 | %2] is not banned",
-			userUnbanned: "User with id [%1 | %2] has been unbanned"
+			noUserFound: "❌ ɴᴏ ᴜꜱᴇʀ ꜰᴏᴜɴᴅ ᴡɪᴛʜ ɴᴀᴍᴇ ᴍᴀᴛᴄʜɪɴɢ ᴋᴇʏᴡᴏʀᴅ: \"%1\" ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ",
+			userFound: "🔎 ꜰᴏᴜɴᴅ %1 user ᴡɪᴛʜ ɴᴀᴍᴇ ᴍᴀᴛᴄʜɪɴɢ ᴋᴇʏᴡᴏʀᴅ \"%2\" ɪɴ ʙᴏᴛ ᴅᴀᴛᴀ:\ɴ%3",
+			uidRequired: "ᴜɪᴅ ᴏꜰ ᴜꜱᴇʀ ᴛᴏ ʙᴀɴ ᴄᴀɴɴᴏᴛ ʙᴇ ᴇᴍᴘᴛʏ, ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴜɪᴅ ᴏʀ ᴛᴀɢ ᴏʀ ʀᴇᴘʟʏ ᴍᴇꜱꜱᴀɢᴇ ᴏꜰ 1 ᴜꜱᴇʀ ʙʏ ᴜꜱᴇʀ ʙᴀɴ <uid> <reason>",
+			reasonRequired: "ʀᴇᴀꜱᴏɴ ᴛᴏ ʙᴀɴ ᴜꜱᴇʀ ᴄᴀɴɴᴏᴛ ʙᴇ ᴇᴍᴘᴛʏ, ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴜɪᴅ ᴏʀ ᴛᴀɢ ᴏʀ ʀᴇᴘʟʏ ᴍᴇꜱꜱᴀɢᴇ ᴏꜰ 1 ᴜꜱᴇʀ ʙʏ ᴜꜱᴇʀ ʙᴀɴ <uid> <reason>",
+			userHasBanned: "ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ [0 | 1] has ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ʙᴇꜰᴏʀᴇ:\ɴ» ʀᴇᴀꜱᴏɴ: %3\ɴ» ᴅᴀᴛᴇ: %4",
+			userBanned: "ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ [0 | 1] has ʙᴇᴇɴ ʙᴀɴɴᴇᴅ:\ɴ» ʀᴇᴀꜱᴏɴ: %3\ɴ» ᴅᴀᴛᴇ: %4",
+			uidRequiredUnban: "ᴜɪᴅ ᴏꜰ ᴜꜱᴇʀ ᴛᴏ ᴜɴʙᴀɴ ᴄᴀɴɴᴏᴛ ʙᴇ ᴇᴍᴘᴛʏ",
+			userNotBanned: "ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ [0 | 1] is ɴᴏᴛ ʙᴀɴɴᴇᴅ",
+			userUnbanned: "ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ [0 | 1] has ʙᴇᴇɴ ᴜɴʙᴀɴɴᴇᴅ"
 		}
 	},
 	videofb: {
-		description: "Download video/story from facebook (public)",
-		guide: "   {pn} <url video/story>: tải video từ facebook",
+		description: "ᴅᴏᴡɴʟᴏᴀᴅ ᴠɪᴅᴇᴏ/ꜱᴛᴏʀʏ ꜰʀᴏᴍ ꜰᴀᴄᴇʙᴏᴏᴋ (ᴘᴜʙʟɪᴄ)",
+		guide: "   {pn} <url video/story>: ᴛảɪ ᴠɪᴅᴇᴏ ᴛừ ꜰᴀᴄᴇʙᴏᴏᴋ",
 		text: {
-			missingUrl: "Please enter the facebook video/story (public) url you want to download",
-			error: "An error occurred while downloading the video",
-			downloading: "Downloading video for you",
-			tooLarge: "Sorry, we can't download the video for you because the size is larger than 83MB"
+			missingUrl: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰᴀᴄᴇʙᴏᴏᴋ ᴠɪᴅᴇᴏ/ꜱᴛᴏʀʏ (ᴘᴜʙʟɪᴄ) ᴜʀʟ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴅᴏᴡɴʟᴏᴀᴅ",
+			error: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴛʜᴇ ᴠɪᴅᴇᴏ",
+			downloading: "ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴠɪᴅᴇᴏ ꜰᴏʀ ʏᴏᴜ",
+			tooLarge: "ꜱᴏʀʀʏ, ᴡᴇ ᴄᴀɴ'ᴛ ᴅᴏᴡɴʟᴏᴀᴅ ᴛʜᴇ ᴠɪᴅᴇᴏ ꜰᴏʀ ʏᴏᴜ ʙᴇᴄᴀᴜꜱᴇ ᴛʜᴇ ꜱɪᴢᴇ ɪꜱ ʟᴀʀɢᴇʀ ᴛʜᴀɴ 83ᴍʙ"
 		}
 	},
 	warn: {
-		description: "warn member in group, if they have 3 warns, they will be banned",
-		guide: "   {pn} @tag <reason>: warn member\n   {pn} list: view list of warned members\n   {pn} listban: view list of banned members\n   {pn} info [@tag | <uid> | leave blank]: view warn info of tagged member or uid or yourself\n   {pn} unban <uid>: unban member by uid\n   {pn} unwarn <uid> [<warn number> | leave blank]: unwarn member by uid and warn number\n   {pn} warn reset: reset all warn data\n⚠️ You need to set admin for bot to auto kick banned members",
+		description: "ᴡᴀʀɴ ᴍᴇᴍʙᴇʀ ɪɴ ɢʀᴏᴜᴘ, ɪꜰ ᴛʜᴇʏ ʜᴀᴠᴇ 3 ᴡᴀʀɴꜱ, ᴛʜᴇʏ ᴡɪʟʟ ʙᴇ ʙᴀɴɴᴇᴅ",
+		guide: "   {pn} @ᴛᴀɢ <reason>: ᴡᴀʀɴ ᴍᴇᴍʙᴇʀ\ɴ   {pn} list: ᴠɪᴇᴡ ʟɪꜱᴛ ᴏꜰ ᴡᴀʀɴᴇᴅ ᴍᴇᴍʙᴇʀꜱ\ɴ   {pn} listban: ᴠɪᴇᴡ ʟɪꜱᴛ ᴏꜰ ʙᴀɴɴᴇᴅ ᴍᴇᴍʙᴇʀꜱ\ɴ   {pn} info [@tag | 8 | leave blank]: ᴠɪᴇᴡ ᴡᴀʀɴ ɪɴꜰᴏ ᴏꜰ ᴛᴀɢɢᴇᴅ ᴍᴇᴍʙᴇʀ ᴏʀ ᴜɪᴅ ᴏʀ ʏᴏᴜʀꜱᴇʟꜰ\ɴ   {pn} unban <uid>: ᴜɴʙᴀɴ ᴍᴇᴍʙᴇʀ ʙʏ ᴜɪᴅ\ɴ   {pn} unwarn <uid> [11 | leave blank]: ᴜɴᴡᴀʀɴ ᴍᴇᴍʙᴇʀ ʙʏ ᴜɪᴅ ᴀɴᴅ ᴡᴀʀɴ ɴᴜᴍʙᴇʀ\ɴ   {pn} warn ʀᴇꜱᴇᴛ: ʀᴇꜱᴇᴛ ᴀʟʟ ᴡᴀʀɴ ᴅᴀᴛᴀ\ɴ⚠️ ʏᴏᴜ ɴᴇᴇᴅ ᴛᴏ ꜱᴇᴛ ᴀᴅᴍɪɴ ꜰᴏʀ ʙᴏᴛ ᴛᴏ ᴀᴜᴛᴏ ᴋɪᴄᴋ ʙᴀɴɴᴇᴅ ᴍᴇᴍʙᴇʀꜱ",
 		text: {
-			list: "List of members who have been warned:\n%1\n\nTo view the details of the warnings, use the \"%2warn info [@tag | <uid> | leave blank]\" command: to view the warning information of the tagged person or uid or yourself",
-			listBan: "List of members who have been warned 3 times and banned from the box:\n%1",
-			listEmpty: "Your group has no members who have been warned",
-			listBanEmpty: "Your group has no members banned from the box",
-			invalidUid: "Please enter a valid uid of the person you want to view information",
-			noData: "No data",
-			noPermission: "❌ Only group administrators can unban members banned from the box",
-			invalidUid2: "⚠️ Please enter a valid uid of the person you want to unban",
-			notBanned: "⚠️ The user with id %1 has not been banned from your box",
-			unbanSuccess: "✅ Successfully unbanned member [%1 | %2], currently this person can join your chat box",
-			noPermission2: "❌ Only group administrators can remove warnings from members in the group",
-			invalidUid3: "⚠️ Please enter a uid or tag the person you want to remove the warning",
-			noData2: "⚠️ The user with id %1 has no warning data",
-			notEnoughWarn: "❌ The user %1 only has %2 warnings",
-			unwarnSuccess: "✅ Successfully removed the %1 warning of member [%2 | %3]",
-			noPermission3: "❌ Only group administrators can reset warning data",
-			resetWarnSuccess: "✅ Successfully reset warning data",
-			noPermission4: "❌ Only group administrators can warn members in the group",
-			invalidUid4: "⚠️ You need to tag or reply to the message of the person you want to warn",
-			warnSuccess: "⚠️ Warned member %1 times %2\n- Uid: %3\n- Reason: %4\n- Date Time: %5\nThis member has been warned 3 times and banned from the box, to unban use the command \"%6warn unban <uid>\" (with uid is the uid of the person you want to unban)",
-			noPermission5: "⚠️ Bot needs administrator permissions to kick banned members",
-			warnSuccess2: "⚠️ Warned member %1 times %2\n- Uid: %3\n- Reason: %4\n- Date Time: %5\nIf this person violates %6 more times, they will be banned from the box",
-			hasBanned: "⚠️ The following members have been warned 3 times before and banned from the box:\n%1",
-			failedKick: "⚠️ An error occurred when kicking the following members:\n%1"
+			list: "ʟɪꜱᴛ ᴏꜰ ᴍᴇᴍʙᴇʀꜱ ᴡʜᴏ ʜᴀᴠᴇ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ:\ɴ%1\ɴ\ɴᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ᴅᴇᴛᴀɪʟꜱ ᴏꜰ ᴛʜᴇ ᴡᴀʀɴɪɴɢꜱ, ᴜꜱᴇ ᴛʜᴇ \"%2warn ɪɴꜰᴏ [@tag | 2 | leave blank]\" ᴄᴏᴍᴍᴀɴᴅ: ᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ᴡᴀʀɴɪɴɢ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ᴛᴀɢɢᴇᴅ ᴘᴇʀꜱᴏɴ ᴏʀ ᴜɪᴅ ᴏʀ ʏᴏᴜʀꜱᴇʟꜰ",
+			listBan: "ʟɪꜱᴛ ᴏꜰ ᴍᴇᴍʙᴇʀꜱ ᴡʜᴏ ʜᴀᴠᴇ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ 3 ᴛɪᴍᴇꜱ ᴀɴᴅ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙᴏx:\ɴ%1",
+			listEmpty: "ʏᴏᴜʀ ɢʀᴏᴜᴘ ʜᴀꜱ ɴᴏ ᴍᴇᴍʙᴇʀꜱ ᴡʜᴏ ʜᴀᴠᴇ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ",
+			listBanEmpty: "ʏᴏᴜʀ ɢʀᴏᴜᴘ ʜᴀꜱ ɴᴏ ᴍᴇᴍʙᴇʀꜱ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙᴏx",
+			invalidUid: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ᴜɪᴅ ᴏꜰ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴠɪᴇᴡ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ",
+			noData: "ɴᴏ ᴅᴀᴛᴀ",
+			noPermission: "❌ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ ᴄᴀɴ ᴜɴʙᴀɴ ᴍᴇᴍʙᴇʀꜱ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙᴏx",
+			invalidUid2: "⚠️ ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴠᴀʟɪᴅ ᴜɪᴅ ᴏꜰ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴʙᴀɴ",
+			notBanned: "⚠️ ᴛʜᴇ ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ %1 has ɴᴏᴛ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ʏᴏᴜʀ ʙᴏx",
+			unbanSuccess: "✅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴜɴʙᴀɴɴᴇᴅ ᴍᴇᴍʙᴇʀ [0 | 1], ᴄᴜʀʀᴇɴᴛʟʏ ᴛʜɪꜱ ᴘᴇʀꜱᴏɴ ᴄᴀɴ ᴊᴏɪɴ ʏᴏᴜʀ ᴄʜᴀᴛ ʙᴏx",
+			noPermission2: "❌ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ ᴄᴀɴ ʀᴇᴍᴏᴠᴇ ᴡᴀʀɴɪɴɢꜱ ꜰʀᴏᴍ ᴍᴇᴍʙᴇʀꜱ ɪɴ ᴛʜᴇ ɢʀᴏᴜᴘ",
+			invalidUid3: "⚠️ ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ᴜɪᴅ ᴏʀ ᴛᴀɢ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ʀᴇᴍᴏᴠᴇ ᴛʜᴇ ᴡᴀʀɴɪɴɢ",
+			noData2: "⚠️ ᴛʜᴇ ᴜꜱᴇʀ ᴡɪᴛʜ ɪᴅ %1 has ɴᴏ ᴡᴀʀɴɪɴɢ ᴅᴀᴛᴀ",
+			notEnoughWarn: "❌ ᴛʜᴇ ᴜꜱᴇʀ %1 only ʜᴀꜱ %2 warnings",
+			unwarnSuccess: "✅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ʀᴇᴍᴏᴠᴇᴅ ᴛʜᴇ %1 warning ᴏꜰ ᴍᴇᴍʙᴇʀ [1 | 2]",
+			noPermission3: "❌ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ ᴄᴀɴ ʀᴇꜱᴇᴛ ᴡᴀʀɴɪɴɢ ᴅᴀᴛᴀ",
+			resetWarnSuccess: "✅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ʀᴇꜱᴇᴛ ᴡᴀʀɴɪɴɢ ᴅᴀᴛᴀ",
+			noPermission4: "❌ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀꜱ ᴄᴀɴ ᴡᴀʀɴ ᴍᴇᴍʙᴇʀꜱ ɪɴ ᴛʜᴇ ɢʀᴏᴜᴘ",
+			invalidUid4: "⚠️ ʏᴏᴜ ɴᴇᴇᴅ ᴛᴏ ᴛᴀɢ ᴏʀ ʀᴇᴘʟʏ ᴛᴏ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ᴏꜰ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴡᴀʀɴ",
+			warnSuccess: "⚠️ ᴡᴀʀɴᴇᴅ ᴍᴇᴍʙᴇʀ %1 times %2\ɴ- ᴜɪᴅ: %3\ɴ- ʀᴇᴀꜱᴏɴ: %4\ɴ- ᴅᴀᴛᴇ ᴛɪᴍᴇ: %5\ɴᴛʜɪꜱ ᴍᴇᴍʙᴇʀ ʜᴀꜱ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ 3 ᴛɪᴍᴇꜱ ᴀɴᴅ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙᴏx, ᴛᴏ ᴜɴʙᴀɴ ᴜꜱᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ \"%6warn ᴜɴʙᴀɴ <uid>\" (ᴡɪᴛʜ ᴜɪᴅ ɪꜱ ᴛʜᴇ ᴜɪᴅ ᴏꜰ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴʙᴀɴ)",
+			noPermission5: "⚠️ ʙᴏᴛ ɴᴇᴇᴅꜱ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀ ᴘᴇʀᴍɪꜱꜱɪᴏɴꜱ ᴛᴏ ᴋɪᴄᴋ ʙᴀɴɴᴇᴅ ᴍᴇᴍʙᴇʀꜱ",
+			warnSuccess2: "⚠️ ᴡᴀʀɴᴇᴅ ᴍᴇᴍʙᴇʀ %1 times %2\ɴ- ᴜɪᴅ: %3\ɴ- ʀᴇᴀꜱᴏɴ: %4\ɴ- ᴅᴀᴛᴇ ᴛɪᴍᴇ: %5\ɴɪꜰ ᴛʜɪꜱ ᴘᴇʀꜱᴏɴ ᴠɪᴏʟᴀᴛᴇꜱ %6 more ᴛɪᴍᴇꜱ, ᴛʜᴇʏ ᴡɪʟʟ ʙᴇ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙᴏx",
+			hasBanned: "⚠️ ᴛʜᴇ ꜰᴏʟʟᴏᴡɪɴɢ ᴍᴇᴍʙᴇʀꜱ ʜᴀᴠᴇ ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ 3 ᴛɪᴍᴇꜱ ʙᴇꜰᴏʀᴇ ᴀɴᴅ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙᴏx:\ɴ%1",
+			failedKick: "⚠️ ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴋɪᴄᴋɪɴɢ ᴛʜᴇ ꜰᴏʟʟᴏᴡɪɴɢ ᴍᴇᴍʙᴇʀꜱ:\ɴ%1"
 		}
 	},
 	weather: {
-		description: "view the current and next 5 days weather forecast",
+		description: "ᴠɪᴇᴡ ᴛʜᴇ ᴄᴜʀʀᴇɴᴛ ᴀɴᴅ ɴᴇxᴛ 5 ᴅᴀʏꜱ ᴡᴇᴀᴛʜᴇʀ ꜰᴏʀᴇᴄᴀꜱᴛ",
 		guide: "{pn} <location>",
 		text: {
-			syntaxError: "Please enter a location",
-			notFound: "Location not found: %1",
-			error: "An error has occurred: %1",
-			today: "Today's weather:\n%1\n🌡 Low - high temperature %2°C - %3°C\n🌡 Feels like %4°C - %5°C\n🌅 Sunrise %6\n🌄 Sunset %7\n🌃 Moonrise %8\n🏙️ Moonset %9\n🌞 Day: %10\n🌙 Night: %11"
+			syntaxError: "ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴀ ʟᴏᴄᴀᴛɪᴏɴ",
+			notFound: "ʟᴏᴄᴀᴛɪᴏɴ ɴᴏᴛ ꜰᴏᴜɴᴅ: %1",
+			error: "ᴀɴ ᴇʀʀᴏʀ ʜᴀꜱ ᴏᴄᴄᴜʀʀᴇᴅ: %1",
+			today: "ᴛᴏᴅᴀʏ'ꜱ ᴡᴇᴀᴛʜᴇʀ:\ɴ%1\ɴ🌡 ʟᴏᴡ - ʜɪɢʜ ᴛᴇᴍᴘᴇʀᴀᴛᴜʀᴇ %2°ᴄ - %3°ᴄ\ɴ🌡 ꜰᴇᴇʟꜱ ʟɪᴋᴇ %4°ᴄ - %5°ᴄ\ɴ🌅 ꜱᴜɴʀɪꜱᴇ %6\ɴ🌄 ꜱᴜɴꜱᴇᴛ %7\ɴ🌃 ᴍᴏᴏɴʀɪꜱᴇ %8\ɴ🏙️ ᴍᴏᴏɴꜱᴇᴛ %9\ɴ🌞 ᴅᴀʏ: %10\ɴ🌙 ɴɪɢʜᴛ: %11"
 		}
 	},
 	ytb: {
-		description: "Download video, audio or view video information on YouTube",
-		guide: "   {pn} [video|-v] [<video name>|<video link>]: use to download video from youtube.\n   {pn} [audio|-a] [<video name>|<video link>]: use to download audio from youtube\n   {pn} [info|-i] [<video name>|<video link>]: use to view video information from youtube\n   Example:\n    {pn} -v Fallen Kingdom\n    {pn} -a Fallen Kingdom\n    {pn} -i Fallen Kingdom",
+		description: "ᴅᴏᴡɴʟᴏᴀᴅ ᴠɪᴅᴇᴏ, ᴀᴜᴅɪᴏ ᴏʀ ᴠɪᴇᴡ ᴠɪᴅᴇᴏ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏɴ ʏᴏᴜᴛᴜʙᴇ",
+		guide: "   {pn} [video|-v] [6|7]: ᴜꜱᴇ ᴛᴏ ᴅᴏᴡɴʟᴏᴀᴅ ᴠɪᴅᴇᴏ ꜰʀᴏᴍ ʏᴏᴜᴛᴜʙᴇ.\ɴ   {pn} [audio|-a] [8|9]: ᴜꜱᴇ ᴛᴏ ᴅᴏᴡɴʟᴏᴀᴅ ᴀᴜᴅɪᴏ ꜰʀᴏᴍ ʏᴏᴜᴛᴜʙᴇ\ɴ   {pn} [info|-i] [10|11]: ᴜꜱᴇ ᴛᴏ ᴠɪᴇᴡ ᴠɪᴅᴇᴏ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ꜰʀᴏᴍ ʏᴏᴜᴛᴜʙᴇ\ɴ   ᴇxᴀᴍᴘʟᴇ:\ɴ    {pn} -ᴠ ꜰᴀʟʟᴇɴ ᴋɪɴɢᴅᴏᴍ\ɴ    {pn} -ᴀ ꜰᴀʟʟᴇɴ ᴋɪɴɢᴅᴏᴍ\ɴ    {pn} -ɪ ꜰᴀʟʟᴇɴ ᴋɪɴɢᴅᴏᴍ",
 		text: {
-			error: "An error has occurred: %1",
-			noResult: "No search results match the keyword %1",
-			choose: "%1Reply to the message with the number to choose or any content to cancel",
-			downloading: "Downloading video %1",
-			noVideo: "Sorry, no video was found with a size less than 83MB",
-			downloadingAudio: "Downloading audio %1",
-			noAudio: "Sorry, no audio was found with a size less than 26MB",
-			info: "💠 Title: %1\n🏪 Channel: %2\n👨‍👩‍👧‍👦 Subscriber: %3\n⏱ Video time: %4\n👀 View: %5\n👍 Like: %6\n🆙 Upload date: %7\n🔠 ID: %8\n🔗 Link: %9",
-			listChapter: "\n📖 List chapter: %1\n"
+			error: "ᴀɴ ᴇʀʀᴏʀ ʜᴀꜱ ᴏᴄᴄᴜʀʀᴇᴅ: %1",
+			noResult: "ɴᴏ ꜱᴇᴀʀᴄʜ ʀᴇꜱᴜʟᴛꜱ ᴍᴀᴛᴄʜ ᴛʜᴇ ᴋᴇʏᴡᴏʀᴅ %1",
+			choose: "%1Reply ᴛᴏ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ ᴡɪᴛʜ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴛᴏ ᴄʜᴏᴏꜱᴇ ᴏʀ ᴀɴʏ ᴄᴏɴᴛᴇɴᴛ ᴛᴏ ᴄᴀɴᴄᴇʟ",
+			downloading: "ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴠɪᴅᴇᴏ %1",
+			noVideo: "ꜱᴏʀʀʏ, ɴᴏ ᴠɪᴅᴇᴏ ᴡᴀꜱ ꜰᴏᴜɴᴅ ᴡɪᴛʜ ᴀ ꜱɪᴢᴇ ʟᴇꜱꜱ ᴛʜᴀɴ 83ᴍʙ",
+			downloadingAudio: "ᴅᴏᴡɴʟᴏᴀᴅɪɴɢ ᴀᴜᴅɪᴏ %1",
+			noAudio: "ꜱᴏʀʀʏ, ɴᴏ ᴀᴜᴅɪᴏ ᴡᴀꜱ ꜰᴏᴜɴᴅ ᴡɪᴛʜ ᴀ ꜱɪᴢᴇ ʟᴇꜱꜱ ᴛʜᴀɴ 26ᴍʙ",
+			info: "💠 ᴛɪᴛʟᴇ: %1\ɴ🏪 ᴄʜᴀɴɴᴇʟ: %2\ɴ👨‍👩‍👧‍👦 ꜱᴜʙꜱᴄʀɪʙᴇʀ: %3\ɴ⏱ ᴠɪᴅᴇᴏ ᴛɪᴍᴇ: %4\ɴ👀 ᴠɪᴇᴡ: %5\ɴ👍 ʟɪᴋᴇ: %6\ɴ🆙 ᴜᴘʟᴏᴀᴅ ᴅᴀᴛᴇ: %7\ɴ🔠 ɪᴅ: %8\ɴ🔗 ʟɪɴᴋ: %9",
+			listChapter: "\ɴ📖 ʟɪꜱᴛ ᴄʜᴀᴘᴛᴇʀ: %1\ɴ"
 		}
 	}
 };
