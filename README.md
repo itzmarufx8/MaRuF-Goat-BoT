@@ -1,364 +1,162 @@
+<!--
+  MaRuF Goat Bot — project documentation
+  Maintained by MaRuF
+-->
+
 <div align="center">
 
-<br/>
+<img src="https://i.ibb.co.com/C5jq0K4g/20261126-211440.jpg" alt="MaRuF" width="180" style="border-radius:50%;" />
 
-# <span style="color:#00F5FF">Maruf</span> <span style="color:#FF36D7">Goat Bot</span>
+# MaRuF Goat Bot
 
-### ⚡ NEON POWER · SMART AUTOMATION · MESSENGER FRAMEWORK ⚡
+**A customizable Facebook Messenger automation framework**
 
-<p>
-  <img src="https://img.shields.io/badge/NEON-EDITION-00F5FF?style=for-the-badge&labelColor=090018" />
-  <img src="https://img.shields.io/badge/NODE.JS-20.x-7B2CFF?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=090018" />
-  <img src="https://img.shields.io/badge/PLATFORM-FACEBOOK_MESSENGER-FF36D7?style=for-the-badge&logo=messenger&logoColor=white&labelColor=090018" />
-</p>
+[![Node.js](https://img.shields.io/badge/Node.js-26.x-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Version](https://img.shields.io/badge/version-7.1.5-5865F2?style=for-the-badge)](package.json)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/itzmarufx8/MaRuF-Goat-BoT)
 
-<p>
-  <a href="#-features"><strong>FEATURES</strong></a> ·
-  <a href="#-quick-start"><strong>QUICK START</strong></a> ·
-  <a href="#-deployment"><strong>DEPLOYMENT</strong></a> ·
-  <a href="#-documentation"><strong>DOCS</strong></a> ·
-  <a href="#-support"><strong>SUPPORT</strong></a>
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=700&color=00F5FF&center=true&vCenter=true&width=650&lines=Welcome+to+Maruf Goat Bot;Built+for+Messenger+Automation;Fast+%E2%80%A2+Smart+%E2%80%A2+Customizable" alt="Maruf Goat Bot typing banner" />
+[Features](#-features) · [Requirements](#-requirements) · [Installation](#-installation) · [Configuration](#-configuration) · [Deployment](#-deployment) · [Development](#-development)
 
 </div>
 
 ---
 
-<div align="center">
+## 👋 About
 
-### ◈ PROJECT SNAPSHOT
+**MaRuF Goat Bot** is a customized Facebook Messenger bot project built on the [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2) framework. It is maintained and extended by **MaRuF**, with a focus on command handling, bot administration, automation, and configurable behavior.
 
-| Runtime | Framework Base | Default FCA | Maintainer |
-|:---:|:---:|:---:|:---:|
-| **Node.js 20** | **Messenger Bot** | **FCA provider** | **Maruf** |
+The project uses Node.js and the `@nirzon-islam/omega-fca` package as its configured Facebook Chat API provider.
 
-</div>
+## ✨ Features
 
-## 🌌 About Maruf
+- **Command system** — modular commands with role-based permissions.
+- **Event handling** — supports message, reply, reaction, and chat events.
+- **Admin tools** — configurable bot administrators and access controls.
+- **Automation** — optional auto-restart, session refresh, and uptime features.
+- **Message controls** — configurable reaction-based unsend behavior.
+- **Humanizer** — optional command delay and cooldown controls.
+- **Web dashboard** — configurable dashboard service.
+- **Localization** — language setting available through project configuration.
 
-**Maruf Goat Bot** is a customized Facebook Messenger bot framework based on [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2), originally created by **NTKhang**. This fork adds custom handlers, interface improvements, automation features and integration with the configured FCA provider.
+> Feature availability depends on the current configuration and connected services. Some options are disabled by default.
 
-> 💠 Maintained and customized by **Md SalmaN (NirZon)**. Original project and fork credits are preserved below.
+## 🧰 Requirements
 
-## 🚀 Features
-
-<div align="center">
-
-| ✨ Feature | 💎 What it does |
-|:---|:---|
-| 🔌 **Custom FCA** | Uses `@nirzon-islam/omega-fca` as its only supported FCA provider |
-| ⚙️ **Handler Improvements** | Admin no-prefix system and smart command suggestions |
-| 🌐 **Multi-Language** | EN · BN · HI · TL · AR · VI |
-| 🎨 **UI Improvements** | Redesigned message templates and clean formatting |
-| 🛡️ **React Unsend** | Auto-unsend messages on configured emoji reactions |
-| 🔧 **Setting Command** | Manage supported bot settings directly from chat |
-| 🔐 **Signal Runtime** | Optional local Signal Protocol runtime foundation; Messenger E2EE transport is not claimed as integrated |
-| 🧠 **Humanizer** | Configurable command reply delay and anti-spam cooldown |
-
-</div>
-
-<sub>Feature availability depends on the active branch, configuration and connected services. Experimental features are not production guarantees.</sub>
-
-## ⚡ Quick Start
-
-### Requirements
-
-- Node.js **20.x**
+- [Node.js](https://nodejs.org/) **26.x**
 - npm
-- Facebook session cookies in JSON-array format
-- A GitHub account for cloning
-- Railway or a VPS for hosting
+- A Facebook account/session authorized for your own bot use
+- Git
 
-### Install and run
+## 🚀 Installation
+
+Clone the repository and install its dependencies:
 
 ```bash
 git clone https://github.com/itzmarufx8/MaRuF-Goat-BoT.git
 cd MaRuF-Goat-BoT
 npm install
+```
+
+Start the bot:
+
+```bash
 npm start
 ```
 
-### Configure your account
+For development:
 
-1. Put your Facebook cookies in the root `account.txt` file as a JSON array.
-2. Open `config.json`.
-3. Add your Facebook UID to `adminBot` and choose your command prefix.
-4. Start the bot with `npm start`.
-
-<details>
-<summary><strong>Example admin configuration</strong></summary>
-
-```json
-"adminBot": [
-  "your_facebook_uid_here"
-]
+```bash
+npm run dev
 ```
 
-</details>
+## ⚙️ Configuration
+
+Before starting the bot, review **`config.json`** and configure the account and settings required by your environment.
+
+Common settings include:
+
+| Setting | Purpose |
+| --- | --- |
+| `prefix` | Command prefix |
+| `adminBot` | Facebook user IDs allowed to administer the bot |
+| `language` | Bot language |
+| `humanizer` | Command delay and cooldown behavior |
+| `reactUnsend` | Reaction-based message unsend settings |
+| `dashBoard` | Dashboard enablement and port |
+| `optionsFca` | Facebook Chat API listener options |
+
+**Security:** Never publish passwords, Facebook cookies/appstate, API keys, tokens, or other private credentials. Keep real credentials out of Git commits and screenshots. Use your hosting provider's secret/environment-variable settings where supported.
 
 ## ☁️ Deployment
 
-### Railway
+The bot maintains persistent connections and may use local session files. Deploy it on an environment that supports long-running Node.js processes and persistent storage, such as a VPS or a correctly configured Railway service.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/RECOMMENDED-RAILWAY-7B2CFF?style=for-the-badge&logo=railway&logoColor=white" />
-</div>
-
-1. Open [Railway](https://railway.com/).
-2. Select **New Project → Deploy from GitHub Repo**.
-3. Connect your Maruf Goat Bot repository.
-4. Set the Start Command to:
+Typical start command:
 
 ```bash
 npm start
 ```
 
-5. Railway provides the `PORT` environment variable automatically in normal deployments; no custom value is usually needed.
-6. Ensure `account.txt` and the required config files are present through your private deployment workflow.
-7. Deploy and inspect **Deployments → View Logs** for startup and login status.
+After deployment, review the service logs and confirm that the bot starts and authenticates successfully. Keep account/session data private and provide it through a secure deployment workflow.
 
-**Environment note:** The current repository code uses `PORT` for the uptime endpoint. Do not add guessed variables such as `MONGODB_URI` or `COOKIE` unless a specific enabled integration requires them.
+## 🧩 Development
 
-### VPS
+Commands are stored in **`scripts/cmds/`**. A command module generally exports a configuration object and an `onStart` handler.
 
-```bash
-npm install
-npm start
-```
-
-You can use a process manager such as PM2, screen or tmux to keep the process running after disconnecting.
-
-### Hosting compatibility
-
-This bot relies on persistent MQTT/WebSocket connections and filesystem session storage. The current project guidance is to use **Railway or a VPS**, not Render, for the bot process.
-
-## 📚 Documentation
-
-### Command structure
-
-Create command files inside `scripts/cmds/yourcommand.js`.
+Minimal example:
 
 ```js
 module.exports = {
   config: {
-    name: "commandname",
+    name: "hello",
     version: "1.0.0",
-    author: "YourName",
+    author: "MaRuF",
     countDown: 5,
     role: 0,
-    shortDescription: "A short description",
-    longDescription: "A longer description",
-    category: "fun",
-    guide: "{prefix}commandname [args]"
+    shortDescription: "Send a greeting",
+    category: "utility",
+    guide: "{prefix}hello"
   },
 
-  onStart: async function ({ api, event, args, message, getLang }) {
-    message.reply("Hello!");
-  },
-
-  onReply: async function ({ api, event, Reply, message }) {
-    if (event.senderID !== Reply.author) return;
-    message.reply(`You replied: ${event.body}`);
-  },
-
-  onReaction: async function ({ api, event, Reaction, message }) {
-    message.reply(`You reacted with: ${event.reaction}`);
-  },
-
-  onChat: async function ({ api, event, message }) {
-    if (event.body === "hello") message.reply("hi!");
-  },
-
-  onEvent: async function ({ api, event, message }) {
-    if (event.logMessageType === "log:subscribe") {
-      message.reply("Welcome!");
-    }
+  onStart: async function ({ message }) {
+    return message.reply("Hello! 👋");
   }
 };
 ```
 
-### Permission roles
+### Useful scripts
 
-| Role | Permission |
-|:---:|:---|
-| `0` | Everyone |
-| `1` | Group admins only |
-| `2` | Bot admins only (configured in `config.json`) |
+| Command | Description |
+| --- | --- |
+| `npm start` | Start the bot |
+| `npm run dev` | Start in development mode |
+| `npm test` | Run the configured Node.js tests |
 
-### API quick reference
+## 🧪 Testing
 
-```js
-message.reply("text")
-api.sendMessage("text", threadID)
-api.sendMessage({ body: "text", attachment }, threadID)
-api.setMessageReaction("✅", event.messageID, () => {}, true)
-api.unsendMessage(messageID)
-api.getCurrentUserID()
-await api.getThreadInfo(threadID)
-await api.getUserInfo(userID)
+Run the project's configured tests with:
+
+```bash
+npm test
 ```
 
-### onReply pattern
+A successful local test run does not replace testing an authorized account login and live Messenger connection in your deployment environment.
 
-```js
-const sent = await message.reply("What's your name?");
+## 🙌 Credits
 
-global.GoatBot.onReply.set(sent.messageID, {
-  commandName: "mycommand",
-  messageID: sent.messageID,
-  author: event.senderID,
-  step: 1
-});
+- **MaRuF** — customization and maintenance of this project.
+- **NTKhang** — creator of the original [Goat Bot V2](https://github.com/ntkhang03/Goat-Bot-V2) framework.
+- **Omega FCA** — configured FCA provider: [`@nirzon-islam/omega-fca`](https://www.npmjs.com/package/@nirzon-islam/omega-fca).
 
-onReply: async function ({ api, event, Reply, message }) {
-  if (event.senderID !== Reply.author) return;
-  message.reply(`Hello, ${event.body}!`);
-}
-```
-
-### Event types
-
-```js
-switch (event.logMessageType) {
-  case "log:subscribe":
-  case "log:unsubscribe":
-  case "log:thread-name":
-  case "log:thread-image":
-  case "log:thread-admins":
-}
-```
-
-## 🎛️ Configuration
-
-The following is a reference for commonly used settings. Keep the actual structure in your repository's `config.json` and verify option names against the active code before changing them.
-
-```json
-{
-  "prefix": "-",
-  "adminBot": ["your_facebook_id"],
-  "noPrefix": { "enable": false },
-  "e2ee": { "enable": false },
-  "reactUnsend": {
-    "enable": true,
-    "onlyAdmin": true,
-    "emojis": ["😡"]
-  },
-  "optionsFca": {
-    "listenEvents": true,
-    "autoMarkDelivery": false,
-    "updatePresence": false,
-    "selfListen": false,
-    "autoReconnect": true
-  }
-}
-```
-
-### 🔐 E2EE (Encrypted Messaging)
-
-`config.e2ee.enable` is an opt-in switch for the local Signal runtime integration.
-
-- `false` — normal FCA/MQTT login; no Signal runtime is initialized.
-- `true` — requires an account-bound Facebook UID plus `OMEGA_E2EE_ENCRYPTION_KEY`, `OMEGA_E2EE_DEVICE_ID` and `OMEGA_E2EE_SIGNAL_MODULE` to be configured.
-
-**Important:** FCA provider currently provides local Signal key/runtime primitives. This does not mean Facebook Messenger's private E2EE transport, group sender-key exchange, encrypted messaging or media interoperability is connected. Do not treat this as production Messenger E2EE.
-
-### 🧪 FCA integration
-
-MaRuF Goat Bot uses **`@nirzon-islam/omega-fca` as its configured FCA provider**. No provider selector or legacy provider fallback is required.
-
-- Install with `npm install`; the dependency is declared in `package.json`.
-- The bot loads FCA provider directly through `bot/login/fcaProvider.js`.
-- Normal login does not require any FCA-specific environment variables.
-- Optional local Signal runtime configuration is separate and only required when `e2ee.enable` is explicitly turned on.
-
-<blockquote>
-<strong>⚠️ Validation:</strong> Passing source and unit tests does not replace an authorized live Facebook login/MQTT test on Railway or a VPS.
-</blockquote>
-
-### 🧠 Command Anti-Spam (Humanizer)
-
-The FCA provider's HumanizerController can delay configured command replies, manage typing-indicator lifecycle and enforce per-thread/global rate limits. Plain chat messages are not delayed by the command humanizer.
-
-Example settings:
-
-```json
-"humanizer": {
-  "enable": true,
-  "delayMs": 3000,
-  "cooldownMs": 5500,
-  "maxPerMinute": 20
-}
-```
-
-- `enable`: turn the delay behavior on or off.
-- `delayMs`: delay before a command reply; can also be a range such as `[2000, 4000]`.
-- `cooldownMs`: minimum gap between accepted commands in one thread.
-- `maxPerMinute`: global accepted-command cap.
-
-Where supported, settings can be changed from `{prefix}setting` → **Bot Behavior** → **Typing Indicator**. See the FCA package documentation for additional options.
-
-## 🎬 Setup Tutorial
-
-<div align="center">
-
-<a href="https://youtu.be/gPf_BFhQz_w?si=-iknmkmFd_NcRahY">
-  <img src="https://img.youtube.com/vi/gPf_BFhQz_w/maxresdefault.jpg" alt="Maruf Goat Bot setup tutorial" width="85%" />
-</a>
-
-<br/>
-
-<a href="https://youtu.be/gPf_BFhQz_w?si=-iknmkmFd_NcRahY">
-  <img src="https://img.shields.io/badge/▶_WATCH_TUTORIAL-FF0033?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-
-</div>
-
-## 🛡️ Security
-
-- Keep `account.txt`, Facebook cookies, API keys, database URIs and passwords private.
-- Never commit credentials or session cookies to a public repository.
-- Use a private repository and a secure deployment workflow for account data.
-- Only grant bot-admin access to trusted Facebook UIDs.
-- Use your own account and comply with applicable platform rules.
-
-## 🔗 Project Links
-
-<div align="center">
-
-
-<a href="https://railway.com/"><img src="https://img.shields.io/badge/HOST-Railway-7B2CFF?style=for-the-badge&logo=railway&logoColor=white" /></a>
-<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/RUNTIME-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /></a>
-
-</div>
-
-## 💬 Original Project & Upstream Links
-
-<div align="center">
-
-<a href="https://m.me/j/AbayU2oh5OPVLvZm/?send_source=gc%3Acopy_invite_link_c"><img src="https://img.shields.io/badge/MESSENGER-SUPPORT_GROUP-0084FF?style=for-the-badge&logo=messenger&logoColor=white" /></a>
-<a href="https://facebook.com/EryXenX"><img src="https://img.shields.io/badge/FACEBOOK-PAGE-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://github.com/EryXenX"><img src="https://img.shields.io/badge/GITHUB-ERYXENX-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://youtube.com/@EryXenX"><img src="https://img.shields.io/badge/YOUTUBE-CHANNEL-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-<a href="https://t.me/EryXenX_Official"><img src="https://img.shields.io/badge/TELEGRAM-CHANNEL-0088CC?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="https://instagram.com/EryXenX"><img src="https://img.shields.io/badge/INSTAGRAM-PROFILE-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-
-</div>
+This project builds on open-source work. Please retain the original project's credits and follow the applicable license terms.
 
 ---
 
 <div align="center">
 
-### 💠 BUILT WITH OPEN-SOURCE SPIRIT
+**Made and maintained by MaRuF**
 
-**Original Work © NTKhang (ntkhang03)**  
-**Maruf Goat Bot customization & maintenance**
-
-<sub>Respect open source · Preserve credits · Build responsibly</sub>
+[Repository](https://github.com/itzmarufx8/MaRuF-Goat-BoT) · [Report an issue](https://github.com/itzmarufx8/MaRuF-Goat-BoT/issues)
 
 </div>
-
-### Railway / environment setup
-
-For Railway deployments, add your Facebook appstate JSON array as a secret environment variable named `FACEBOOK_APPSTATE`. The bot reads this value before falling back to the local `account.txt` file. Do not commit session cookies or appstate to GitHub. If you use the ImgBB upload commands, also set `IMGBB_API_KEY` in Railway Variables.
