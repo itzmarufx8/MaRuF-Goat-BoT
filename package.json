@@ -46,7 +46,8 @@
     "socket.io": "latest",
     "sqlite3": "latest",
     "totp-generator": "latest",
-    "yt-search": "latest"
+    "yt-search": "latest",
+    "prime-qr": "^1.0.0"
   },
   "scripts": {
     "start": "node MaRuF.js",
