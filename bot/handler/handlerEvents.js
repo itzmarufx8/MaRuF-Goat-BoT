@@ -193,21 +193,30 @@ module.exports = function (api, threadModel, userModel, dashBoardModel, globalMo
 		if (typeof threadData.settings.hideNotiMessage == "object")
 			hideNotiMessage = threadData.settings.hideNotiMessage;
 
-		// Mark the incoming message as read/seen before the bot replies —
-		// a real client always does this, and a bot account that only ever
-		// sends outbound messages and never sends read receipts is an easy
-		// behavioral signal for automation detection. Fire-and-forget so it
-		// never adds latency to the actual reply; skipped for E2EE threads
-		// since markAsRead isn't meaningful there. Respects the existing
-		// `autoseen` on/off toggle (scripts/cmds/autoseen.js).
-		if (!event.isE2EE && event.type !== "typ" && event.type !== "presence" && typeof api.markAsRead === "function") {
-			try {
-				const autoseenPath = path.join(__dirname, "..", "..", "scripts/cmds/cache/autoseen.json");
-				const autoseenOn = !fs.existsSync(autoseenPath) || (fs.readJsonSync(autoseenPath, { throws: false }) || { status: true }).status !== false;
-				if (autoseenOn) {
-					api.markAsRead(threadID).catch(() => {});
+		// Mark incoming Messenger messages as read. FCA providers may use
+		// either callbacks or promises, so support both API styles.
+		if (
+			config.autoSeen !== false
+			&& !event.isE2EE
+			&& ["message", "message_reply", "message_unsend"].includes(event.type)
+			&& threadID
+			&& typeof api.markAsRead === "function"
+		) {
+			let reported = false;
+			const onMarked = error => {
+				if (error && !reported) {
+					reported = true;
+					log.warn("AUTO SEEN", "Could not mark this conversation as read", error);
 				}
-			} catch { }
+			};
+			try {
+				const result = api.markAsRead(threadID, true, onMarked);
+				if (result && typeof result.then === "function")
+					result.catch(onMarked);
+			}
+			catch (error) {
+				onMarked(error);
+			}
 		}
 
 		// Same idea as markAsRead above, but for the "delivered" receipt —
