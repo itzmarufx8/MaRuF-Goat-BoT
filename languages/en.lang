@@ -1,156 +1,156 @@
 # index.js
-Goat.newVersionDetected=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  You are using version %1, the latest version is %2. Please update to use the bot better by typing into the console/cmd command: %3\n╚════════════════════════════════════╝
-Goat.autoRestart1=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Bot will auto restart in %1\n╚════════════════════════════════════╝
-Goat.autoRestart2=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Bot will auto restart by cron job: %1\n╚════════════════════════════════════╝
-Goat.googleApiTokenExpired=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Google API refresh token has expired or been revoked, please get a new token at https://developers.google.com/oauthplayground/\n╚════════════════════════════════════╝
+Goat.newVersionDetected=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ʏᴏᴜ ᴀʀᴇ ᴜꜱɪɴɢ ᴠᴇʀꜱɪᴏɴ %1, ᴛʜᴇ ʟᴀᴛᴇꜱᴛ ᴠᴇʀꜱɪᴏɴ ɪꜱ %2. ᴘʟᴇᴀꜱᴇ ᴜᴘᴅᴀᴛᴇ ᴛᴏ ᴜꜱᴇ ᴛʜᴇ ʙᴏᴛ ʙᴇᴛᴛᴇʀ ʙʏ ᴛʏᴘɪɴɢ ɪɴᴛᴏ ᴛʜᴇ ᴄᴏɴꜱᴏʟᴇ/ᴄᴍᴅ ᴄᴏᴍᴍᴀɴᴅ: %3\n╚════════════════════════════════════╝
+Goat.autoRestart1=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ʙᴏᴛ ᴡɪʟʟ ᴀᴜᴛᴏ ʀᴇꜱᴛᴀʀᴛ ɪɴ %1\n╚════════════════════════════════════╝
+Goat.autoRestart2=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ʙᴏᴛ ᴡɪʟʟ ᴀᴜᴛᴏ ʀᴇꜱᴛᴀʀᴛ ʙʏ ᴄʀᴏɴ ᴊᴏʙ: %1\n╚════════════════════════════════════╝
+Goat.googleApiTokenExpired=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ɢᴏᴏɢʟᴇ ᴀᴘɪ ʀᴇꜰʀᴇꜱʜ ᴛᴏᴋᴇɴ ʜᴀꜱ ᴇxᴘɪʀᴇᴅ ᴏʀ ʙᴇᴇɴ ʀᴇᴠᴏᴋᴇᴅ, ᴘʟᴇᴀꜱᴇ ɢᴇᴛ ᴀ ɴᴇᴡ ᴛᴏᴋᴇɴ ᴀᴛ https://developers.google.com/oauthplayground/1╚════════════════════════════════════╝
 
 # bot/login/login.js
-login.currentlyLogged=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login in progress\n╚════════════════════════════════════╝
-login.notFoundDirAccount=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Cannot find file %1\n╚════════════════════════════════════╝
-login.loginToken=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with access token\n╚════════════════════════════════════╝
-login.loginCookieString=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with cookie string\n╚════════════════════════════════════╝
-login.loginCookieNetscape=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with cookie netscape\n╚════════════════════════════════════╝
-login.loginCookieArray=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with cookie array\n╚════════════════════════════════════╝
-login.loginPassword=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with email & password...\n╚════════════════════════════════════╝
-login.accountError=🔐 Please enter the full permission token in the form of %1 or cookie in the form of string %2 or cookie in the form of array:\n[\n  { name: %3, value: %4 },\n  { name: %5, value: %6 }\n]\n or\n[\n  { key: %3, value: %4 },\n  { key: %5, value: %6 }\n]\ninto the file %7
-login.cannotFindAccount=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Cannot find facebook account, choose one of the following options (enter the number to choose or press down and up to choose and enter to confirm):\n╚════════════════════════════════════╝
-login.chooseAccount=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with email and password\n╚════════════════════════════════════╝
-login.chooseToken=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with token full permission\n╚════════════════════════════════════╝
-login.chooseCookieString=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with cookie string\n╚════════════════════════════════════╝
-login.chooseCookieArray=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Login with cookie array\n╚════════════════════════════════════╝
-login.loginWith=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  You choose to %1\n╚════════════════════════════════════╝
-login.inputEmail=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  > Please enter your email (id) or phone number facebook account:\n╚════════════════════════════════════╝
-login.inputPassword=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  > Please enter your password:\n╚════════════════════════════════════╝
-login.input2FA=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  > Please enter the 2FA code (leave blank if you don't have 2FA enabled):\n╚════════════════════════════════════╝
-login.inputToken=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  > Please enter your token full permission (start wit EAAAA):\n╚════════════════════════════════════╝
-login.inputCookieString=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  > Please enter your cookie string:\n╚════════════════════════════════════╝
-login.inputCookieArray=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  > Please enter your cookie array:\n╚════════════════════════════════════╝
-login.refreshCookie=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Refreshing cookie...\n╚════════════════════════════════════╝
-login.refreshCookieError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when refreshing the cookie\n╚════════════════════════════════════╝
-login.refreshCookieSuccess=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Refreshed cookie successfully, restart the bot to use the new cookie\n╚════════════════════════════════════╝
-login.refreshCookieWarning=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  You have enabled the auto refresh cookie mode, but you have not configured email and password in the file config.json\n╚════════════════════════════════════╝
-login.tokenError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Token is invalid or expired. Please enter the full permission token in the form of %1 into the file %2\n╚════════════════════════════════════╝
-login.cookieError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Cookie is invalid or expired.\n╚════════════════════════════════════╝
-login.loginPasswordError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Error occurred when logging in with email & password in config.json\n╚════════════════════════════════════╝
-login.loginSuccess=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Successful login\n╚════════════════════════════════════╝
-login.loginError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred while signing in\n╚════════════════════════════════════╝
-login.openDashboardSuccess=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Successfully opened bot management page\n╚════════════════════════════════════╝
-login.openDashboardError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when opening the bot management page\n╚════════════════════════════════════╝
-login.changeGbanData=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  DATA HAS BEEN CHANGED, IT IS CURRENTLY IMPOSSIBLE TO LAUNCH A BOT\n╚════════════════════════════════════╝
-login.errorNoti=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when retrieving the message\n╚════════════════════════════════════╝
-login.refreshFbstateSuccess=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Refreshed %1 file\n╚════════════════════════════════════╝
-login.refreshFbstateError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when refreshing the %1 file\n╚════════════════════════════════════╝
-login.youAreBanned=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  You have been banned from the Goat-Bot project\n╚════════════════════════════════════╝
-login.runBot=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Launch bot successfully, start receiving messages from users\n╚════════════════════════════════════╝
-login.notLoggedIn=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred, please check your Facebook account again\n╚════════════════════════════════════╝
-login.callBackError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when callback listenMqtt\n╚════════════════════════════════════╝
-login.userBanned=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  You've been banned from using a bot!!\n╚════════════════════════════════════╝
-login.checkGbanError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred while checking GBAN, try update source to latest version (open cmd and type: node update)\n╚════════════════════════════════════╝
-login.gbanMessage=🔐 You have been banned from the Goat-Bot project on %1 for the reason: %2\n» Time: %3
-login.gbanMessageToDate=🔐 You have been banned from the Goat-Bot project on %1 for the reason: %2\n» Time: %3\n» To date: %4
-login.gbanAdminMessage=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  🛡️  User %1 has been banned from the Goat-Bot project on %2 for the reason: %3\n╚════════════════════════════════════╝
-login.openServerUptimeSuccess=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Opened uptime server: %1\n╚════════════════════════════════════╝
-login.openServerUptimeError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error has occurred, cannot open server uptime\n╚════════════════════════════════════╝
-login.restartListenMessage=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  ListenMQTT restart enabled every %1\n╚════════════════════════════════════╝
-login.stopRestartListenMessage=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  ListenMQTT restart disabled\n╚════════════════════════════════════╝
-login.restartListenMessageError=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when restarting ListenMQTT\n╚════════════════════════════════════╝
-login.restartListenMessage2=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Successfully restarted ListenMQTT\n╚════════════════════════════════════╝
-login.refreshCookieAfter=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Refreshing cookie after %1\n╚════════════════════════════════════╝
-login.listenMqttClose=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  ListenMQTT closed\n╚════════════════════════════════════╝
-login.listenMqttCloseByUser=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  ListenMQTT closed by user\n╚════════════════════════════════════╝
-login.retryCheckLiveCookie=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Retrying to check cookie... %1\n╚════════════════════════════════════╝
-login.startBotSuccess=╔══════════〔 𝘼𝘾𝘾𝙊𝙐𝙉𝙏 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Bot has been started successfully, start receiving messages from users\n╚════════════════════════════════════╝
+login.currentlyLogged=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ɪɴ ᴘʀᴏɢʀᴇꜱꜱ\n╚════════════════════════════════════╝
+login.notFoundDirAccount=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴄᴀɴɴᴏᴛ ꜰɪɴᴅ ꜰɪʟᴇ %1\n╚════════════════════════════════════╝
+login.loginToken=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴀᴄᴄᴇꜱꜱ ᴛᴏᴋᴇɴ\n╚════════════════════════════════════╝
+login.loginCookieString=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏᴋɪᴇ ꜱᴛʀɪɴɢ\n╚════════════════════════════════════╝
+login.loginCookieNetscape=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏᴋɪᴇ ɴᴇᴛꜱᴄᴀᴘᴇ\n╚════════════════════════════════════╝
+login.loginCookieArray=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏᴋɪᴇ ᴀʀʀᴀʏ\n╚════════════════════════════════════╝
+login.loginPassword=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴇᴍᴀɪʟ & ᴘᴀꜱꜱᴡᴏʀᴅ...\n╚════════════════════════════════════╝
+login.accountError=🔐 ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰᴜʟʟ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏᴋᴇɴ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ %1 ᴏʀ ᴄᴏᴏᴋɪᴇ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ ꜱᴛʀɪɴɢ %2 ᴏʀ ᴄᴏᴏᴋɪᴇ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ ᴀʀʀᴀʏ:\n[1  10,2  113]\n ᴏʀ\n[6  12,7  138]\nɪɴᴛᴏ ᴛʜᴇ ꜰɪʟᴇ %7
+login.cannotFindAccount=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴄᴀɴɴᴏᴛ ꜰɪɴᴅ ꜰᴀᴄᴇʙᴏᴏᴋ ᴀᴄᴄᴏᴜɴᴛ, ᴄʜᴏᴏꜱᴇ ᴏɴᴇ ᴏꜰ ᴛʜᴇ ꜰᴏʟʟᴏᴡɪɴɢ ᴏᴘᴛɪᴏɴꜱ (ᴇɴᴛᴇʀ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴛᴏ ᴄʜᴏᴏꜱᴇ ᴏʀ ᴘʀᴇꜱꜱ ᴅᴏᴡɴ ᴀɴᴅ ᴜᴘ ᴛᴏ ᴄʜᴏᴏꜱᴇ ᴀɴᴅ ᴇɴᴛᴇʀ ᴛᴏ ᴄᴏɴꜰɪʀᴍ):\n╚════════════════════════════════════╝
+login.chooseAccount=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴇᴍᴀɪʟ ᴀɴᴅ ᴘᴀꜱꜱᴡᴏʀᴅ\n╚════════════════════════════════════╝
+login.chooseToken=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴛᴏᴋᴇɴ ꜰᴜʟʟ ᴘᴇʀᴍɪꜱꜱɪᴏɴ\n╚════════════════════════════════════╝
+login.chooseCookieString=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏᴋɪᴇ ꜱᴛʀɪɴɢ\n╚════════════════════════════════════╝
+login.chooseCookieArray=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏᴋɪᴇ ᴀʀʀᴀʏ\n╚════════════════════════════════════╝
+login.loginWith=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʏᴏᴜ ᴄʜᴏᴏꜱᴇ ᴛᴏ %1\n╚════════════════════════════════════╝
+login.inputEmail=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  > ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴇᴍᴀɪʟ (ɪᴅ) ᴏʀ ᴘʜᴏɴᴇ ɴᴜᴍʙᴇʀ ꜰᴀᴄᴇʙᴏᴏᴋ ᴀᴄᴄᴏᴜɴᴛ:\n╚════════════════════════════════════╝
+login.inputPassword=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  > ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴘᴀꜱꜱᴡᴏʀᴅ:\n╚════════════════════════════════════╝
+login.input2FA=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  > ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ 2ꜰᴀ ᴄᴏᴅᴇ (ʟᴇᴀᴠᴇ ʙʟᴀɴᴋ ɪꜰ ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ 2ꜰᴀ ᴇɴᴀʙʟᴇᴅ):\n╚════════════════════════════════════╝
+login.inputToken=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  > ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴛᴏᴋᴇɴ ꜰᴜʟʟ ᴘᴇʀᴍɪꜱꜱɪᴏɴ (ꜱᴛᴀʀᴛ ᴡɪᴛ ᴇᴀᴀᴀᴀ):\n╚════════════════════════════════════╝
+login.inputCookieString=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  > ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴄᴏᴏᴋɪᴇ ꜱᴛʀɪɴɢ:\n╚════════════════════════════════════╝
+login.inputCookieArray=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  > ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴄᴏᴏᴋɪᴇ ᴀʀʀᴀʏ:\n╚════════════════════════════════════╝
+login.refreshCookie=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʀᴇꜰʀᴇꜱʜɪɴɢ ᴄᴏᴏᴋɪᴇ...\n╚════════════════════════════════════╝
+login.refreshCookieError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜰʀᴇꜱʜɪɴɢ ᴛʜᴇ ᴄᴏᴏᴋɪᴇ\n╚════════════════════════════════════╝
+login.refreshCookieSuccess=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʀᴇꜰʀᴇꜱʜᴇᴅ ᴄᴏᴏᴋɪᴇ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ, ʀᴇꜱᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴛᴏ ᴜꜱᴇ ᴛʜᴇ ɴᴇᴡ ᴄᴏᴏᴋɪᴇ\n╚════════════════════════════════════╝
+login.refreshCookieWarning=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʏᴏᴜ ʜᴀᴠᴇ ᴇɴᴀʙʟᴇᴅ ᴛʜᴇ ᴀᴜᴛᴏ ʀᴇꜰʀᴇꜱʜ ᴄᴏᴏᴋɪᴇ ᴍᴏᴅᴇ, ʙᴜᴛ ʏᴏᴜ ʜᴀᴠᴇ ɴᴏᴛ ᴄᴏɴꜰɪɢᴜʀᴇᴅ ᴇᴍᴀɪʟ ᴀɴᴅ ᴘᴀꜱꜱᴡᴏʀᴅ ɪɴ ᴛʜᴇ ꜰɪʟᴇ ᴄᴏɴꜰɪɢ.ᴊꜱᴏɴ\n╚════════════════════════════════════╝
+login.tokenError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴛᴏᴋᴇɴ ɪꜱ ɪɴᴠᴀʟɪᴅ ᴏʀ ᴇxᴘɪʀᴇᴅ. ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰᴜʟʟ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏᴋᴇɴ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ %1 ɪɴᴛᴏ ᴛʜᴇ ꜰɪʟᴇ %2\n╚════════════════════════════════════╝
+login.cookieError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴄᴏᴏᴋɪᴇ ɪꜱ ɪɴᴠᴀʟɪᴅ ᴏʀ ᴇxᴘɪʀᴇᴅ.\n╚════════════════════════════════════╝
+login.loginPasswordError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʟᴏɢɢɪɴɢ ɪɴ ᴡɪᴛʜ ᴇᴍᴀɪʟ & ᴘᴀꜱꜱᴡᴏʀᴅ ɪɴ ᴄᴏɴꜰɪɢ.ᴊꜱᴏɴ\n╚════════════════════════════════════╝
+login.loginSuccess=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟ ʟᴏɢɪɴ\n╚════════════════════════════════════╝
+login.loginError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ꜱɪɢɴɪɴɢ ɪɴ\n╚════════════════════════════════════╝
+login.openDashboardSuccess=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴏᴘᴇɴᴇᴅ ʙᴏᴛ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ ᴘᴀɢᴇ\n╚════════════════════════════════════╝
+login.openDashboardError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴏᴘᴇɴɪɴɢ ᴛʜᴇ ʙᴏᴛ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ ᴘᴀɢᴇ\n╚════════════════════════════════════╝
+login.changeGbanData=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴅᴀᴛᴀ ʜᴀꜱ ʙᴇᴇɴ ᴄʜᴀɴɢᴇᴅ, ɪᴛ ɪꜱ ᴄᴜʀʀᴇɴᴛʟʏ ɪᴍᴘᴏꜱꜱɪʙʟᴇ ᴛᴏ ʟᴀᴜɴᴄʜ ᴀ ʙᴏᴛ\n╚════════════════════════════════════╝
+login.errorNoti=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇᴛʀɪᴇᴠɪɴɢ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇ\n╚════════════════════════════════════╝
+login.refreshFbstateSuccess=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʀᴇꜰʀᴇꜱʜᴇᴅ %1 ꜰɪʟᴇ\n╚════════════════════════════════════╝
+login.refreshFbstateError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜰʀᴇꜱʜɪɴɢ ᴛʜᴇ %1 ꜰɪʟᴇ\n╚════════════════════════════════════╝
+login.youAreBanned=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢᴏᴀᴛ-ʙᴏᴛ ᴘʀᴏᴊᴇᴄᴛ\n╚════════════════════════════════════╝
+login.runBot=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟᴀᴜɴᴄʜ ʙᴏᴛ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ, ꜱᴛᴀʀᴛ ʀᴇᴄᴇɪᴠɪɴɢ ᴍᴇꜱꜱᴀɢᴇꜱ ꜰʀᴏᴍ ᴜꜱᴇʀꜱ\n╚════════════════════════════════════╝
+login.notLoggedIn=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ, ᴘʟᴇᴀꜱᴇ ᴄʜᴇᴄᴋ ʏᴏᴜʀ ꜰᴀᴄᴇʙᴏᴏᴋ ᴀᴄᴄᴏᴜɴᴛ ᴀɢᴀɪɴ\n╚════════════════════════════════════╝
+login.callBackError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴄᴀʟʟʙᴀᴄᴋ ʟɪꜱᴛᴇɴᴍǫᴛᴛ\n╚════════════════════════════════════╝
+login.userBanned=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʏᴏᴜ'ᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴜꜱɪɴɢ ᴀ ʙᴏᴛ!!\n╚════════════════════════════════════╝
+login.checkGbanError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ᴄʜᴇᴄᴋɪɴɢ ɢʙᴀɴ, ᴛʀʏ ᴜᴘᴅᴀᴛᴇ ꜱᴏᴜʀᴄᴇ ᴛᴏ ʟᴀᴛᴇꜱᴛ ᴠᴇʀꜱɪᴏɴ (ᴏᴘᴇɴ ᴄᴍᴅ ᴀɴᴅ ᴛʏᴘᴇ: node ᴜᴘᴅᴀᴛᴇ)\n╚════════════════════════════════════╝
+login.gbanMessage=🔐 ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢᴏᴀᴛ-ʙᴏᴛ ᴘʀᴏᴊᴇᴄᴛ ᴏɴ %1 ꜰᴏʀ ᴛʜᴇ ʀᴇᴀꜱᴏɴ: %2\n» ᴛɪᴍᴇ: %3
+login.gbanMessageToDate=🔐 ʏᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢᴏᴀᴛ-ʙᴏᴛ ᴘʀᴏᴊᴇᴄᴛ ᴏɴ %1 ꜰᴏʀ ᴛʜᴇ ʀᴇᴀꜱᴏɴ: %2\n» ᴛɪᴍᴇ: %3\n» ᴛᴏ ᴅᴀᴛᴇ: %4
+login.gbanAdminMessage=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  🛡️  ᴜꜱᴇʀ %1 ʜᴀꜱ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢᴏᴀᴛ-ʙᴏᴛ ᴘʀᴏᴊᴇᴄᴛ ᴏɴ %2 ꜰᴏʀ ᴛʜᴇ ʀᴇᴀꜱᴏɴ: %3\n╚════════════════════════════════════╝
+login.openServerUptimeSuccess=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴏᴘᴇɴᴇᴅ ᴜᴘᴛɪᴍᴇ ꜱᴇʀᴠᴇʀ: %1\n╚════════════════════════════════════╝
+login.openServerUptimeError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ʜᴀꜱ ᴏᴄᴄᴜʀʀᴇᴅ, ᴄᴀɴɴᴏᴛ ᴏᴘᴇɴ ꜱᴇʀᴠᴇʀ ᴜᴘᴛɪᴍᴇ\n╚════════════════════════════════════╝
+login.restartListenMessage=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟɪꜱᴛᴇɴᴍǫᴛᴛ ʀᴇꜱᴛᴀʀᴛ ᴇɴᴀʙʟᴇᴅ ᴇᴠᴇʀʏ %1\n╚════════════════════════════════════╝
+login.stopRestartListenMessage=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟɪꜱᴛᴇɴᴍǫᴛᴛ ʀᴇꜱᴛᴀʀᴛ ᴅɪꜱᴀʙʟᴇᴅ\n╚════════════════════════════════════╝
+login.restartListenMessageError=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜱᴛᴀʀᴛɪɴɢ ʟɪꜱᴛᴇɴᴍǫᴛᴛ\n╚════════════════════════════════════╝
+login.restartListenMessage2=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ʀᴇꜱᴛᴀʀᴛᴇᴅ ʟɪꜱᴛᴇɴᴍǫᴛᴛ\n╚════════════════════════════════════╝
+login.refreshCookieAfter=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʀᴇꜰʀᴇꜱʜɪɴɢ ᴄᴏᴏᴋɪᴇ ᴀꜰᴛᴇʀ %1\n╚════════════════════════════════════╝
+login.listenMqttClose=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟɪꜱᴛᴇɴᴍǫᴛᴛ ᴄʟᴏꜱᴇᴅ\n╚════════════════════════════════════╝
+login.listenMqttCloseByUser=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʟɪꜱᴛᴇɴᴍǫᴛᴛ ᴄʟᴏꜱᴇᴅ ʙʏ ᴜꜱᴇʀ\n╚════════════════════════════════════╝
+login.retryCheckLiveCookie=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʀᴇᴛʀʏɪɴɢ ᴛᴏ ᴄʜᴇᴄᴋ ᴄᴏᴏᴋɪᴇ... %1\n╚════════════════════════════════════╝
+login.startBotSuccess=╔══════════〔 ᴀᴄᴄᴏᴜɴᴛ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʙᴏᴛ ʜᴀꜱ ʙᴇᴇɴ ꜱᴛᴀʀᴛᴇᴅ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ, ꜱᴛᴀʀᴛ ʀᴇᴄᴇɪᴠɪɴɢ ᴍᴇꜱꜱᴀɢᴇꜱ ꜰʀᴏᴍ ᴜꜱᴇʀꜱ\n╚════════════════════════════════════╝
 
-version.tooOldVersion=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  You are using a too old version of Goat-Bot, please update to the latest version by typing the command: %1 into the cmd/console/terminal/shell\n╚════════════════════════════════════╝
+version.tooOldVersion=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ʏᴏᴜ ᴀʀᴇ ᴜꜱɪɴɢ ᴀ ᴛᴏᴏ ᴏʟᴅ ᴠᴇʀꜱɪᴏɴ ᴏꜰ ɢᴏᴀᴛ-ʙᴏᴛ, ᴘʟᴇᴀꜱᴇ ᴜᴘᴅᴀᴛᴇ ᴛᴏ ᴛʜᴇ ʟᴀᴛᴇꜱᴛ ᴠᴇʀꜱɪᴏɴ ʙʏ ᴛʏᴘɪɴɢ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ: %1 ɪɴᴛᴏ ᴛʜᴇ ᴄᴍᴅ/ᴄᴏɴꜱᴏʟᴇ/ᴛᴇʀᴍɪɴᴀʟ/ꜱʜᴇʟʟ\n╚════════════════════════════════════╝
 
 # bot/custom.js
-custom.refreshedFb_dtsg=╔══════════〔 𝙎𝙀𝙍𝙑𝙄𝘾𝙀 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Refreshed fb_dtsg and jazoest successfully\n╚════════════════════════════════════╝
-custom.refreshedFb_dtsgError=╔══════════〔 𝙎𝙀𝙍𝙑𝙄𝘾𝙀 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  An error occurred when refreshing fb_dtsg and jazoest\n╚════════════════════════════════════╝
+custom.refreshedFb_dtsg=╔══════════〔 ꜱᴇʀᴠɪᴄᴇ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ʀᴇꜰʀᴇꜱʜᴇᴅ ꜰʙ_ᴅᴛꜱɢ ᴀɴᴅ ᴊᴀᴢᴏᴇꜱᴛ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ\n╚════════════════════════════════════╝
+custom.refreshedFb_dtsgError=╔══════════〔 ꜱᴇʀᴠɪᴄᴇ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜰʀᴇꜱʜɪɴɢ ꜰʙ_ᴅᴛꜱɢ ᴀɴᴅ ᴊᴀᴢᴏᴇꜱᴛ\n╚════════════════════════════════════╝
 
 # bot/login/loadData.js
-loadData.loadThreadDataSuccess=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Loaded %1 group's data successfully!\n╚════════════════════════════════════╝
-loadData.loadUserDataSuccess=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Loaded %1 user's data successfully!\n╚════════════════════════════════════╝
-loadData.refreshingThreadData=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Updating the information of the groups...\n╚════════════════════════════════════╝
-loadData.refreshThreadDataSuccess=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Updated information of %1 group!\n╚════════════════════════════════════╝
-loadData.refreshThreadDataError=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Something went wrong when updating the groups information!\n╚════════════════════════════════════╝
+loadData.loadThreadDataSuccess=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ʟᴏᴀᴅᴇᴅ %1 ɢʀᴏᴜᴘ'ꜱ ᴅᴀᴛᴀ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!\n╚════════════════════════════════════╝
+loadData.loadUserDataSuccess=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ʟᴏᴀᴅᴇᴅ %1 ᴜꜱᴇʀ'ꜱ ᴅᴀᴛᴀ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ!\n╚════════════════════════════════════╝
+loadData.refreshingThreadData=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴜᴘᴅᴀᴛɪɴɢ ᴛʜᴇ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ɢʀᴏᴜᴘꜱ...\n╚════════════════════════════════════╝
+loadData.refreshThreadDataSuccess=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴜᴘᴅᴀᴛᴇᴅ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ %1 ɢʀᴏᴜᴘ!\n╚════════════════════════════════════╝
+loadData.refreshThreadDataError=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ꜱᴏᴍᴇᴛʜɪɴɢ ᴡᴇɴᴛ ᴡʀᴏɴɢ ᴡʜᴇɴ ᴜᴘᴅᴀᴛɪɴɢ ᴛʜᴇ ɢʀᴏᴜᴘꜱ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ!\n╚════════════════════════════════════╝
 
 # bot/login/loadScripts.js
-loadScripts.loadScriptsError=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  The %1 files have an error during loading:\n╚════════════════════════════════════╝
-loadScripts.loadScriptsNotMatchOrigin=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  The %1 files do not match the original files on the github project, make sure that these command files are reliable:\n╚════════════════════════════════════╝
-loadScripts.NOT_FOUND=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  NOT FOUND IN THE ORIGINAL SOURCE CODE:\n╚════════════════════════════════════╝
-loadScripts.NOT_MATCH=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  DOES NOT MATCH THE ORIGINAL SOURCE CODE:\n╚════════════════════════════════════╝
+loadScripts.loadScriptsError=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴛʜᴇ %1 ꜰɪʟᴇꜱ ʜᴀᴠᴇ ᴀɴ ᴇʀʀᴏʀ ᴅᴜʀɪɴɢ ʟᴏᴀᴅɪɴɢ:\n╚════════════════════════════════════╝
+loadScripts.loadScriptsNotMatchOrigin=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴛʜᴇ %1 ꜰɪʟᴇꜱ ᴅᴏ ɴᴏᴛ ᴍᴀᴛᴄʜ ᴛʜᴇ ᴏʀɪɢɪɴᴀʟ ꜰɪʟᴇꜱ ᴏɴ ᴛʜᴇ ɢɪᴛʜᴜʙ ᴘʀᴏᴊᴇᴄᴛ, ᴍᴀᴋᴇ ꜱᴜʀᴇ ᴛʜᴀᴛ ᴛʜᴇꜱᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇꜱ ᴀʀᴇ ʀᴇʟɪᴀʙʟᴇ:\n╚════════════════════════════════════╝
+loadScripts.NOT_FOUND=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ɴᴏᴛ ꜰᴏᴜɴᴅ ɪɴ ᴛʜᴇ ᴏʀɪɢɪɴᴀʟ ꜱᴏᴜʀᴄᴇ ᴄᴏᴅᴇ:\n╚════════════════════════════════════╝
+loadScripts.NOT_MATCH=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴅᴏᴇꜱ ɴᴏᴛ ᴍᴀᴛᴄʜ ᴛʜᴇ ᴏʀɪɢɪɴᴀʟ ꜱᴏᴜʀᴄᴇ ᴄᴏᴅᴇ:\n╚════════════════════════════════════╝
 
 # bot/login/socketIO.js
-socketIO.connected=╔══════════〔 𝘾𝙊𝙉𝙉𝙀𝘾𝙏𝙄𝙊𝙉 〕══════════╗\n║  Connected to socket.io server\n╚════════════════════════════════════╝
-socketIO.error=╔══════════〔 𝘾𝙊𝙉𝙉𝙀𝘾𝙏𝙄𝙊𝙉 〕══════════╗\n║  An error occurred when connecting to the socket.io server\n╚════════════════════════════════════╝
+socketIO.connected=╔══════════〔 ᴄᴏɴɴᴇᴄᴛɪᴏɴ 〕══════════╗\n║  ᴄᴏɴɴᴇᴄᴛᴇᴅ ᴛᴏ ꜱᴏᴄᴋᴇᴛ.ɪᴏ ꜱᴇʀᴠᴇʀ\n╚════════════════════════════════════╝
+socketIO.error=╔══════════〔 ᴄᴏɴɴᴇᴄᴛɪᴏɴ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴛᴏ ᴛʜᴇ ꜱᴏᴄᴋᴇᴛ.ɪᴏ ꜱᴇʀᴠᴇʀ\n╚════════════════════════════════════╝
 
 # bot/handler/handlerCheckData.js
-handlerCheckData.cantCreateThread=╔══════════〔 𝙎𝙀𝙍𝙑𝙄𝘾𝙀 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Groups with id '%1' cannot be written to the database!\n╚════════════════════════════════════╝
-handlerCheckData.cantCreateUser=╔══════════〔 𝙎𝙀𝙍𝙑𝙄𝘾𝙀 𝙎𝙏𝘼𝙏𝙐𝙎 〕══════════╗\n║  Users with id '%1' cannot be written to the database!\n╚════════════════════════════════════╝
+handlerCheckData.cantCreateThread=╔══════════〔 ꜱᴇʀᴠɪᴄᴇ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ɢʀᴏᴜᴘꜱ ᴡɪᴛʜ ɪᴅ '%1' ᴄᴀɴɴᴏᴛ ʙᴇ ᴡʀɪᴛᴛᴇɴ ᴛᴏ ᴛʜᴇ ᴅᴀᴛᴀʙᴀꜱᴇ!\n╚════════════════════════════════════╝
+handlerCheckData.cantCreateUser=╔══════════〔 ꜱᴇʀᴠɪᴄᴇ ꜱᴛᴀᴛᴜꜱ 〕══════════╗\n║  ᴜꜱᴇʀꜱ ᴡɪᴛʜ ɪᴅ '%1' ᴄᴀɴɴᴏᴛ ʙᴇ ᴡʀɪᴛᴛᴇɴ ᴛᴏ ᴛʜᴇ ᴅᴀᴛᴀʙᴀꜱᴇ!\n╚════════════════════════════════════╝
 
 # bot/handler/handlerEvents.js
-handlerEvents.userBanned=╭━━━〔 ⚠️ 𝗨𝗦𝗘𝗥 𝗕𝗔𝗡𝗡𝗘𝗗 〕━━━╮\n┃  𝗥𝗘𝗔𝗦𝗢𝗡  » %1\n┃  𝗧𝗜𝗠𝗘    » %2\n┃  𝗨𝗦𝗘𝗥    » %3\n╰━━━━━━━━━━━━━━━━━━━━╯
-handlerEvents.threadBanned=╭━━━〔 ⚠️ 𝗚𝗥𝗢𝗨𝗣 𝗕𝗔𝗡𝗡𝗘𝗗 〕━━━╮\n┃  𝗥𝗘𝗔𝗦𝗢𝗡  » %1\n┃  𝗧𝗜𝗠𝗘    » %2\n┃  𝗚𝗥𝗢𝗨𝗣   » %3\n╰━━━━━━━━━━━━━━━━━━━━╯
-handlerEvents.onlyAdminBox=╭━━〔 🛡️ 𝗔𝗗𝗠𝗜𝗡 𝗔𝗖𝗖𝗘𝗦𝗦 〕━━╮\n┃  This feature is restricted.\n╰─➤ Only group admins can use this bot.
-handlerEvents.onlyAdminBot=╭━━〔 🔒 𝗕𝗢𝗧 𝗔𝗗𝗠𝗜𝗡𝗦 〕━━╮\n┃  Permission required.\n╰─➤ Only bot admins can use this.
-handlerEvents.prefixOnly=╭━━〔 ✦ 𝗠𝗔𝗥𝗨𝗙 𝗕𝗢𝗧 〕━━╮\n┃  𝗦𝗧𝗔𝗧𝗨𝗦 » 𝗢𝗡𝗟𝗜𝗡𝗘\n╰─➤ Type %1help to explore commands.
-handlerEvents.commandNotFoundSuggestion=╭━━〔 ⚠️ 𝗖𝗢𝗠𝗠𝗔𝗡𝗗 𝗡𝗢𝗧 𝗙𝗢𝗨𝗡𝗗 〕━━╮\n┃  𝗦𝗨𝗚𝗚𝗘𝗦𝗧𝗜𝗢𝗡\n┃  %1\n╰─➤ Type %2help to view all commands.
-handlerEvents.commandSyntaxError=╭━━〔 ⚠️ 𝗜𝗡𝗩𝗔𝗟𝗜𝗗 𝗦𝗬𝗡𝗧𝗔𝗫 〕━━╮\n┃  The command format is incorrect.\n╰─➤ Usage: %1help %2
-handlerEvents.onlyAdmin=╭━━〔 🛡️ 𝗔𝗗𝗠𝗜𝗡 𝗢𝗡𝗟𝗬 〕━━╮\n┃  This command is restricted.\n╰─➤ Only group admins can use "%1".
-handlerEvents.onlyAdminToUseOnReply=╭━━〔 🛡️ 𝗔𝗗𝗠𝗜𝗡 𝗢𝗡𝗟𝗬 〕━━╮\n┃  Reply permission denied.\n╰─➤ Only admins can reply to "%1".
-handlerEvents.onlyAdminToUseOnReaction=╭━━〔 🛡️ 𝗔𝗗𝗠𝗜𝗡 𝗢𝗡𝗟𝗬 〕━━╮\n┃  Reaction permission denied.\n╰─➤ Only admins can react on "%1".
-handlerEvents.onlyAdminBot2=╭━━〔 🔒 𝗕𝗢𝗧 𝗔𝗗𝗠𝗜𝗡 〕━━╮\n┃  Restricted command.\n╰─➤ "%1" is for bot admins only.
-handlerEvents.onlyAdminBot2ToUseOnReply=╭━━〔 🔒 𝗕𝗢𝗧 𝗔𝗗𝗠𝗜𝗡 〕━━╮\n┃  Reply access restricted.\n╰─➤ Reply on "%1" is for bot admins only.
-handlerEvents.onlyAdminBot2ToUseOnReaction=╭━━〔 🔒 𝗕𝗢𝗧 𝗔𝗗𝗠𝗜𝗡 〕━━╮\n┃  Reaction access restricted.\n╰─➤ Reaction on "%1" is for bot admins only.
-handlerEvents.waitingForCommand=╭━━〔 ⏳ 𝗖𝗢𝗢𝗟𝗗𝗢𝗪𝗡 〕━━╮\n┃  Please wait before retrying.\n╰─➤ Try again in %1s.
-handlerEvents.errorOccurred=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗖𝗢𝗠𝗠𝗔𝗡𝗗 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.errorOccurred2=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗘𝗩𝗘𝗡𝗧 » onChat\n┃  𝗧𝗔𝗥𝗚𝗘𝗧 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.errorOccurred3=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗘𝗩𝗘𝗡𝗧 » onReply\n┃  𝗧𝗔𝗥𝗚𝗘𝗧 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.errorOccurred4=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗘𝗩𝗘𝗡𝗧 » onReaction\n┃  𝗧𝗔𝗥𝗚𝗘𝗧 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.errorOccurred5=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗘𝗩𝗘𝗡𝗧 » onEvent\n┃  𝗧𝗔𝗥𝗚𝗘𝗧 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.errorOccurred6=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗘𝗩𝗘𝗡𝗧 » onEvent\n┃  𝗧𝗔𝗥𝗚𝗘𝗧 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.errorOccurred7=╭━━〔 ❌ 𝗘𝗥𝗥𝗢𝗥 𝗥𝗘𝗣𝗢𝗥𝗧 〕━━╮\n┃  𝗖𝗢𝗗𝗘 » %1\n┃  𝗘𝗩𝗘𝗡𝗧 » onAnyEvent\n┃  𝗧𝗔𝗥𝗚𝗘𝗧 » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
-handlerEvents.cannotFindCommandName=╭━━〔 ⚠️ 𝗘𝗫𝗘𝗖𝗨𝗧𝗜𝗢𝗡 𝗙𝗔𝗜𝗟𝗘𝗗 〕━━╮\n┃  Could not identify the command.\n╰─➤ Check the command attached to this reply.
-handlerEvents.cannotFindCommand=╭━━〔 ⚠️ 𝗘𝗫𝗘𝗖𝗨𝗧𝗜𝗢𝗡 𝗙𝗔𝗜𝗟𝗘𝗗 〕━━╮\n┃  Requested command is unavailable.\n╰─➤ "%1" was not found for this reply.
+handlerEvents.userBanned=╭━━━〔 ⚠️ ᴜꜱᴇʀ ʙᴀɴɴᴇᴅ 〕━━━╮\n┃  ʀᴇᴀꜱᴏɴ  » %1\n┃  ᴛɪᴍᴇ    » %2\n┃  ᴜꜱᴇʀ    » %3\n╰━━━━━━━━━━━━━━━━━━━━╯
+handlerEvents.threadBanned=╭━━━〔 ⚠️ ɢʀᴏᴜᴘ ʙᴀɴɴᴇᴅ 〕━━━╮\n┃  ʀᴇᴀꜱᴏɴ  » %1\n┃  ᴛɪᴍᴇ    » %2\n┃  ɢʀᴏᴜᴘ   » %3\n╰━━━━━━━━━━━━━━━━━━━━╯
+handlerEvents.onlyAdminBox=╭━━〔 🛡️ ᴀᴅᴍɪɴ ᴀᴄᴄᴇꜱꜱ 〕━━╮\n┃  ᴛʜɪꜱ ꜰᴇᴀᴛᴜʀᴇ ɪꜱ ʀᴇꜱᴛʀɪᴄᴛᴇᴅ.\n╰─➤ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ ʙᴏᴛ.
+handlerEvents.onlyAdminBot=╭━━〔 🔒 ʙᴏᴛ ᴀᴅᴍɪɴꜱ 〕━━╮\n┃  ᴘᴇʀᴍɪꜱꜱɪᴏɴ ʀᴇǫᴜɪʀᴇᴅ.\n╰─➤ ᴏɴʟʏ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ᴜꜱᴇ ᴛʜɪꜱ.
+handlerEvents.prefixOnly=╭━━〔 ✦ ᴍᴀʀᴜꜰ ʙᴏᴛ 〕━━╮\n┃  ꜱᴛᴀᴛᴜꜱ » ᴏɴʟɪɴᴇ\n╰─➤ ᴛʏᴘᴇ %1help to ᴇxᴘʟᴏʀᴇ ᴄᴏᴍᴍᴀɴᴅꜱ.
+handlerEvents.commandNotFoundSuggestion=╭━━〔 ⚠️ ᴄᴏᴍᴍᴀɴᴅ ɴᴏᴛ ꜰᴏᴜɴᴅ 〕━━╮\n┃  ꜱᴜɢɢᴇꜱᴛɪᴏɴ\n┃  %1\n╰─➤ ᴛʏᴘᴇ %2help to ᴠɪᴇᴡ ᴀʟʟ ᴄᴏᴍᴍᴀɴᴅꜱ.
+handlerEvents.commandSyntaxError=╭━━〔 ⚠️ ɪɴᴠᴀʟɪᴅ ꜱʏɴᴛᴀx 〕━━╮\n┃  ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰᴏʀᴍᴀᴛ ɪꜱ ɪɴᴄᴏʀʀᴇᴄᴛ.\n╰─➤ ᴜꜱᴀɢᴇ: %1help %2
+handlerEvents.onlyAdmin=╭━━〔 🛡️ ᴀᴅᴍɪɴ ᴏɴʟʏ 〕━━╮\n┃  ᴛʜɪꜱ ᴄᴏᴍᴍᴀɴᴅ ɪꜱ ʀᴇꜱᴛʀɪᴄᴛᴇᴅ.\n╰─➤ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ᴜꜱᴇ "%1".
+handlerEvents.onlyAdminToUseOnReply=╭━━〔 🛡️ ᴀᴅᴍɪɴ ᴏɴʟʏ 〕━━╮\n┃  ʀᴇᴘʟʏ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴅᴇɴɪᴇᴅ.\n╰─➤ ᴏɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ʀᴇᴘʟʏ ᴛᴏ "%1".
+handlerEvents.onlyAdminToUseOnReaction=╭━━〔 🛡️ ᴀᴅᴍɪɴ ᴏɴʟʏ 〕━━╮\n┃  ʀᴇᴀᴄᴛɪᴏɴ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴅᴇɴɪᴇᴅ.\n╰─➤ ᴏɴʟʏ ᴀᴅᴍɪɴꜱ ᴄᴀɴ ʀᴇᴀᴄᴛ ᴏɴ "%1".
+handlerEvents.onlyAdminBot2=╭━━〔 🔒 ʙᴏᴛ ᴀᴅᴍɪɴ 〕━━╮\n┃  ʀᴇꜱᴛʀɪᴄᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅ.\n╰─➤ "%1" ɪꜱ ꜰᴏʀ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ᴏɴʟʏ.
+handlerEvents.onlyAdminBot2ToUseOnReply=╭━━〔 🔒 ʙᴏᴛ ᴀᴅᴍɪɴ 〕━━╮\n┃  ʀᴇᴘʟʏ ᴀᴄᴄᴇꜱꜱ ʀᴇꜱᴛʀɪᴄᴛᴇᴅ.\n╰─➤ ʀᴇᴘʟʏ ᴏɴ "%1" ɪꜱ ꜰᴏʀ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ᴏɴʟʏ.
+handlerEvents.onlyAdminBot2ToUseOnReaction=╭━━〔 🔒 ʙᴏᴛ ᴀᴅᴍɪɴ 〕━━╮\n┃  ʀᴇᴀᴄᴛɪᴏɴ ᴀᴄᴄᴇꜱꜱ ʀᴇꜱᴛʀɪᴄᴛᴇᴅ.\n╰─➤ ʀᴇᴀᴄᴛɪᴏɴ ᴏɴ "%1" ɪꜱ ꜰᴏʀ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ᴏɴʟʏ.
+handlerEvents.waitingForCommand=╭━━〔 ⏳ ᴄᴏᴏʟᴅᴏᴡɴ 〕━━╮\n┃  ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ ʙᴇꜰᴏʀᴇ ʀᴇᴛʀʏɪɴɢ.\n╰─➤ ᴛʀʏ ᴀɢᴀɪɴ ɪɴ %1s.
+handlerEvents.errorOccurred=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴄᴏᴍᴍᴀɴᴅ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.errorOccurred2=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴇᴠᴇɴᴛ » ᴏɴᴄʜᴀᴛ\n┃  ᴛᴀʀɢᴇᴛ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.errorOccurred3=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴇᴠᴇɴᴛ » ᴏɴʀᴇᴘʟʏ\n┃  ᴛᴀʀɢᴇᴛ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.errorOccurred4=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴇᴠᴇɴᴛ » ᴏɴʀᴇᴀᴄᴛɪᴏɴ\n┃  ᴛᴀʀɢᴇᴛ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.errorOccurred5=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴇᴠᴇɴᴛ » ᴏɴᴇᴠᴇɴᴛ\n┃  ᴛᴀʀɢᴇᴛ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.errorOccurred6=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴇᴠᴇɴᴛ » ᴏɴᴇᴠᴇɴᴛ\n┃  ᴛᴀʀɢᴇᴛ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.errorOccurred7=╭━━〔 ❌ ᴇʀʀᴏʀ ʀᴇᴘᴏʀᴛ 〕━━╮\n┃  ᴄᴏᴅᴇ » %1\n┃  ᴇᴠᴇɴᴛ » ᴏɴᴀɴʏᴇᴠᴇɴᴛ\n┃  ᴛᴀʀɢᴇᴛ » %2\n┣━━━━━━━━━━━━━━━━━━\n%3\n╰━━━━━━━━━━━━━━━━━━━━
+handlerEvents.cannotFindCommandName=╭━━〔 ⚠️ ᴇxᴇᴄᴜᴛɪᴏɴ ꜰᴀɪʟᴇᴅ 〕━━╮\n┃  ᴄᴏᴜʟᴅ ɴᴏᴛ ɪᴅᴇɴᴛɪꜰʏ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ.\n╰─➤ ᴄʜᴇᴄᴋ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ ᴀᴛᴛᴀᴄʜᴇᴅ ᴛᴏ ᴛʜɪꜱ ʀᴇᴘʟʏ.
+handlerEvents.cannotFindCommand=╭━━〔 ⚠️ ᴇxᴇᴄᴜᴛɪᴏɴ ꜰᴀɪʟᴇᴅ 〕━━╮\n┃  ʀᴇǫᴜᴇꜱᴛᴇᴅ ᴄᴏᴍᴍᴀɴᴅ ɪꜱ ᴜɴᴀᴠᴀɪʟᴀʙʟᴇ.\n╰─➤ "%1" ᴡᴀꜱ ɴᴏᴛ ꜰᴏᴜɴᴅ ꜰᴏʀ ᴛʜɪꜱ ʀᴇᴘʟʏ.
 
 # bot/autoUptime.js
-autoUptime.autoUptimeTurnedOn=╔══════════〔 𝘾𝙊𝙉𝙉𝙀𝘾𝙏𝙄𝙊𝙉 〕══════════╗\n║  AutoUptime mode turned on\n╚════════════════════════════════════╝
+autoUptime.autoUptimeTurnedOn=╔══════════〔 ᴄᴏɴɴᴇᴄᴛɪᴏɴ 〕══════════╗\n║  ᴀᴜᴛᴏᴜᴘᴛɪᴍᴇ ᴍᴏᴅᴇ ᴛᴜʀɴᴇᴅ ᴏɴ\n╚════════════════════════════════════╝
 
 # database/controller/index.js
-indexController.connectingMongoDB=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Connecting a MONGODB database\n╚════════════════════════════════════╝
-indexController.connectMongoDBSuccess=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Successfully connected mongodb database!\n╚════════════════════════════════════╝
-indexController.connectMongoDBError=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  An error occurred when connecting the Mongodb database:\n╚════════════════════════════════════╝
-indexController.connectingMySQL=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Connecting a SQLITE database\n╚════════════════════════════════════╝
-indexController.connectMySQLSuccess=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  Successfully connected SQLITE database!\n╚════════════════════════════════════╝
-indexController.connectMySQLError=╔══════════〔 𝙋𝙍𝙊𝘾𝙀𝙎𝙎 𝙇𝙊𝙂 〕══════════╗\n║  An error occurred while connecting to a SQLITE database:\n╚════════════════════════════════════╝
+indexController.connectingMongoDB=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴀ MONGODB ᴅᴀᴛᴀʙᴀꜱᴇ\n╚════════════════════════════════════╝
+indexController.connectMongoDBSuccess=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴄᴏɴɴᴇᴄᴛᴇᴅ mongodb ᴅᴀᴛᴀʙᴀꜱᴇ!\n╚════════════════════════════════════╝
+indexController.connectMongoDBError=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴛʜᴇ Mongodb ᴅᴀᴛᴀʙᴀꜱᴇ:\n╚════════════════════════════════════╝
+indexController.connectingMySQL=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴀ SQLITE ᴅᴀᴛᴀʙᴀꜱᴇ\n╚════════════════════════════════════╝
+indexController.connectMySQLSuccess=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴄᴏɴɴᴇᴄᴛᴇᴅ SQLITE ᴅᴀᴛᴀʙᴀꜱᴇ!\n╚════════════════════════════════════╝
+indexController.connectMySQLError=╔══════════〔 ᴘʀᴏᴄᴇꜱꜱ ʟᴏɢ 〕══════════╗\n║  ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴛᴏ ᴀ SQLITE ᴅᴀᴛᴀʙᴀꜱᴇ:\n╚════════════════════════════════════╝
 
 # updater.js
-updater.updateTooFast=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Please wait at least 5 minutes after the latest commit to update without error, %1 minutes %2 seconds left\n╚════════════════════════════════════╝
-updater.latestVersion=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  You are using the latest version\n╚════════════════════════════════════╝
-updater.cantFindVersion=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  You are using an undefined version (%1), please check your package.json file again\n╚════════════════════════════════════╝
-updater.newVersions=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  There are %1 new versions to update, starting to update...\n╚════════════════════════════════════╝
-updater.updateSuccess=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Update successfully%1\n╚════════════════════════════════════╝
-updater.configChanged=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  The %1 has been changed, please check your config.json file again\n╚════════════════════════════════════╝
-updater.installingPackages=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Installing dependencies for bot...\n╚════════════════════════════════════╝
-updater.installSuccess=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Installed dependencies successfully, restart the bot to use the new version\n╚════════════════════════════════════╝
-updater.backupSuccess=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  Successfully backed up changed files, see in the %1 folder\n╚════════════════════════════════════╝
-updater.restartToApply=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  . Restart the bot to apply the new version\n╚════════════════════════════════════╝
-updater.skipFile=╔══════════〔 𝙎𝙔𝙎𝙏𝙀𝙈 𝙉𝙊𝙏𝙄𝘾𝙀 〕══════════╗\n║  There is a new version of the %1 file, but you have skipped this file during the update process with the comment %2 in this file\n╚════════════════════════════════════╝
+updater.updateTooFast=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ᴘʟᴇᴀꜱᴇ ᴡᴀɪᴛ ᴀᴛ ʟᴇᴀꜱᴛ 5 ᴍɪɴᴜᴛᴇꜱ ᴀꜰᴛᴇʀ ᴛʜᴇ ʟᴀᴛᴇꜱᴛ ᴄᴏᴍᴍɪᴛ ᴛᴏ ᴜᴘᴅᴀᴛᴇ ᴡɪᴛʜᴏᴜᴛ ᴇʀʀᴏʀ, %1 ᴍɪɴᴜᴛᴇꜱ %2 ꜱᴇᴄᴏɴᴅꜱ ʟᴇꜰᴛ\n╚════════════════════════════════════╝
+updater.latestVersion=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ʏᴏᴜ ᴀʀᴇ ᴜꜱɪɴɢ ᴛʜᴇ ʟᴀᴛᴇꜱᴛ ᴠᴇʀꜱɪᴏɴ\n╚════════════════════════════════════╝
+updater.cantFindVersion=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ʏᴏᴜ ᴀʀᴇ ᴜꜱɪɴɢ ᴀɴ ᴜɴᴅᴇꜰɪɴᴇᴅ ᴠᴇʀꜱɪᴏɴ (%1), ᴘʟᴇᴀꜱᴇ ᴄʜᴇᴄᴋ ʏᴏᴜʀ ᴘᴀᴄᴋᴀɢᴇ.ᴊꜱᴏɴ ꜰɪʟᴇ ᴀɢᴀɪɴ\n╚════════════════════════════════════╝
+updater.newVersions=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ᴛʜᴇʀᴇ ᴀʀᴇ %1 ɴᴇᴡ ᴠᴇʀꜱɪᴏɴꜱ ᴛᴏ ᴜᴘᴅᴀᴛᴇ, ꜱᴛᴀʀᴛɪɴɢ ᴛᴏ ᴜᴘᴅᴀᴛᴇ...\n╚════════════════════════════════════╝
+updater.updateSuccess=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ᴜᴘᴅᴀᴛᴇ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ%1\n╚════════════════════════════════════╝
+updater.configChanged=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ᴛʜᴇ %1 ʜᴀꜱ ʙᴇᴇɴ ᴄʜᴀɴɢᴇᴅ, ᴘʟᴇᴀꜱᴇ ᴄʜᴇᴄᴋ ʏᴏᴜʀ ᴄᴏɴꜰɪɢ.ᴊꜱᴏɴ ꜰɪʟᴇ ᴀɢᴀɪɴ\n╚════════════════════════════════════╝
+updater.installingPackages=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ɪɴꜱᴛᴀʟʟɪɴɢ ᴅᴇᴘᴇɴᴅᴇɴᴄɪᴇꜱ ꜰᴏʀ ʙᴏᴛ...\n╚════════════════════════════════════╝
+updater.installSuccess=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ɪɴꜱᴛᴀʟʟᴇᴅ ᴅᴇᴘᴇɴᴅᴇɴᴄɪᴇꜱ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ, ʀᴇꜱᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴛᴏ ᴜꜱᴇ ᴛʜᴇ ɴᴇᴡ ᴠᴇʀꜱɪᴏɴ\n╚════════════════════════════════════╝
+updater.backupSuccess=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ʙᴀᴄᴋᴇᴅ ᴜᴘ ᴄʜᴀɴɢᴇᴅ ꜰɪʟᴇꜱ, ꜱᴇᴇ ɪɴ ᴛʜᴇ %1 ꜰᴏʟᴅᴇʀ\n╚════════════════════════════════════╝
+updater.restartToApply=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  . ʀᴇꜱᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴛᴏ ᴀᴘᴘʟʏ ᴛʜᴇ ɴᴇᴡ ᴠᴇʀꜱɪᴏɴ\n╚════════════════════════════════════╝
+updater.skipFile=╔══════════〔 ꜱʏꜱᴛᴇᴍ ɴᴏᴛɪᴄᴇ 〕══════════╗\n║  ᴛʜᴇʀᴇ ɪꜱ ᴀ ɴᴇᴡ ᴠᴇʀꜱɪᴏɴ ᴏꜰ ᴛʜᴇ %1 ꜰɪʟᴇ, ʙᴜᴛ ʏᴏᴜ ʜᴀᴠᴇ ꜱᴋɪᴘᴘᴇᴅ ᴛʜɪꜱ ꜰɪʟᴇ ᴅᴜʀɪɴɢ ᴛʜᴇ ᴜᴘᴅᴀᴛᴇ ᴘʀᴏᴄᴇꜱꜱ ᴡɪᴛʜ ᴛʜᴇ ᴄᴏᴍᴍᴇɴᴛ %2 ɪɴ ᴛʜɪꜱ ꜰɪʟᴇ\n╚════════════════════════════════════╝
 
 # dashboard/routes/verifyfbid.js
-verifyfbid.sendCode=🔑 Your verification code is:\n%1\nThe verification code is valid for %2 minutes
+verifyfbid.sendCode=🔑 ʏᴏᴜʀ ᴠᴇʀɪꜰɪᴄᴀᴛɪᴏɴ ᴄᴏᴅᴇ ɪꜱ:\n%1\nᴛʜᴇ ᴠᴇʀɪꜰɪᴄᴀᴛɪᴏɴ ᴄᴏᴅᴇ ɪꜱ ᴠᴀʟɪᴅ ꜰᴏʀ %2 ᴍɪɴᴜᴛᴇꜱ
 
 # utils.js
-utils.errorOccurred=❌ An error occurred:\n\n%1
+utils.errorOccurred=❌ ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ:\n\n%1
 
 # for command
-command.restartedBot=╔══════════〔 𝘽𝙊𝙏 𝙈𝙀𝙎𝙎𝘼𝙂𝙀 〕══════════╗\n║  Bot has been restarted\n╚════════════════════════════════════╝
+command.restartedBot=╔══════════〔 ʙᴏᴛ ᴍᴇꜱꜱᴀɢᴇ 〕══════════╗\n║  ʙᴏᴛ ʜᴀꜱ ʙᴇᴇɴ ʀᴇꜱᴛᴀʀᴛᴇᴅ\n╚════════════════════════════════════╝
 
 # dashboard/app.js
-app.googleApiRefreshTokenExpired=╔══════════〔 𝘿𝘼𝙎𝙃𝘽𝙊𝘼𝙍𝘿 〕══════════╗\n║  Google API refresh token has expired or been revoked, please get a new token at https://developers.google.com/oauthplayground/\n╚════════════════════════════════════╝
-app.tooManyRequests=╔══════════〔 𝘿𝘼𝙎𝙃𝘽𝙊𝘼𝙍𝘿 〕══════════╗\n║  Too many requests in the last minute. Please try again later.\n╚════════════════════════════════════╝
-app.notPermissionChangeFbstate=╔══════════〔 𝘿𝘼𝙎𝙃𝘽𝙊𝘼𝙍𝘿 〕══════════╗\n║  You do not have permission to change fbstate!\n╚════════════════════════════════════╝
-app.notFoundFbstate=╔══════════〔 𝘿𝘼𝙎𝙃𝘽𝙊𝘼𝙍𝘿 〕══════════╗\n║  Please enter fbstate!\n╚════════════════════════════════════╝
-app.changedFbstateSuccess=╔══════════〔 𝘿𝘼𝙎𝙃𝘽𝙊𝘼𝙍𝘿 〕══════════╗\n║  Successfully changed fbstate!\n╚════════════════════════════════════╝
-app.serverError=╔══════════〔 𝘿𝘼𝙎𝙃𝘽𝙊𝘼𝙍𝘿 〕══════════╗\n║  Server an error, please try again later!\n╚════════════════════════════════════╝
-handlerEvents.commandNotFound=╭━━〔 ⚠️ 𝗖𝗢𝗠𝗠𝗔𝗡𝗗 𝗡𝗢𝗧 𝗙𝗢𝗨𝗡𝗗 〕━━╮\n┃  "%1" does not exist.\n╰─➤ Type %2help to browse all commands.
+app.googleApiRefreshTokenExpired=╔══════════〔 ᴅᴀꜱʜʙᴏᴀʀᴅ 〕══════════╗\n║  ɢᴏᴏɢʟᴇ ᴀᴘɪ ʀᴇꜰʀᴇꜱʜ ᴛᴏᴋᴇɴ ʜᴀꜱ ᴇxᴘɪʀᴇᴅ ᴏʀ ʙᴇᴇɴ ʀᴇᴠᴏᴋᴇᴅ, ᴘʟᴇᴀꜱᴇ ɢᴇᴛ ᴀ ɴᴇᴡ ᴛᴏᴋᴇɴ ᴀᴛ https://developers.google.com/oauthplayground/1╚════════════════════════════════════╝
+app.tooManyRequests=╔══════════〔 ᴅᴀꜱʜʙᴏᴀʀᴅ 〕══════════╗\n║  ᴛᴏᴏ ᴍᴀɴʏ ʀᴇǫᴜᴇꜱᴛꜱ ɪɴ ᴛʜᴇ ʟᴀꜱᴛ ᴍɪɴᴜᴛᴇ. ᴘʟᴇᴀꜱᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ.\n╚════════════════════════════════════╝
+app.notPermissionChangeFbstate=╔══════════〔 ᴅᴀꜱʜʙᴏᴀʀᴅ 〕══════════╗\n║  ʏᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴄʜᴀɴɢᴇ ꜰʙꜱᴛᴀᴛᴇ!\n╚════════════════════════════════════╝
+app.notFoundFbstate=╔══════════〔 ᴅᴀꜱʜʙᴏᴀʀᴅ 〕══════════╗\n║  ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ ꜰʙꜱᴛᴀᴛᴇ!\n╚════════════════════════════════════╝
+app.changedFbstateSuccess=╔══════════〔 ᴅᴀꜱʜʙᴏᴀʀᴅ 〕══════════╗\n║  ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ᴄʜᴀɴɢᴇᴅ ꜰʙꜱᴛᴀᴛᴇ!\n╚════════════════════════════════════╝
+app.serverError=╔══════════〔 ᴅᴀꜱʜʙᴏᴀʀᴅ 〕══════════╗\n║  ꜱᴇʀᴠᴇʀ ᴀɴ ᴇʀʀᴏʀ, ᴘʟᴇᴀꜱᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ!\n╚════════════════════════════════════╝
+handlerEvents.commandNotFound=╭━━〔 ⚠️ ᴄᴏᴍᴍᴀɴᴅ ɴᴏᴛ ꜰᴏᴜɴᴅ 〕━━╮\n┃  "%1" ᴅᴏᴇꜱ ɴᴏᴛ ᴇxɪꜱᴛ.\n╰─➤ ᴛʏᴘᴇ %2help to ʙʀᴏᴡꜱᴇ ᴀʟʟ ᴄᴏᴍᴍᴀɴᴅꜱ.
