@@ -4,7 +4,7 @@ module.exports = {
   config: {
     name: "leave",
     version: "1.0.0",
-    author: "𝗠𝗮𝗥𝘂𝗙",
+    author: "MaRuF",
     category: "events"
   },
 

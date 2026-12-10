@@ -102,7 +102,6 @@ for (const t of subTitleArray) {
 }
 centerText(gradient('#9F98E8', "#AFF6CF")("Created by Maruf with ♡"), "Created by Maruf with ♡".length);
 centerText(gradient('#9F98E8', '#AFF6CF')("Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT"), "Source code: https://github.com/itzmarufx8/MaRuF-Goat-BoT".length);
-centerText(gradient("#f5af19", '#f12711')("ALL VERSIONS NOT RELEASED HERE ARE FAKE"), "ALL VERSIONS NOT RELEASED HERE ARE FAKE".length);
 // process.stdout.columns is undefined when output is piped to a file, which
 // made every banner separator collapse to a single character. These are plain
 // functions so they are hoisted and safe to call from createLine() above.
@@ -636,7 +635,7 @@ async function startBot(_0x3cad9e) {
         log.warn("SESSION GUARD", "Could not start: " + (sgErr.message || sgErr));
       }
 
-      // OmegA-FCA exposes its optional local Signal runtime on api.e2ee.
+      // The configured FCA provider exposes its optional local Signal runtime on api.e2ee.
       // This is not a claim that Messenger's private E2EE transport is connected.
       if (_0x4d5048.e2ee && typeof _0x4d5048.e2ee.isConnected === "function") {
         log.info("E2EE", _0x4d5048.e2ee.isConnected() ? "Signal Protocol connected" : "Not connected yet (non-fatal)");

@@ -89,8 +89,6 @@ const configCommands = fs.existsSync(dirConfigCommands)
 		envCommands: {},
 		envEvents: {}
 	};
-if (!fs.existsSync(dirConfigCommands))
-	log.warn("CONFIG", "configCommands.json not found; using empty default command settings.");
 
 global.GoatBot = {
 	startTime: Date.now() - process.uptime() * 1000, // time start bot (ms)

@@ -1,6 +1,6 @@
 "use strict";
 
-// Translate GoatBot's humanizer config into OmegA-FCA's runtime
+// Translate GoatBot's humanizer config into configured FCA provider's runtime
 // HumanizerController options. The controller owns delay, cooldown,
 // per-thread/global rate limiting, and the typing-indicator lifecycle.
 
@@ -17,7 +17,7 @@ function buildHumanizeOptions(config) {
   return {
     enabled: true,
     // A number is a fixed delay; a two-value array is a random delay range.
-    // OmegA-FCA normalizes the range ordering in setOptions().
+    // The FCA provider normalizes the range ordering in setOptions().
     reactDelayMs: Array.isArray(h.delayMs)
       ? h.delayMs.map(value => clampInt(value, 0, 60000, 0))
       : clampInt(h.delayMs, 0, 60000, 3000),

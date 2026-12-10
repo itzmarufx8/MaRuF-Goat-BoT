@@ -1,31 +1,49 @@
+"use strict";
+
 module.exports = {
- config: {
- name: "adduser",
- version: "1.0",
- author: "—͞𝐏ʀɪᴍᴇ́",
- countDown: 5,
- role: 1,
- shortDescription: "Add user to group by UID",
- longDescription: "Add user to group using their UID",
- category: "group",
- guide: "{pn} <uid>",
- aliases: ["add"]
- },
+  config: {
+    name: "adduser",
+    version: "4.0.0",
+    author: "MaRuF",
+    countDown: 5,
+    role: 1,
+    shortDescription: "Add a member by UID",
+    longDescription: "Add a Facebook user to the current group",
+    category: "group",
+    guide: "{pn} <uid>"
+  },
 
- onStart: async function ({ api, event, args }) {
- const { threadID, messageID } = event;
+  onStart: async function ({ api, event, args }) {
+    const { threadID, messageID } = event;
+    const uid = String(args[0] || "").trim();
 
- if (!args[0]) {
- return api.sendMessage("Use: adduser <uid>\nExample: adduser 6155xxxx", threadID, messageID);
- }
+    const reply = text => api.sendMessage(text, threadID, messageID);
 
- const uid = args[0].trim();
+    if (!/^\d{5,25}$/.test(uid)) {
+      return reply("⚠️ ᴜꜱᴀɢᴇ: adduser <uid>\nᴘʟᴇᴀꜱᴇ ᴘʀᴏᴠɪᴅᴇ ᴀ ᴠᴀʟɪᴅ ᴜɪᴅ.");
+    }
 
- try {
- await api.addUserToGroup(uid, threadID);
- return api.sendMessage(`Added user ${uid} to the group`, threadID, messageID);
- } catch (e) {
- return api.sendMessage(`Failed to add ${uid}\nMaybe bot is not admin or user blocked bot`, threadID, messageID);
- }
- }
+    try {
+      const info = await api.getThreadInfo(threadID);
+      const botID = String(api.getCurrentUserID());
+      const admins = Array.isArray(info?.adminIDs) ? info.adminIDs : [];
+      const botIsAdmin = admins.some(item => String(item.id) === botID);
+
+      if (!botIsAdmin) {
+        return reply("❌ ʙᴏᴛ ᴀᴅᴍɪɴ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ɪꜱ ʀᴇQᴜɪʀᴇᴅ.");
+      }
+
+      if (admins.some(item => String(item.id) === uid)) {
+        // Admins may still be group members; do not treat this as an error.
+      }
+
+      await api.addUserToGroup(uid, threadID);
+      return reply(`✅ ᴍᴇᴍʙᴇʀ ᴀᴅᴅᴇᴅ\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}`);
+    }
+    catch (error) {
+      console.error("[adduser]", error);
+      const reason = String(error?.message || "Unknown error").slice(0, 250);
+      return reply(`❌ ᴀᴅᴅ ᴍᴇᴍʙᴇʀ ꜰᴀɪʟᴇᴅ\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}\nʀᴇᴀꜱᴏɴ: ${reason}`);
+    }
+  }
 };

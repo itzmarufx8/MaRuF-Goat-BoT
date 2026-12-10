@@ -266,7 +266,7 @@ The following is a reference for commonly used settings. Keep the actual structu
 
 ### 🧪 FCA integration
 
-This branch uses **`@nirzon-islam/omega-fca` as its only supported FCA provider**. No provider selector or legacy provider fallback is required.
+MaRuF Goat Bot uses **`@nirzon-islam/omega-fca` as its configured FCA provider**. No provider selector or legacy provider fallback is required.
 
 - Install with `npm install`; the dependency is declared in `package.json`.
 - The bot loads FCA provider directly through `bot/login/fcaProvider.js`.

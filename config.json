@@ -10,7 +10,7 @@
   },
   "antiInbox": false,
   "language": "en",
-  "nickNameBot": "Kotha koile id uramu!💋",
+  "nickNameBot": "XDI OKAY?",
   "prefix": "!",
   "enableTypingIndicator": true,
   "humanizer": {
@@ -27,7 +27,7 @@
     "enable": false
   },
   "adminOnly": {
-    "enable": true,
+    "enable": false,
     "ignoreCommand": []
   },
   "adminBot": [
@@ -123,7 +123,7 @@
   },
   "hideNotiMessage": {
     "commandNotFound": false,
-    "adminOnly": false,
+    "adminOnly": true,
     "threadBanned": false,
     "userBanned": false,
     "needRoleToUseCmd": false,

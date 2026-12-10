@@ -773,14 +773,14 @@ function getInstallMessage(
 ) {
     if (type === "success") {
         return (
-            `✅ 𝐈𝐧𝐬𝐭𝐚𝐥𝐥𝐞𝐝: ${fileName}\n` +
-            `📌 𝐒𝐭𝐚𝐭𝐮𝐬: 𝐑𝐞𝐚𝐝𝐲` +
+            `✅ ɪɴꜱᴛᴀʟʟᴇᴅ: ${fileName}\n` +
+            `📌 ꜱᴛᴀᴛᴜꜱ: ʀᴇᴀᴅʏ` +
             (extra ? `\n${extra}` : "")
         );
     }
 
     return (
-        `❌ 𝐈𝐧𝐬𝐭𝐚𝐥𝐥 𝐟𝐚𝐢𝐥𝐞𝐝: ${fileName}\n` +
+        `❌ ɪɴꜱᴛᴀʟʟ ꜰᴀɪʟᴇᴅ: ${fileName}\n` +
         `⚠️ ${extra || "Unknown error"}`
     );
 }
@@ -789,7 +789,7 @@ module.exports = {
     config: {
         name: "install",
         version: "1.0.0",
-        author: "𝐌𝐚𝐑𝐮𝐅",
+        author: "MaRuF",
         countDown: 3,
         role: 2,
         hasPrefix: false,
@@ -824,7 +824,7 @@ module.exports = {
 
                     if (!rawCode) {
                         return message.reply(
-                            "❌ 𝐅𝐚𝐢𝐥𝐞𝐝 𝐭𝐨 𝐟𝐞𝐭𝐜𝐡 𝐜𝐨𝐝𝐞 𝐟𝐫𝐨𝐦 𝐔𝐑𝐋."
+                            "❌ ꜰᴀɪʟᴇᴅ ᴛᴏ ꜰᴇᴛᴄʜ ᴄᴏᴅᴇ ꜰʀᴏᴍ ᴜʀʟ."
                         );
                     }
                 }
@@ -851,7 +851,7 @@ module.exports = {
 
                 if (!rawCode) {
                     return message.reply(
-                        "❌ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐨𝐫 𝐮𝐧𝐫𝐞𝐚𝐜𝐡𝐚𝐛𝐥𝐞 𝐔𝐑𝐋."
+                        "❌ ɪɴᴠᴀʟɪᴅ ᴏʀ ᴜɴʀᴇᴀᴄʜᴀʙʟᴇ ᴜʀʟ."
                     );
                 }
 
@@ -880,11 +880,11 @@ module.exports = {
              */
             if (!rawCode) {
                 return message.reply(
-                    "⚠️ 𝐍𝐨 𝐜𝐨𝐝𝐞 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝.\n\n" +
-                    "𝐔𝐬𝐚𝐠𝐞:\n" +
-                    "• 𝐑𝐞𝐩𝐥𝐲 𝐭𝐨 𝐜𝐨𝐝𝐞/𝐔𝐑𝐋\n" +
-                    "• 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 <𝐔𝐑𝐋>\n" +
-                    "• 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 <𝐧𝐚𝐦𝐞.𝐣𝐬> <𝐜𝐨𝐝𝐞>"
+                    "⚠️ ɴᴏ ᴄᴏᴅᴇ ᴘʀᴏᴠɪᴅᴇᴅ.\n\n" +
+                    "ᴜꜱᴀɢᴇ:\n" +
+                    "• ʀᴇᴘʟʏ ᴛᴏ ᴄᴏᴅᴇ/ᴜʀʟ\n" +
+                    "• ɪɴꜱᴛᴀʟʟ <URL>\n" +
+                    "• ɪɴꜱᴛᴀʟʟ <name.js> <code>"
                 );
             }
 
@@ -895,7 +895,7 @@ module.exports = {
 
             if (!rawCode) {
                 return message.reply(
-                    "❌ 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 𝐜𝐨𝐝𝐞 𝐢𝐬 𝐞𝐦𝐩𝐭𝐲."
+                    "❌ ᴄᴏᴍᴍᴀɴᴅ ᴄᴏᴅᴇ ɪꜱ ᴇᴍᴘᴛʏ."
                 );
             }
 
@@ -909,7 +909,7 @@ module.exports = {
             }
             catch (error) {
                 return message.reply(
-                    `❌ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐉𝐚𝐯𝐚𝐒𝐜𝐫𝐢𝐩𝐭.\n\n` +
+                    `❌ ɪɴᴠᴀʟɪᴅ ᴊᴀᴠᴀꜱᴄʀɪᴘᴛ.\n\n` +
                     `⚠️ ${error.message}`
                 );
             }
@@ -926,8 +926,8 @@ module.exports = {
 
             if (!fileName) {
                 return message.reply(
-                    "❌ 𝐂𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐝𝐞𝐭𝐞𝐜𝐭 𝐜𝐨𝐦𝐦𝐚𝐧𝐝 𝐧𝐚𝐦𝐞.\n\n" +
-                    "𝐌𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐭𝐡𝐞 𝐜𝐨𝐝𝐞 𝐡𝐚𝐬:\n\n" +
+                    "❌ Could not detect command name.\n\n" +
+                    "ᴍᴀᴋᴇ ꜱᴜʀᴇ ᴛʜᴇ ᴄᴏᴅᴇ ʜᴀꜱ:\n\n" +
                     `module.exports.config = {\n` +
                     `  name: "example"\n` +
                     `};`
@@ -950,7 +950,7 @@ module.exports = {
                 !fileName.toLowerCase().endsWith(".js")
             ) {
                 return message.reply(
-                    "❌ 𝐈𝐧𝐯𝐚𝐥𝐢𝐝 𝐜𝐨𝐦𝐦𝐚𝐧𝐝 𝐟𝐢𝐥𝐞𝐧𝐚𝐦𝐞."
+                    "❌ ɪɴᴠᴀʟɪᴅ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇɴᴀᴍᴇ."
                 );
             }
 
@@ -1002,7 +1002,7 @@ module.exports = {
                 );
 
                 return message.reply(
-                    `❌ 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 𝐯𝐚𝐥𝐢𝐝𝐚𝐭𝐢𝐨𝐧 𝐟𝐚𝐢𝐥𝐞𝐝.\n\n` +
+                    `❌ Command validation failed.\n\n` +
                     `⚠️ ${error.message}`
                 );
             }
@@ -1067,8 +1067,8 @@ module.exports = {
              */
             if (existingCommand) {
                 return message.reply(
-                    `⚠️ ${commandName} 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐞𝐱𝐢𝐬𝐭𝐬.\n\n` +
-                    `𝐑𝐞𝐚𝐜𝐭 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐦𝐞𝐬𝐬𝐚𝐠𝐞 𝐭𝐨 𝐨𝐯𝐞𝐫𝐰𝐫𝐢𝐭𝐞.`,
+                    `⚠️ ${commandName} already exists.\n\n` +
+                    `React to this message to overwrite.`,
                     (err, info) => {
                         if (err || !info?.messageID) {
                             return;
@@ -1172,7 +1172,7 @@ module.exports = {
                 installedPackages.length
             ) {
                 extra =
-                    `📦 𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐢𝐞𝐬: ${installedPackages.join(", ")}`;
+                    `📦 ᴅᴇᴘᴇɴᴅᴇɴᴄɪᴇꜱ: ${installedPackages.join(", ")}`;
             }
 
             return message.reply(
@@ -1185,7 +1185,7 @@ module.exports = {
         }
         catch (error) {
             return message.reply(
-                `❌ 𝐈𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐭𝐢𝐨𝐧 𝐟𝐚𝐢𝐥𝐞𝐝.\n\n` +
+                `❌ ɪɴꜱᴛᴀʟʟᴀᴛɪᴏɴ ꜰᴀɪʟᴇᴅ.\n\n` +
                 `⚠️ ${error.message || "Unknown error"}`
             );
         }
@@ -1215,7 +1215,7 @@ module.exports = {
 
         if (!rawCode || !fileName) {
             return message.reply(
-                "❌ 𝐈𝐧𝐬𝐭𝐚𝐥𝐥 𝐝𝐚𝐭𝐚 𝐢𝐬 𝐦𝐢𝐬𝐬𝐢𝐧𝐠."
+                "❌ ɪɴꜱᴛᴀʟʟ ᴅᴀᴛᴀ ɪꜱ ᴍɪꜱꜱɪɴɢ."
             );
         }
 
@@ -1238,7 +1238,7 @@ module.exports = {
             }
             catch (error) {
                 return message.reply(
-                    `❌ 𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐲 𝐢𝐧𝐬𝐭𝐚𝐥𝐥 𝐟𝐚𝐢𝐥𝐞𝐝.\n\n` +
+                    `❌ ᴅᴇᴘᴇɴᴅᴇɴᴄʏ ɪɴꜱᴛᴀʟʟ ꜰᴀɪʟᴇᴅ.\n\n` +
                     `⚠️ ${error.message}`
                 );
             }
@@ -1289,7 +1289,7 @@ module.exports = {
                 );
 
                 return message.reply(
-                    `❌ 𝐎𝐯𝐞𝐫𝐰𝐫𝐢𝐭𝐞 𝐯𝐚𝐥𝐢𝐝𝐚𝐭𝐢𝐨𝐧 𝐟𝐚𝐢𝐥𝐞𝐝.\n\n` +
+                    `❌ ᴏᴠᴇʀᴡʀɪᴛᴇ ᴠᴀʟɪᴅᴀᴛɪᴏɴ ꜰᴀɪʟᴇᴅ.\n\n` +
                     `⚠️ ${error.message}`
                 );
             }
@@ -1361,12 +1361,12 @@ module.exports = {
                     installedPackages.length
                 ) {
                     extra =
-                        `\n📦 𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐢𝐞𝐬: ${installedPackages.join(", ")}`;
+                        `\n📦 ᴅᴇᴘᴇɴᴅᴇɴᴄɪᴇꜱ: ${installedPackages.join(", ")}`;
                 }
 
                 return message.reply(
-                    `✅ 𝐎𝐯𝐞𝐫𝐰𝐫𝐢𝐭𝐭𝐞𝐧: ${fileName}\n` +
-                    `📌 𝐒𝐭𝐚𝐭𝐮𝐬: 𝐑𝐞𝐚𝐝𝐲${extra}`
+                    `✅ Overwritten: ${fileName}\n` +
+                    `📌 ꜱᴛᴀᴛᴜꜱ: ʀᴇᴀᴅʏ${extra}`
                 );
             }
             catch (error) {
@@ -1409,14 +1409,14 @@ module.exports = {
                 }
 
                 return message.reply(
-                    `❌ 𝐎𝐯𝐞𝐫𝐰𝐫𝐢𝐭𝐞 𝐟𝐚𝐢𝐥𝐞𝐝: ${fileName}\n` +
+                    `❌ Overwrite failed: ${fileName}\n` +
                     `⚠️ ${error.message}`
                 );
             }
         }
         catch (error) {
             return message.reply(
-                `❌ 𝐎𝐯𝐞𝐫𝐰𝐫𝐢𝐭𝐞 𝐟𝐚𝐢𝐥𝐞𝐝.\n\n` +
+                `❌ ᴏᴠᴇʀᴡʀɪᴛᴇ ꜰᴀɪʟᴇᴅ.\n\n` +
                 `⚠️ ${error.message}`
             );
         }
