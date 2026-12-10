@@ -20,7 +20,7 @@ module.exports = {
     const reply = text => api.sendMessage(text, threadID, messageID);
 
     if (!/^\d{5,25}$/.test(uid)) {
-      return reply("Ꭾʀᴏ | ⚠️ ᴜꜱᴀɢᴇ: adduser <uid>\nᴘʟᴇᴀꜱᴇ ᴘʀᴏᴠɪᴅᴇ ᴀ ᴠᴀʟɪᴅ ᴜɪᴅ.");
+      return reply("⚠️ ᴜꜱᴀɢᴇ: adduser <uid>\nᴘʟᴇᴀꜱᴇ ᴘʀᴏᴠɪᴅᴇ ᴀ ᴠᴀʟɪᴅ ᴜɪᴅ.");
     }
 
     try {
@@ -30,7 +30,7 @@ module.exports = {
       const botIsAdmin = admins.some(item => String(item.id) === botID);
 
       if (!botIsAdmin) {
-        return reply("Ꭾʀᴏ | ❌ ʙᴏᴛ ᴀᴅᴍɪɴ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ɪꜱ ʀᴇQᴜɪʀᴇᴅ.");
+        return reply("❌ ʙᴏᴛ ᴀᴅᴍɪɴ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ɪꜱ ʀᴇQᴜɪʀᴇᴅ.");
       }
 
       if (admins.some(item => String(item.id) === uid)) {
@@ -38,12 +38,12 @@ module.exports = {
       }
 
       await api.addUserToGroup(uid, threadID);
-      return reply(`Ꭾʀᴏ | ✅ ᴍᴇᴍʙᴇʀ ᴀᴅᴅᴇᴅ\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}`);
+      return reply(`✅ ᴍᴇᴍʙᴇʀ ᴀᴅᴅᴇᴅ\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}`);
     }
     catch (error) {
       console.error("[adduser]", error);
       const reason = String(error?.message || "Unknown error").slice(0, 250);
-      return reply(`Ꭾʀᴏ | ❌ ᴀᴅᴅ ᴍᴇᴍʙᴇʀ ꜰᴀɪʟᴇᴅ\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}\nʀᴇᴀꜱᴏɴ: ${reason}`);
+      return reply(`❌ ᴀᴅᴅ ᴍᴇᴍʙᴇʀ ꜰᴀɪʟᴇᴅ\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}\nʀᴇᴀꜱᴏɴ: ${reason}`);
     }
   }
 };
