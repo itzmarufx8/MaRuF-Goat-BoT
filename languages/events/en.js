@@ -3,38 +3,38 @@ module.exports = {
 	autoUpdateThreadInfo: {},
 	checkwarn: {
 		text: {
-			warn: "Member %1 has been warned 3 times before and has been banned from the chat box\n- Name: %1\n- Uid: %2\n- To unban, please use the \"%3warn unban <uid>\" command (with uid is the uid of the person you want to unban)",
-			needPermission: "Bot needs administrator permission to kick banned members"
+			warn: "ᴍᴇᴍʙᴇʀ %1 has ʙᴇᴇɴ ᴡᴀʀɴᴇᴅ 3 ᴛɪᴍᴇꜱ ʙᴇꜰᴏʀᴇ ᴀɴᴅ ʜᴀꜱ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ᴄʜᴀᴛ ʙᴏx\ɴ- ɴᴀᴍᴇ: %1\ɴ- ᴜɪᴅ: %2\ɴ- ᴛᴏ ᴜɴʙᴀɴ, ᴘʟᴇᴀꜱᴇ ᴜꜱᴇ ᴛʜᴇ \"%3warn ᴜɴʙᴀɴ <uid>\" ᴄᴏᴍᴍᴀɴᴅ (ᴡɪᴛʜ ᴜɪᴅ ɪꜱ ᴛʜᴇ ᴜɪᴅ ᴏꜰ ᴛʜᴇ ᴘᴇʀꜱᴏɴ ʏᴏᴜ ᴡᴀɴᴛ ᴛᴏ ᴜɴʙᴀɴ)",
+			needPermission: "ʙᴏᴛ ɴᴇᴇᴅꜱ ᴀᴅᴍɪɴɪꜱᴛʀᴀᴛᴏʀ ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴛᴏ ᴋɪᴄᴋ ʙᴀɴɴᴇᴅ ᴍᴇᴍʙᴇʀꜱ"
 		}
 	},
 	leave: {
 		text: {
-			session1: "morning",
-			session2: "noon",
-			session3: "afternoon",
-			session4: "evening",
-			leaveType1: "left the group",
-			leaveType2: "was kicked from the group"
+			session1: "ᴍᴏʀɴɪɴɢ",
+			session2: "ɴᴏᴏɴ",
+			session3: "ᴀꜰᴛᴇʀɴᴏᴏɴ",
+			session4: "ᴇᴠᴇɴɪɴɢ",
+			leaveType1: "ʟᴇꜰᴛ ᴛʜᴇ ɢʀᴏᴜᴘ",
+			leaveType2: "ᴡᴀꜱ ᴋɪᴄᴋᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ɢʀᴏᴜᴘ"
 		}
 	},
 	logsbot: {
 		text: {
-			title: "====== Bot logs ======",
-			added: "\n✅\nEvent: bot has been added to a new group\n- Added by: %1",
-			kicked: "\n❌\nEvent: bot has been kicked\n- Kicked by: %1",
-			footer: "\n- User ID: %1\n- Group: %2\n- Group ID: %3\n- Time: %4"
+			title: "====== ʙᴏᴛ ʟᴏɢꜱ ======",
+			added: "\ɴ✅\ɴᴇᴠᴇɴᴛ: ʙᴏᴛ ʜᴀꜱ ʙᴇᴇɴ ᴀᴅᴅᴇᴅ ᴛᴏ ᴀ ɴᴇᴡ ɢʀᴏᴜᴘ\ɴ- ᴀᴅᴅᴇᴅ ʙʏ: %1",
+			kicked: "\ɴ❌\ɴᴇᴠᴇɴᴛ: ʙᴏᴛ ʜᴀꜱ ʙᴇᴇɴ ᴋɪᴄᴋᴇᴅ\ɴ- ᴋɪᴄᴋᴇᴅ ʙʏ: %1",
+			footer: "\ɴ- ᴜꜱᴇʀ ɪᴅ: %1\ɴ- ɢʀᴏᴜᴘ: %2\ɴ- ɢʀᴏᴜᴘ ɪᴅ: %3\ɴ- ᴛɪᴍᴇ: %4"
 		}
 	},
 	onEvent: {},
 	welcome: {
 		text: {
-			session1: "morning",
-			session2: "noon",
-			session3: "afternoon",
-			session4: "evening",
-			welcomeMessage: "Thank you for inviting me to the group!\nBot prefix: %1\nTo view the list of commands, please enter: %1help",
-			multiple1: "you",
-			multiple2: "you guys"
+			session1: "ᴍᴏʀɴɪɴɢ",
+			session2: "ɴᴏᴏɴ",
+			session3: "ᴀꜰᴛᴇʀɴᴏᴏɴ",
+			session4: "ᴇᴠᴇɴɪɴɢ",
+			welcomeMessage: "ᴛʜᴀɴᴋ ʏᴏᴜ ꜰᴏʀ ɪɴᴠɪᴛɪɴɢ ᴍᴇ ᴛᴏ ᴛʜᴇ ɢʀᴏᴜᴘ!\ɴʙᴏᴛ ᴘʀᴇꜰɪx: %1\ɴᴛᴏ ᴠɪᴇᴡ ᴛʜᴇ ʟɪꜱᴛ ᴏꜰ ᴄᴏᴍᴍᴀɴᴅꜱ, ᴘʟᴇᴀꜱᴇ ᴇɴᴛᴇʀ: %1help",
+			multiple1: "ʏᴏᴜ",
+			multiple2: "ʏᴏᴜ ɢᴜʏꜱ"
 		}
 	}
 };
