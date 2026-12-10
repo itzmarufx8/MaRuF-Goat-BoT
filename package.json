@@ -66,5 +66,8 @@
   "bugs": {
     "url": "https://github.com/itzmarufx8/MaRuF-Goat-BoT/issues"
   },
-  "homepage": "https://github.com/itzmarufx8/MaRuF-Goat-BoT#readme"
+  "homepage": "https://github.com/itzmarufx8/MaRuF-Goat-BoT#readme",
+  "overrides": {
+    "jwa": "2.0.1"
+  }
 }
