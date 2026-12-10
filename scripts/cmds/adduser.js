@@ -2,7 +2,7 @@ module.exports = {
  config: {
  name: "adduser",
  version: "1.0",
- author: "—͞𝐏ʀɪᴍᴇ́",
+ author: "MaRuF",
  countDown: 5,
  role: 1,
  shortDescription: "Add user to group by UID",
