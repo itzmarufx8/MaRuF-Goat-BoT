@@ -23,7 +23,7 @@ module.exports = {
 
     const getUID = () => {
       const uid = args[1] || messageReply?.senderID;
-      return uid && /^\\d+$/.test(String(uid)) ? String(uid) : null;
+      return uid && /^\d+$/.test(String(uid)) ? String(uid) : null;
     };
 
     const getName = async uid => {
