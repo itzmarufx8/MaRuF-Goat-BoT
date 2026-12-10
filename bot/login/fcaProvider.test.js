@@ -4,7 +4,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { loadFcaProvider } = require("./fcaProvider");
 
-test("always loads OmegA-FCA without an environment variable", () => {
+test("always loads the configured FCA provider without an environment variable", () => {
   const login = () => {};
   const selected = loadFcaProvider({}, (name) => {
     assert.equal(name, "@nirzon-islam/omega-fca");
@@ -16,14 +16,14 @@ test("always loads OmegA-FCA without an environment variable", () => {
   assert.equal(selected.provider, "omega");
 });
 
-test("fails clearly when OmegA-FCA is not installed", () => {
+test("fails clearly when the configured FCA provider is not installed", () => {
   assert.throws(
     () => loadFcaProvider({}, () => { throw new Error("MODULE_NOT_FOUND"); }),
-    /OmegA-FCA is required but is not installed/
+    /configured FCA provider is not installed/
   );
 });
 
-test("rejects non-callable OmegA-FCA exports", () => {
+test("rejects non-callable FCA provider exports", () => {
   assert.throws(
     () => loadFcaProvider({}, () => ({})),
     /callable CommonJS login function/
