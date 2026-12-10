@@ -636,7 +636,7 @@ async function startBot(_0x3cad9e) {
         log.warn("SESSION GUARD", "Could not start: " + (sgErr.message || sgErr));
       }
 
-      // OmegA-FCA exposes its optional local Signal runtime on api.e2ee.
+      // The configured FCA provider exposes its optional local Signal runtime on api.e2ee.
       // This is not a claim that Messenger's private E2EE transport is connected.
       if (_0x4d5048.e2ee && typeof _0x4d5048.e2ee.isConnected === "function") {
         log.info("E2EE", _0x4d5048.e2ee.isConnected() ? "Signal Protocol connected" : "Not connected yet (non-fatal)");

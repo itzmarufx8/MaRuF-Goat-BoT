@@ -4,7 +4,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { buildHumanizeOptions, applyHumanizerToApi } = require("./humanizerOptions");
 
-test("uses OmegA-FCA-compatible defaults when humanizer is enabled", () => {
+test("uses FCA-provider-compatible defaults when humanizer is enabled", () => {
   assert.deepEqual(buildHumanizeOptions({}), {
     enabled: true,
     reactDelayMs: 3000,
@@ -47,7 +47,7 @@ test("uses safe fallbacks for invalid numeric settings", () => {
   });
 });
 
-test("applies enabled options through the public OmegA-FCA controller API", () => {
+test("applies enabled options through the public FCA provider controller API", () => {
   let applied;
   const api = { getHumanizer: () => ({ setOptions: options => { applied = options; } }) };
   assert.equal(applyHumanizerToApi(api, { humanizer: { enable: true, delayMs: 1200 } }), true);
