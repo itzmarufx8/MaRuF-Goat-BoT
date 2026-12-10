@@ -40,7 +40,7 @@ function toLegacyThreadInfo(thread) {
 
 async function getAllThreadInfo(api) {
   if (!api || typeof api.getThreadList !== 'function') {
-    throw new Error('OmegA-FCA getThreadList() is not available');
+    throw new Error('FCA getThreadList() is not available');
   }
 
   const threadsById = new Map();
@@ -174,9 +174,9 @@ module.exports = async function (api, createLine) {
 
   log.info('DATABASE', 'System ready');
 
-  // OmegA-FCA initializes its optional local Signal runtime during login and
+  // The configured FCA provider initializes its optional local Signal runtime during login and
   // exposes it as api.e2ee. The old _connectE2EEAndMerge hook is not part of
-  // OmegA-FCA and must not be called here; local initialization is not a claim
+  // The provider and must not be called here; local initialization is not a claim
   // that Messenger's private E2EE transport is connected.
 
   return {
