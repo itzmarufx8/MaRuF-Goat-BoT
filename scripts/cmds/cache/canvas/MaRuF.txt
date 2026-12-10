@@ -1,0 +1,3 @@
+MaRuF Canvas Cache
+
+Reserved for MaRuF canvas-related cache data.
