@@ -25,12 +25,12 @@ module.exports = {
     const action = String(args[0] || "").toLowerCase();
 
     if (!config || !Array.isArray(adminIDs)) {
-      return send("Ꭾʀᴏ | ❌ ʙᴏᴛ ᴀᴅᴍɪɴ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ᴀᴠᴀɪʟᴀʙʟᴇ.");
+      return send("❌ ʙᴏᴛ ᴀᴅᴍɪɴ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴ ɪꜱ ɴᴏᴛ ᴀᴠᴀɪʟᴀʙʟᴇ.");
     }
     if (!action) return message.SyntaxError();
 
     if (action === "list") {
-      if (!adminIDs.length) return send("Ꭾʀᴏ | 👑 ɴᴏ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ꜰᴏᴜɴᴅ.");
+      if (!adminIDs.length) return send("👑 ɴᴏ ʙᴏᴛ ᴀᴅᴍɪɴꜱ ꜰᴏᴜɴᴅ.");
 
       const rows = await Promise.all(adminIDs.map(async (value, index) => {
         const uid = String(value);
@@ -41,19 +41,19 @@ module.exports = {
         } catch {}
         return `${index + 1}. ${name} — ${uid}`;
       }));
-      return send(`Ꭾʀᴏ | 👑 ʙᴏᴛ ᴀᴅᴍɪɴꜱ (${rows.length})\n━━━━━━━━━━━━━━\n${rows.join("\n")}`);
+      return send(`👑 ʙᴏᴛ ᴀᴅᴍɪɴꜱ (${rows.length})\n━━━━━━━━━━━━━━\n${rows.join("\n")}`);
     }
 
     if (action !== "add" && action !== "remove") return message.SyntaxError();
 
     const uid = String(args[1] || messageReply?.senderID || "").trim();
     if (!/^\d{5,25}$/.test(uid)) {
-      return send("Ꭾʀᴏ | ⚠️ ᴠᴀʟɪᴅ ᴜɪᴅ ᴅᴀᴏ ᅳ ɴᴀ ʜᴏʟᴇ ᴇᴋᴊᴏɴᴋᴇ ʀᴇᴘʟʏ ᴋᴏʀᴏ.");
+      return send("⚠️ ᴠᴀʟɪᴅ ᴜɪᴅ ᴅᴀᴏ ᅳ ɴᴀ ʜᴏʟᴇ ᴇᴋᴊᴏɴᴋᴇ ʀᴇᴘʟʏ ᴋᴏʀᴏ.");
     }
 
     const index = adminIDs.findIndex(id => String(id) === uid);
-    if (action === "add" && index !== -1) return send(`Ꭾʀᴏ | ⚠️ ᴀʟʀᴇᴀᴅʏ ᴀᴅᴍɪɴ\nᴜɪᴅ: ${uid}`);
-    if (action === "remove" && index === -1) return send(`Ꭾʀᴏ | ⚠️ ᴛʜɪꜱ ᴜɪᴅ ɪꜱ ɴᴏᴛ ᴀ ʙᴏᴛ ᴀᴅᴍɪɴ\nᴜɪᴅ: ${uid}`);
+    if (action === "add" && index !== -1) return send(`⚠️ ᴀʟʀᴇᴀᴅʏ ᴀᴅᴍɪɴ\nᴜɪᴅ: ${uid}`);
+    if (action === "remove" && index === -1) return send(`⚠️ ᴛʜɪꜱ ᴜɪᴅ ɪꜱ ɴᴏᴛ ᴀ ʙᴏᴛ ᴀᴅᴍɪɴ\nᴜɪᴅ: ${uid}`);
 
     const previous = adminIDs.slice();
     if (action === "add") adminIDs.push(uid);
@@ -70,9 +70,9 @@ module.exports = {
     catch (error) {
       config.adminBot = previous;
       adminIDs.splice(0, adminIDs.length, ...previous);
-      return send(`Ꭾʀᴏ | ❌ ᴄᴏɴꜰɪɢ ꜱᴀᴠᴇ ꜰᴀɪʟᴇᴅ\n${String(error.message || error).slice(0, 250)}`);
+      return send(`❌ ᴄᴏɴꜰɪɢ ꜱᴀᴠᴇ ꜰᴀɪʟᴇᴅ\n${String(error.message || error).slice(0, 250)}`);
     }
 
-    return send(`Ꭾʀᴏ | ✅ ʙᴏᴛ ᴀᴅᴍɪɴ ${action === "add" ? "ᴀᴅᴅᴇᴅ" : "ʀᴇᴍᴏᴠᴇᴅ"}\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}`);
+    return send(`✅ ʙᴏᴛ ᴀᴅᴍɪɴ ${action === "add" ? "ᴀᴅᴅᴇᴅ" : "ʀᴇᴍᴏᴠᴇᴅ"}\n━━━━━━━━━━━━━━\nᴜɪᴅ: ${uid}`);
   }
 };
